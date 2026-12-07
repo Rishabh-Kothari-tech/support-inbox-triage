@@ -1,6 +1,6 @@
-# Stage 1 drafting with Claude
+# Stage 1 drafting with an AI assistant
 
-- **Who, tool, purpose:** Rishabh, Claude (Anthropic). Drafted the Stage 1 files before the Mon 7 Dec gate.
+- **Who, tool, purpose:** Rishabh, with a chat-based AI coding assistant. Used to draft the Stage 1 files before the Mon 7 Dec gate.
 - **What I asked for:** build the split and leak check, implement the bank's keyword router and score it, and draft `docs/DATA_AUDIT.md`, `docs/DECISIONS.md` (DEC-001 to DEC-003) and `docs/PRD.md` with TRIAGE.
 - **What it produced:**
   - `src/settings.py`, `src/data.py`, `src/keyword_router.py` and `src/audit.py`;
