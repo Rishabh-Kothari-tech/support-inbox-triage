@@ -1,0 +1,1597 @@
+id,text,queue,intent,source
+VA00001,A refund for a recent return has not arrived on my card.,CHARGES,Refund_not_showing_up,banking77_train
+VA00002,Give me a refund now!! I am still waiting.,CHARGES,Refund_not_showing_up,banking77_train
+VA00003,How can I check if I have received a refund if it is not yet on my statement?,CHARGES,Refund_not_showing_up,banking77_train
+VA00004,How can I investigate a missing refund?,CHARGES,Refund_not_showing_up,banking77_train
+VA00005,I am still waiting to find out the status of my refund. I have made previous attempts to find out what the status is to no avail. Will you please look into this for me?,CHARGES,Refund_not_showing_up,banking77_train
+VA00006,I can't see all the refunds in my statement,CHARGES,Refund_not_showing_up,banking77_train
+VA00007,I cannot see a refund in my account,CHARGES,Refund_not_showing_up,banking77_train
+VA00008,I have not received a refund.,CHARGES,Refund_not_showing_up,banking77_train
+VA00009,I made a purchase a few weeks ago but wasn't happy with it so recently requested a refund from the supplier.  Can you check where the money is?,CHARGES,Refund_not_showing_up,banking77_train
+VA00010,I requested a refund but am unable to see it in my account. Why is that?,CHARGES,Refund_not_showing_up,banking77_train
+VA00011,I was supposed to get a refund but I do not see it.,CHARGES,Refund_not_showing_up,banking77_train
+VA00012,I'm expecting a refund but it's no where to be seen,CHARGES,Refund_not_showing_up,banking77_train
+VA00013,I've been checking my statement to see if I've received a refund I requested from a seller a while ago has arrived. But it has not. This should have come back to me already. Can you help me figure out why it's not here and get my money back?,CHARGES,Refund_not_showing_up,banking77_train
+VA00014,Is there a reason my refund isn't showing on my statement?,CHARGES,Refund_not_showing_up,banking77_train
+VA00015,My account isn't showing the refund,CHARGES,Refund_not_showing_up,banking77_train
+VA00016,My refund is not showing.,CHARGES,Refund_not_showing_up,banking77_train
+VA00017,The refund isn't appearing in my account,CHARGES,Refund_not_showing_up,banking77_train
+VA00018,There is a refund missing.,CHARGES,Refund_not_showing_up,banking77_train
+VA00019,When will I be able to see my refund?,CHARGES,Refund_not_showing_up,banking77_train
+VA00020,When will my refund come through,CHARGES,Refund_not_showing_up,banking77_train
+VA00021,Where is the refund on my statement?,CHARGES,Refund_not_showing_up,banking77_train
+VA00022,Why can't I see my refund in my statement?,CHARGES,Refund_not_showing_up,banking77_train
+VA00023,Why is my refund not visible on my statement?,CHARGES,Refund_not_showing_up,banking77_train
+VA00024,when should I receive my refund,CHARGES,Refund_not_showing_up,banking77_train
+VA00025,Do I need a photo ID to activate a my new card?,CARDS,activate_my_card,banking77_train
+VA00026,Do you know the process how to activate my card?,CARDS,activate_my_card,banking77_train
+VA00027,Help me activate my new card.,CARDS,activate_my_card,banking77_train
+VA00028,Help my activate my card.,CARDS,activate_my_card,banking77_train
+VA00029,How do I activate a card?,CARDS,activate_my_card,banking77_train
+VA00030,How do I activate my card that just arrived?,CARDS,activate_my_card,banking77_train
+VA00031,"How do I activate my card, so that I can start using it?",CARDS,activate_my_card,banking77_train
+VA00032,How do I activate my new card I just got?,CARDS,activate_my_card,banking77_train
+VA00033,How do I verify my new card?,CARDS,activate_my_card,banking77_train
+VA00034,I am having trouble activating my card.,CARDS,activate_my_card,banking77_train
+VA00035,I am planning activating my card was it possible?,CARDS,activate_my_card,banking77_train
+VA00036,"I just got my new card, how do I activate it?",CARDS,activate_my_card,banking77_train
+VA00037,I need to activate my card.,CARDS,activate_my_card,banking77_train
+VA00038,I tried activating my plug-in and it didn't piece of work,CARDS,activate_my_card,banking77_train
+VA00039,I want to activate my new card.,CARDS,activate_my_card,banking77_train
+VA00040,"I want to use my card, how would I activate it?",CARDS,activate_my_card,banking77_train
+VA00041,My card activation attempt failed.,CARDS,activate_my_card,banking77_train
+VA00042,My card activation is failing.,CARDS,activate_my_card,banking77_train
+VA00043,The activation process for my card isn't working.,CARDS,activate_my_card,banking77_train
+VA00044,What do I need to do for the card activation?,CARDS,activate_my_card,banking77_train
+VA00045,What is needed to activate my card?,CARDS,activate_my_card,banking77_train
+VA00046,What is the most efficient way to activate my new card?,CARDS,activate_my_card,banking77_train
+VA00047,When are you going to activate my card?,CARDS,activate_my_card,banking77_train
+VA00048,Who do I call to activate my new card?,CARDS,activate_my_card,banking77_train
+VA00049,As my kids get older are they able to get set up with their own accounts?,ACCOUNT,age_limit,banking77_train
+VA00050,Can I open an account for my children?,ACCOUNT,age_limit,banking77_train
+VA00051,Could my daughter open an account?,ACCOUNT,age_limit,banking77_train
+VA00052,Do you guys have any age restrictions?,ACCOUNT,age_limit,banking77_train
+VA00053,Do you have a children account available?,ACCOUNT,age_limit,banking77_train
+VA00054,How do I open an account for my children?,ACCOUNT,age_limit,banking77_train
+VA00055,How old do you have to be to open an account?,ACCOUNT,age_limit,banking77_train
+VA00056,How old do you have to be?,ACCOUNT,age_limit,banking77_train
+VA00057,How old does my daughter need to be to have her own account?,ACCOUNT,age_limit,banking77_train
+VA00058,How old must I be to open an account?,ACCOUNT,age_limit,banking77_train
+VA00059,Is there an age limit for opening an account?,ACCOUNT,age_limit,banking77_train
+VA00060,Is there any age limit?,ACCOUNT,age_limit,banking77_train
+VA00061,What does my daughter need to open an account?,ACCOUNT,age_limit,banking77_train
+VA00062,What is the age limit for an account?,ACCOUNT,age_limit,banking77_train
+VA00063,What is the process for setting up and account for my child?,ACCOUNT,age_limit,banking77_train
+VA00064,What's the youngest I can be to open an account?,ACCOUNT,age_limit,banking77_train
+VA00065,Am I able to top up with Apple Pay?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00066,Can I deposit money using Apple Pay?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00067,Can I top up with Google Pay?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00068,Can I top-up my google pay?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00069,Does my top up and apple pay work together?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00070,Google Pay Top up isn't working,CARDS,apple_pay_or_google_pay,banking77_train
+VA00071,Google Pay isn't working. What is wrong?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00072,"Help me please, My Apple Pay American Express top up does not work.",CARDS,apple_pay_or_google_pay,banking77_train
+VA00073,How can I get my Google pay top up to work?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00074,How do you Top Up on the apple watch?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00075,I can't get my Google Pay Top to work. Are there any issues on your end?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00076,I cannot get my google pay to work.,CARDS,apple_pay_or_google_pay,banking77_train
+VA00077,"I got my American Express in Apple Pay, why is top up not working in my country?",CARDS,apple_pay_or_google_pay,banking77_train
+VA00078,"I received my American Express in Apple Pay, is there a reason why top up is not functioning properly?",CARDS,apple_pay_or_google_pay,banking77_train
+VA00079,I want to top up my account. Can I do it with Google Pay?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00080,Why is top up not working for my apple pay app,CARDS,apple_pay_or_google_pay,banking77_train
+VA00081,is there a way to do top up with apple pay,CARDS,apple_pay_or_google_pay,banking77_train
+VA00082,need help with google pay top up,CARDS,apple_pay_or_google_pay,banking77_train
+VA00083,where do I top up my google pay?,CARDS,apple_pay_or_google_pay,banking77_train
+VA00084,Are there any ATM's near me that accept this card?,CASH,atm_support,banking77_train
+VA00085,Can I use the card at any cash machine?,CASH,atm_support,banking77_train
+VA00086,Can I use this card at any ATM?,CASH,atm_support,banking77_train
+VA00087,Can you tell me where I can withdraw money?,CASH,atm_support,banking77_train
+VA00088,Do I have to use a bank approved ATM to withdraw money?,CASH,atm_support,banking77_train
+VA00089,What ATMs take this card?,CASH,atm_support,banking77_train
+VA00090,What locations allow me to withdraw money?,CASH,atm_support,banking77_train
+VA00091,Where can I find Mastercard ATMs?,CASH,atm_support,banking77_train
+VA00092,Where is a ATM that accepts Mastercard?,CASH,atm_support,banking77_train
+VA00093,Where is a Mastercard ATM?,CASH,atm_support,banking77_train
+VA00094,Where is the closest ATM I can use?,CASH,atm_support,banking77_train
+VA00095,Which ATM's can I use to make a withdrawal?,CASH,atm_support,banking77_train
+VA00096,Will this card work at any ATM?,CASH,atm_support,banking77_train
+VA00097,Can i set up an auto top-up?,TOPUPS,automatic_top_up,banking77_train
+VA00098,Do you have an auto-top function and how do I use it if so?,TOPUPS,automatic_top_up,banking77_train
+VA00099,Do you have an option for auto top up?,TOPUPS,automatic_top_up,banking77_train
+VA00100,Does the app top up automatically?,TOPUPS,automatic_top_up,banking77_train
+VA00101,How can I add money automatically?,TOPUPS,automatic_top_up,banking77_train
+VA00102,I have a trip coming up and want to add money automatically.,TOPUPS,automatic_top_up,banking77_train
+VA00103,I want to use auto top-up. Is there a limit?,TOPUPS,automatic_top_up,banking77_train
+VA00104,"If there isn't much money left over, will it top-up automatically?",TOPUPS,automatic_top_up,banking77_train
+VA00105,Is auto top up available?,TOPUPS,automatic_top_up,banking77_train
+VA00106,Is there a limit on auto top-up?,TOPUPS,automatic_top_up,banking77_train
+VA00107,Is there a way to top-up when it reaches a certain balance?,TOPUPS,automatic_top_up,banking77_train
+VA00108,Is there an auto top up option?,TOPUPS,automatic_top_up,banking77_train
+VA00109,What are the restrictions on auto top-up?,TOPUPS,automatic_top_up,banking77_train
+VA00110,What is the limit on Auto top?,TOPUPS,automatic_top_up,banking77_train
+VA00111,What's the limit for auto top-up?,TOPUPS,automatic_top_up,banking77_train
+VA00112,"What, if any, is the limit  for auto top-up?",TOPUPS,automatic_top_up,banking77_train
+VA00113,Will the system automatically top up itself?,TOPUPS,automatic_top_up,banking77_train
+VA00114,when i travel can it top up automatically,TOPUPS,automatic_top_up,banking77_train
+VA00115,where can i located the auto top up function?,TOPUPS,automatic_top_up,banking77_train
+VA00116,"Although I transferred some money, it has not as of yet, arrived.",TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00117,"Can you tell me how long it would take, to make a transfer from France? I made one 2 days ago and its not there yet.",TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00118,Can you tell me why the transfer isn't showing up on my account?,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00119,Hello I have a UK account.  Can you please check if everything is alright with it?  I made a transfer a couple hours ago but it doesn't show up yet.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00120,"Hello, can you please inform me about international transfers? I am expecting a transfer I made from France two days ago and would like to know when it will arrive.",TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00121,"Hi, I am unable to see transaction in my account which i made couples of hours ago from my UK account. Please help me in this.",TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00122,"How long do transfers to international banks take? I made one to france a couple of days ago, but it's still not there.",TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00123,"How long does a transfer from a UK account take? I just made one and it doesn't seem to be working, wondering if everything is okay",TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00124,How long does it take for money to reach my account?,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00125,How long does transfers take?,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00126,I am still waiting on my bank transfer,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00127,I can't see a transfer to my account I made.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00128,I can't see the transfer that I put in.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00129,I completed a transfer that isn't showing up on my account.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00130,I had transferred some money but the balance hasn't changed.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00131,I just made a transfer from a UK account. How long does that typically take to show up? I just want to make sure it worked alright.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00132,"I just transferred some money into my account and do not see it updated yet, can you assist?",TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00133,I made a bank transfer and the balance hasn't updated yet.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00134,I made a transfer from France a couple days ago and don't see the transaction yet. How long does an international transfer take?,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00135,I recently transferred money to my account when will it show up?,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00136,I transferred some money but the balance stayed the same.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00137,I want to be sure that everything is okay here. I just made a transfer from a UK account and it is still not showing up. How long does this typically take?,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00138,I'm wondering how long it takes for my money to get to me after a bank transfer.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00139,There is a missing transfer on my account,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00140,Where is the money that I transferred.,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00141,Where is the transfer to my account?,TRANSFERS,balance_not_updated_after_bank_transfer,banking77_train
+VA00142,After trying to update my account balance yesterday by cheque it doesn't seem to working. Shouldn't the process be quicker? I need my account looked at because there appears to be a problem.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00143,I am still awaiting the money I put into my account this morning.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00144,"I am worried about the amount of my cheque, which should be credited to my account few days before. As i have already sent you the cheque.",TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00145,I can't see my cash deposit in my account.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00146,I deposited a cheque but I don't see the funds in my account.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00147,"I deposited a cheque, but the balance hasn't changed yet.",TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00148,I deposited money but my balance hasn't been updated yet.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00149,"I did a cash deposit to my account, but I am not seeing it on my statement.",TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00150,I recently deposited a cheque and cannot find the cash from it.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00151,I sent a check into the system but still haven't received the cash yet,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00152,I sent a cheque a few days ago and i noticed that no money has been put on my account. Can you please tell me the situation of my account?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00153,I've already sent the money out and still have not received money in my account.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00154,My balance is not right. It has not been updated for the cash or cheque deposit.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00155,My cash deposit from a week ago is still not in my account. Can you help me please?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00156,"My friend deposited $100 into my account, but it is not showing up!",TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00157,What happened to my cash deposit?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00158,What is going on? My balance still hasn't updated and it has been two weeks since I deposited my money!,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00159,When will I receive the cash payment from the check I deposited?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00160,Why did my cash deposit not show up?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00161,Why hasn't my balance been updated from the check deposit I made?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00162,Why is my last cheque deposit taking so long?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00163,Why is my money not in my account. I have already sent it out.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00164,Why isn't my cheque deposit showing on my account?  I though it would be faster and would like to to look into it and help.,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00165,Why isn't my deposit showing up?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00166,i used a check check yesterday to balance my account and it isn't showing up?,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00167,"the balance has not changed, but I have deposited some money",TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00168,why hasn't my cash arrived yet from my cheque?!,TOPUPS,balance_not_updated_after_cheque_or_cash_deposit,banking77_train
+VA00169,Am I allowed to transfer money to a beneficiary?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00170,"Hello I am unable to exchange the crypto currency through the app, i am very keen to buy. Please let me know the issue.    interested buying crypto currency but i am unable to purchase it through the application,i do want to do the exchange, Could you please let me know what is the problem?",TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00171,I could not transfer funds to a beneficiary; is there a problem with your software?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00172,I got a message that my transfer is not possible.  What is happening?  I need this to go through please.,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00173,I have made several unsuccessful attempts to make a transfer.  I'm getting frustrated at getting error messages and it not going through.,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00174,I need to move money to another beneficiary. Why is it not working?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00175,I tried transferring to an account but it didn't go through. What happened?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00176,I tried transferring to an account but it won't let me.,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00177,I was trying to purchase some crypto and the app won't allow me to do it. What's the deal with this? I really wanted to complete the exchange.,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00178,It shows that the transfer on my account wasn't allowed.,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00179,My attempted transfer keeps kicking back with an error message.  Could you please help me to resolve this?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00180,My transfer to another account was not allowed. Why is that?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00181,Payment did not process,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00182,"This is frustrating, I'm at work and my transfers are not going through. I keep getting an error message, I do not have time for this.",TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00183,What is the reason for my beneficiary to be disallowed?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00184,Why can't I transfer money to a beneficiery?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00185,Why can't I use this beneficiary?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00186,Why cant I send money to a beneficiary?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00187,Why couldn't I transfer to a beneficiairy?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00188,Why is a transfer to a beneficiary not possible?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00189,Why is my beneficiary not being allowed to get payment services?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00190,Why would I receive an error that my transfer isn't possible when I've done it before?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00191,Why would a transfer to a beneficiary not go through?,TRANSFERS,beneficiary_not_allowed,banking77_train
+VA00192,"Cancel my transfer, please.",TRANSFERS,cancel_transfer,banking77_train
+VA00193,"Could I please cancel my transfer, I paid it into the wrong account. I need to pay it into the right account by tomorrow.",TRANSFERS,cancel_transfer,banking77_train
+VA00194,How can I cancel a transfer I made,TRANSFERS,cancel_transfer,banking77_train
+VA00195,How can I revert a transaction from this morning?,TRANSFERS,cancel_transfer,banking77_train
+VA00196,How do I cancel a transfer?,TRANSFERS,cancel_transfer,banking77_train
+VA00197,How do I fix a transaction to the wrong account?,TRANSFERS,cancel_transfer,banking77_train
+VA00198,I accidentally made a payment to a wrong account. What should I do?,TRANSFERS,cancel_transfer,banking77_train
+VA00199,I did a transaction to a wrong account!,TRANSFERS,cancel_transfer,banking77_train
+VA00200,"I made a mistake of transferring, can I cancel my previous transfer?",TRANSFERS,cancel_transfer,banking77_train
+VA00201,I made a transaction to the wrong account!,TRANSFERS,cancel_transfer,banking77_train
+VA00202,I made a transfer into my account and now I need to cancel it,TRANSFERS,cancel_transfer,banking77_train
+VA00203,I need to cancel my recent transfer as soon as possible. I made an error there. Please help before it goes through.,TRANSFERS,cancel_transfer,banking77_train
+VA00204,I sent a payment to the wrong account number - can that transaction be reversed? I am worried about accidentally giving my money away.,TRANSFERS,cancel_transfer,banking77_train
+VA00205,"I stupidly initiated a rent payment from the wrong account yesterday. It can't be paid from that account, but it really needs to get paid on time. Am I able to move the payment to the right account?",TRANSFERS,cancel_transfer,banking77_train
+VA00206,I want to cancel a transaction from this morning.,TRANSFERS,cancel_transfer,banking77_train
+VA00207,I want to revert a transaction I did this morning,TRANSFERS,cancel_transfer,banking77_train
+VA00208,Is there a way to revert a transaction?,TRANSFERS,cancel_transfer,banking77_train
+VA00209,My transaction is on the wrong account.,TRANSFERS,cancel_transfer,banking77_train
+VA00210,Please can you block the transaction I just sent from my account? It was a payment but I accidently typed in the wrong details and think it might have gone to the wrong place.,TRANSFERS,cancel_transfer,banking77_train
+VA00211,Please help revert my transaction from this morning.,TRANSFERS,cancel_transfer,banking77_train
+VA00212,Please help!  The app won't let me cancel a money transfer.  I accidently sent money to an account that wasn't mine.  I need this cancelled immediately.,TRANSFERS,cancel_transfer,banking77_train
+VA00213,What do I need to do to cancel a transaction?,TRANSFERS,cancel_transfer,banking77_train
+VA00214,Where do I go to cancel a transaction?,TRANSFERS,cancel_transfer,banking77_train
+VA00215,Who do I call to cancel a transfer?,TRANSFERS,cancel_transfer,banking77_train
+VA00216,Are new cards available from China?,CARDS,card_about_to_expire,banking77_train
+VA00217,Are there restrictions on new cards in China?,CARDS,card_about_to_expire,banking77_train
+VA00218,Can I get a new card with new expiration date in China?,CARDS,card_about_to_expire,banking77_train
+VA00219,Does it cost much or take long to get a new card? Mine is about to expire.,CARDS,card_about_to_expire,banking77_train
+VA00220,How can I get a card sent to China?,CARDS,card_about_to_expire,banking77_train
+VA00221,How do I get a new card sent to China?,CARDS,card_about_to_expire,banking77_train
+VA00222,How do I go about ordering a new bank card?,CARDS,card_about_to_expire,banking77_train
+VA00223,How do I order a new card if my current one is about to expire?,CARDS,card_about_to_expire,banking77_train
+VA00224,I need to renew a card that's about to expire,CARDS,card_about_to_expire,banking77_train
+VA00225,"I think my card is expiring, what happens then?",CARDS,card_about_to_expire,banking77_train
+VA00226,Is ordering a new card from China available?,CARDS,card_about_to_expire,banking77_train
+VA00227,Is there a way to order a new card while in China?,CARDS,card_about_to_expire,banking77_train
+VA00228,"My card expires soon, will you send me one automatically?",CARDS,card_about_to_expire,banking77_train
+VA00229,My card is about to expire. What do I need to do to keep using my card?,CARDS,card_about_to_expire,banking77_train
+VA00230,My card's expiration date is close.,CARDS,card_about_to_expire,banking77_train
+VA00231,"My card's expiring a month from now, should I place an order for the new card?",CARDS,card_about_to_expire,banking77_train
+VA00232,Tell me how to replace my expired card.,CARDS,card_about_to_expire,banking77_train
+VA00233,"The expiration of my card is near, how do I order a new card?",CARDS,card_about_to_expire,banking77_train
+VA00234,want to get a new card in china,CARDS,card_about_to_expire,banking77_train
+VA00235,Can I tell what business will take this card?,CARDS,card_acceptance,banking77_train
+VA00236,Can I use my card while on vacation overseas?,CARDS,card_acceptance,banking77_train
+VA00237,Do you know which businesses will accept my card?,CARDS,card_acceptance,banking77_train
+VA00238,How can I know where my card will be accepted?,CARDS,card_acceptance,banking77_train
+VA00239,What retailers accept my card?,CARDS,card_acceptance,banking77_train
+VA00240,Where can I pay with my card?,CARDS,card_acceptance,banking77_train
+VA00241,Where can I use this card?,CARDS,card_acceptance,banking77_train
+VA00242,Where is this card accepted?,CARDS,card_acceptance,banking77_train
+VA00243,Which establishments will accept my card?,CARDS,card_acceptance,banking77_train
+VA00244,2 weeks ago I ordered my new card.  It isn't here.  What should I do?,CARDS,card_arrival,banking77_train
+VA00245,"A card has been sent to me, how do I track it?",CARDS,card_arrival,banking77_train
+VA00246,Can you tell me why I haven't received my new card yet?,CARDS,card_arrival,banking77_train
+VA00247,Can you track my card for me?,CARDS,card_arrival,banking77_train
+VA00248,Does the package with my card have tracking?,CARDS,card_arrival,banking77_train
+VA00249,How can I check on the delivery status of my card?,CARDS,card_arrival,banking77_train
+VA00250,How do I track the card you sent me?,CARDS,card_arrival,banking77_train
+VA00251,How long will it take for me to get my card?,CARDS,card_arrival,banking77_train
+VA00252,I am still waiting for my card.,CARDS,card_arrival,banking77_train
+VA00253,I haven't received my card.,CARDS,card_arrival,banking77_train
+VA00254,"I still haven't received my card after two weeks, is it lost?",CARDS,card_arrival,banking77_train
+VA00255,I still haven't received my card in the mail,CARDS,card_arrival,banking77_train
+VA00256,I'm still waiting for my card.,CARDS,card_arrival,banking77_train
+VA00257,Is my new bank card on the way and is there a way to track it?,CARDS,card_arrival,banking77_train
+VA00258,Is there a tracking number for the card you sent me?,CARDS,card_arrival,banking77_train
+VA00259,Is there a way to track my card?,CARDS,card_arrival,banking77_train
+VA00260,My card isn't here yet.,CARDS,card_arrival,banking77_train
+VA00261,"My card still hasn't arrived after two weeks, now what?",CARDS,card_arrival,banking77_train
+VA00262,Was there a way for me to get tracking for that?,CARDS,card_arrival,banking77_train
+VA00263,What do I need to do to get my new card which I have requested 2 weeks ago?,CARDS,card_arrival,banking77_train
+VA00264,What is the expected delivery date for my card?,CARDS,card_arrival,banking77_train
+VA00265,When did you send me my new card?,CARDS,card_arrival,banking77_train
+VA00266,Where is my credit card that was to be mailed?,CARDS,card_arrival,banking77_train
+VA00267,Are the delivery days flexible?  My schedule only allows me to be a available on specific dates.,CARDS,card_delivery_estimate,banking77_train
+VA00268,Can I choose when my card is delivered?,CARDS,card_delivery_estimate,banking77_train
+VA00269,Can I get my card fast tracked?,CARDS,card_delivery_estimate,banking77_train
+VA00270,Can I specify a day for my card to be delivered?,CARDS,card_delivery_estimate,banking77_train
+VA00271,How long is delivery to the US?,CARDS,card_delivery_estimate,banking77_train
+VA00272,How long should I wait for the card to arrive?,CARDS,card_delivery_estimate,banking77_train
+VA00273,How long will delivery to the US take?,CARDS,card_delivery_estimate,banking77_train
+VA00274,How long will it take to have my card mailed to me?,CARDS,card_delivery_estimate,banking77_train
+VA00275,How quickly can you get me my card?,CARDS,card_delivery_estimate,banking77_train
+VA00276,I ordered my card a couple weeks ago and haven't received it yet. When can I expect it?,CARDS,card_delivery_estimate,banking77_train
+VA00277,I would like to make sure it is delivered on a certain date.,CARDS,card_delivery_estimate,banking77_train
+VA00278,I'd like to have it delivered on Saturday.  Is that possible?,CARDS,card_delivery_estimate,banking77_train
+VA00279,What is your shipping policies for cards?,CARDS,card_delivery_estimate,banking77_train
+VA00280,When should I expect to receive my card?,CARDS,card_delivery_estimate,banking77_train
+VA00281,how long does delivery take?,CARDS,card_delivery_estimate,banking77_train
+VA00282,how long should I expect to wait for my card to arrive?,CARDS,card_delivery_estimate,banking77_train
+VA00283,how much to get my card in 2 days?,CARDS,card_delivery_estimate,banking77_train
+VA00284,Can I add a card to back into the app?,CARDS,card_linking,banking77_train
+VA00285,Can you show me where to link the new card?,CARDS,card_linking,banking77_train
+VA00286,How do I add a card on to the app?,CARDS,card_linking,banking77_train
+VA00287,How do I add an existing card to the app?,CARDS,card_linking,banking77_train
+VA00288,How do I get my card into the app?,CARDS,card_linking,banking77_train
+VA00289,How do I link an existing card?,CARDS,card_linking,banking77_train
+VA00290,How do I link my card in the app.,CARDS,card_linking,banking77_train
+VA00291,I deactivated my card but would like to reactivate it.,CARDS,card_linking,banking77_train
+VA00292,I found my card. How can I put it into my app?,CARDS,card_linking,banking77_train
+VA00293,"I found the card that I thought I lost, and I would like to reactivate it.",CARDS,card_linking,banking77_train
+VA00294,"I recently reported my card as missing/lost, and I just found it. Can I still use it?",CARDS,card_linking,banking77_train
+VA00295,I want my card I just received to show up in the app. How do I do that?,CARDS,card_linking,banking77_train
+VA00296,I want to link my new card. Can you help?,CARDS,card_linking,banking77_train
+VA00297,"I want to reactivate my card, I found it after thinking it was lost.",CARDS,card_linking,banking77_train
+VA00298,I would like to reactivate my card that I previously reported lost. I located the card this morning.,CARDS,card_linking,banking77_train
+VA00299,Is it possible to reactivate the card I thought I lost but found this morning in my jacket?,CARDS,card_linking,banking77_train
+VA00300,Is there a way to link the card i just got?,CARDS,card_linking,banking77_train
+VA00301,Is there any way to see my card in the app?,CARDS,card_linking,banking77_train
+VA00302,What is the process to link the new card?,CARDS,card_linking,banking77_train
+VA00303,Where in the app do I go to make my new card show up?,CARDS,card_linking,banking77_train
+VA00304,You sent me a card and now I want to link it.,CARDS,card_linking,banking77_train
+VA00305,Can I use app to reset PIN attempts?,CARDS,card_not_working,banking77_train
+VA00306,How come my card doesn't work anymore?,CARDS,card_not_working,banking77_train
+VA00307,I can't use my card for anything,CARDS,card_not_working,banking77_train
+VA00308,I have not been able to use this card.,CARDS,card_not_working,banking77_train
+VA00309,I tried to purchase airline tickets online this morning and my card information isn't working. Is there something going on with my account?,CARDS,card_not_working,banking77_train
+VA00310,I tried using my card at multiple vendors and now it's not working.,CARDS,card_not_working,banking77_train
+VA00311,My card hasn't been working when I try to use it.,CARDS,card_not_working,banking77_train
+VA00312,My card stopped working after multiple transactions. Why?,CARDS,card_not_working,banking77_train
+VA00313,My card won't work at all for anything.,CARDS,card_not_working,banking77_train
+VA00314,Need help to get my card to work.,CARDS,card_not_working,banking77_train
+VA00315,Please help.  The card won't work.,CARDS,card_not_working,banking77_train
+VA00316,The card that I have isn't working. This is the physical card.,CARDS,card_not_working,banking77_train
+VA00317,WHAT IS THE MAIN REASON OF THIS PROBLEM,CARDS,card_not_working,banking77_train
+VA00318,What do I do if the machine rejects my card?,CARDS,card_not_working,banking77_train
+VA00319,What do I do?  My card is broken.,CARDS,card_not_working,banking77_train
+VA00320,Why is my card not working anymore?,CARDS,card_not_working,banking77_train
+VA00321,Why won't my card work anymore?,CARDS,card_not_working,banking77_train
+VA00322,A fee came along with me paying with card,CHARGES,card_payment_fee_charged,banking77_train
+VA00323,After I used my card I saw I was charged a fee for using it,CHARGES,card_payment_fee_charged,banking77_train
+VA00324,An extra fee has been added to my card payment is this correct?,CHARGES,card_payment_fee_charged,banking77_train
+VA00325,Do you have charges now when you pay with a card?,CHARGES,card_payment_fee_charged,banking77_train
+VA00326,"Hi, I am new to this. Are there any additional fees or charges that I should be aware of? I was looking through the app and I thought I saw something in regards to fee-free allowances.",CHARGES,card_payment_fee_charged,banking77_train
+VA00327,How do I know which payments I make will have additional fees? Where can I find this information online?,CHARGES,card_payment_fee_charged,banking77_train
+VA00328,I don't understand why I was charged an additional fee for this service. Can you clarify?,CHARGES,card_payment_fee_charged,banking77_train
+VA00329,I made a purchase but never expected to see a fee charged for the transaction.,CHARGES,card_payment_fee_charged,banking77_train
+VA00330,I noticed a new fee on my account. I didn't know there were fees for these payments. What is the policy?,CHARGES,card_payment_fee_charged,banking77_train
+VA00331,I noticed an extra fee when I paid with my card.,CHARGES,card_payment_fee_charged,banking77_train
+VA00332,I paid with my card and ended up being charged a fee.,CHARGES,card_payment_fee_charged,banking77_train
+VA00333,I recently bought an item using my card and I was charged an extra fee why is this?,CHARGES,card_payment_fee_charged,banking77_train
+VA00334,I think a fee was applied for paying with a card.,CHARGES,card_payment_fee_charged,banking77_train
+VA00335,I wanted to know why i got an additional fee when i use my card.,CHARGES,card_payment_fee_charged,banking77_train
+VA00336,"Is there a fee for making a payment? If so, let me know why.",CHARGES,card_payment_fee_charged,banking77_train
+VA00337,Let me know when applying extra charges for payments. I just checked the app and saw a fee that I wasn't warned about.,CHARGES,card_payment_fee_charged,banking77_train
+VA00338,"My card is showing a fee from when I used it, but I thought this card was supposed to be fee free?",CHARGES,card_payment_fee_charged,banking77_train
+VA00339,My card was charged more than expected.,CHARGES,card_payment_fee_charged,banking77_train
+VA00340,There was a fee charged when I paid with my card.,CHARGES,card_payment_fee_charged,banking77_train
+VA00341,"When using my card I was charged a fee for doing so, why?",CHARGES,card_payment_fee_charged,banking77_train
+VA00342,Who charged me a fee for paying by card?,CHARGES,card_payment_fee_charged,banking77_train
+VA00343,Why am I charged a fee when using my debit or credit card?,CHARGES,card_payment_fee_charged,banking77_train
+VA00344,Why did I get charged a fee on my card?,CHARGES,card_payment_fee_charged,banking77_train
+VA00345,Why have I been charged a small fee to use my card?,CHARGES,card_payment_fee_charged,banking77_train
+VA00346,Why is this fee being charged to me after using my card?,CHARGES,card_payment_fee_charged,banking77_train
+VA00347,Why was I charged for payments? You didn't warn me about additional fees.,CHARGES,card_payment_fee_charged,banking77_train
+VA00348,Why was there an extra charge because I used my card to pay?,CHARGES,card_payment_fee_charged,banking77_train
+VA00349,"Why, when paying with the card, was I charged an extra fee?",CHARGES,card_payment_fee_charged,banking77_train
+VA00350,A payment I didn't do shows in my app,FRAUD,card_payment_not_recognised,banking77_train
+VA00351,A random charge got added to my card,FRAUD,card_payment_not_recognised,banking77_train
+VA00352,Could you please put a freeze on my card?  There are some payments on it that I don't know where they came from.,FRAUD,card_payment_not_recognised,banking77_train
+VA00353,I didn't do a payment and I have it now.,FRAUD,card_payment_not_recognised,banking77_train
+VA00354,I didn't make this payment and it's on my app,FRAUD,card_payment_not_recognised,banking77_train
+VA00355,I don't recognize this payment,FRAUD,card_payment_not_recognised,banking77_train
+VA00356,I have an unusual payment in my statement,FRAUD,card_payment_not_recognised,banking77_train
+VA00357,I just looked over my statement and I don't recognize the name of a card payment.,FRAUD,card_payment_not_recognised,banking77_train
+VA00358,I looked at my statement and found a payment I and found a mistake.,FRAUD,card_payment_not_recognised,banking77_train
+VA00359,I'm noticing a payment/purchase at a company that I don't recognise.,FRAUD,card_payment_not_recognised,banking77_train
+VA00360,I'm worried that my card has been compromised because I see a payment that I didn't make.,FRAUD,card_payment_not_recognised,banking77_train
+VA00361,My app is displaying a payment I didn't make,FRAUD,card_payment_not_recognised,banking77_train
+VA00362,The App shows a fraudulent payment made on my account.,FRAUD,card_payment_not_recognised,banking77_train
+VA00363,There are a couple of payments with my card shown in the app that I really didn't make myself. Why is it happened?,FRAUD,card_payment_not_recognised,banking77_train
+VA00364,"There are a couple payments with my card shown in the app that i really didn't make myself. What's going on with this, does someone has access to my card?!",FRAUD,card_payment_not_recognised,banking77_train
+VA00365,"There are charges on my card from the past few day I am pretty sure I didnt make, can you please freeze it for me? How do I get my money returned since it wasnt me?",FRAUD,card_payment_not_recognised,banking77_train
+VA00366,There is a payment in the app that I did not approve,FRAUD,card_payment_not_recognised,banking77_train
+VA00367,There is payment showing that I didn't do.,FRAUD,card_payment_not_recognised,banking77_train
+VA00368,There's a payment in the app that I didn't authorize.,FRAUD,card_payment_not_recognised,banking77_train
+VA00369,"There's a payment with my card that I definitely didn't do myself, never seen that name before.",FRAUD,card_payment_not_recognised,banking77_train
+VA00370,There's a payment with my card that I didn't perform. I don't know that name shown.,FRAUD,card_payment_not_recognised,banking77_train
+VA00371,They is a payment I don't recognize on my statement.,FRAUD,card_payment_not_recognised,banking77_train
+VA00372,This card payment isn't is recognition.,FRAUD,card_payment_not_recognised,banking77_train
+VA00373,"What is this card payment, I do not recognize it.",FRAUD,card_payment_not_recognised,banking77_train
+VA00374,i didnt do this charge,FRAUD,card_payment_not_recognised,banking77_train
+VA00375,Can you change the rate for the item I bought in a different currency as it is wrong?,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00376,I bought an item and the exchange rate was wrong.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00377,I bought an item at the wrong exchange rate.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00378,I bought an item then noticed the exchange rate was wrong.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00379,"I have been charged to much for the object I bought when abroad, the exchange rate seems to be wrong.",CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00380,I purchased an item and the exchange rate was wrong,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00381,I purchased something abroad and the incorrect exchange rate was applied.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00382,I received the wrong exchange rate for an item i bought.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00383,I think the currency exchange that's been applied is wrong.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00384,I think there was an error in your exchange rate.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00385,I used foreign currency to buy something and I think the rate applied is incorrect.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00386,My exchange rate was wrong for an Item I bought!,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00387,My foreign currency exchange has been applied incorrectly.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00388,My payment had a wrong exchange rate.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00389,Please check the exchange rate for my payment last Saturday. I believe I have been overcharged.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00390,The exchange rate applied is wrong for my international purchase.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00391,The item i bought exchanged rate was incorrect.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00392,The rate applied to my purchase in a foreign currency was wrong.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00393,There was a problem with the exchange rate on a purchase.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00394,They used the wrong rate when I made a purchase with foreign currency.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00395,"When I bought something abroad, the exchange rate was wrong.",CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00396,Why is your exchange rate so bad?,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00397,Why was the exchange rate so wrong when I bought something!,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00398,Why was the wrong rate applied when I bought something in a different currency?,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00399,You did not give me the correct exchange rate for an item that I bought.,CHARGES,card_payment_wrong_exchange_rate,banking77_train
+VA00400,An ATM machine didn't give me back my card.,CASH,card_swallowed,banking77_train
+VA00401,How can I get my card out of the stupid ATM that ate it?,CASH,card_swallowed,banking77_train
+VA00402,How do I get my card back quickly from a bank machine that it?,CASH,card_swallowed,banking77_train
+VA00403,The ATM ate my card; how do I get a new one?,CASH,card_swallowed,banking77_train
+VA00404,The ATM did not give me my card back?,CASH,card_swallowed,banking77_train
+VA00405,What do I do if I can't get my card out of the ATM?,CASH,card_swallowed,banking77_train
+VA00406,What should I do since my card is trapped in the ATM?,CASH,card_swallowed,banking77_train
+VA00407,Who do I talk to about the ATM swallowing my card?,CASH,card_swallowed,banking77_train
+VA00408,lost my card in atm,CASH,card_swallowed,banking77_train
+VA00409,A percentage fee was charged to my withdrawal.,CHARGES,cash_withdrawal_charge,banking77_train
+VA00410,Are there ATM fees?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00411,Are there charges for cash withdrawals?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00412,How come I got to pay to get my money from the ATM?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00413,How much can I withdrawal in one month without incurring fees?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00414,"I just took some cash out of a cash machine in Heathrow airport because I wanted to buy some new sunglasses for my holiday but you've added a fee to the withdrawal, what is this?",CHARGES,cash_withdrawal_charge,banking77_train
+VA00415,"I want to get some cash from the ATM using my card but I dont want to be charged any fees. Ive taken some money out before with no fees, but recently Ive been getting charged. Why?",CHARGES,cash_withdrawal_charge,banking77_train
+VA00416,I was charged for getting cash.,CHARGES,cash_withdrawal_charge,banking77_train
+VA00417,I was recently charged for withdrawing money from my bank ATM. How can that be possible when I haven't been charged for using it before?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00418,Is there a cash withdrawal fee? Because I just got charged?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00419,Is there a reason I was charged an extra fee for using the ATM?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00420,"The ATM charged me an extra fee, Why?",CHARGES,cash_withdrawal_charge,banking77_train
+VA00421,There was an extra fee on my account when I got cash.,CHARGES,cash_withdrawal_charge,banking77_train
+VA00422,WHY IS THERE AN EXTRA FEE FOR USING THE ATM??!!!,CHARGES,cash_withdrawal_charge,banking77_train
+VA00423,What is the fee for a cash withdrawal?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00424,Why am I being charged for getting cash?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00425,Why am I charged to get money from the ATM?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00426,Why am i being charged for withdrawing cash funds?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00427,Why did I get a fee for getting cash?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00428,Why did I get charged for withdrawing cash?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00429,Why have I been charged a fee for cash withdrawal?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00430,Why was I charged an extra fee when using an ATM?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00431,Why was I charged for getting cash?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00432,Why was I charged when taking out money?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00433,Why was i charged for making a withdrawal? After i went grocery shopping i withdrew some money from my account and now there is another charge.,CHARGES,cash_withdrawal_charge,banking77_train
+VA00434,Why was there a fee when I pulled cash?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00435,Why was there an extra charge with the withdrawal of my money?,CHARGES,cash_withdrawal_charge,banking77_train
+VA00436,"A 500 pound cash withdrawal was just made from my account, but I didn't make it. I am pretty sure my card has been compromised - can you help me?",FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00437,Help!  The app says I took out cash but I didn't!,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00438,"Help! I think someone has a copy of my card - I still have my card, but a five hundred pound cash withdrawal that I didn't authorize is shown on my account.",FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00439,I AM MISSING CASH FROM MY BANK ACCOUNT ACCORDING TO MY APP,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00440,I did not get the cash that is showing up in my app.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00441,I didn't withdraw the amount of cash that is showing up in the app.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00442,I got a notice from my app that I withdrew cash but I don't remember doing so. How do I fix this?,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00443,I have a cash withdrawal in my statement. Why is that?,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00444,I need my card frozen cause it was used without my consent to take money out. It was in an odd place.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00445,I need your help immediately.  There is a 500£ cash withdrawal that I know nothing about.  I think my account has become compromised.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00446,"I saw on the app that a cash withdrawal was completed on my account; however, I did not complete it.",FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00447,I saw there is a cash withdrawal from my account via the app which I did not complete.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00448,I see an unauthorized withdraw.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00449,I think somebody made an unauthorized copy of my card.  My account has a cash withdrawal for 500£ that I did not make.  Please help.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00450,I was checking my account when I saw a $500 cash withdraw that I know I didn't do.  I have my card so I don't understand how this happened.  Please help me.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00451,"My bank app said that I got cash from an ATM, but that's a mistake.",FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00452,My wallet got stolen a couple hours ago and now I've seen there already is a withdrawal. Help this is absolutely urgent I don't want to loose more money,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00453,Please help me figure out the reason for the odd withdrawal amount from my account?,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00454,Some cash has been withdrawn but I didn't do it.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00455,"Someone has a copy of my card. I have my card with me, but someone just made a 500£ cash withdrawal. Help me.",FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00456,There are funds showing in my app that I did not receive.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00457,There is a cash withdrawal on my statement that I did not make,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00458,There's a cash withdrawal I didn't make,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00459,What is this withdrawal as I do not remember making it.,FRAUD,cash_withdrawal_not_recognised,banking77_train
+VA00460,"
+Which cash machines will allow me to change my PIN?",CARDS,change_pin,banking77_train
+VA00461,At what ATM can I change my PIN?,CARDS,change_pin,banking77_train
+VA00462,Can I change my PIN without going to a bank branch?,CARDS,change_pin,banking77_train
+VA00463,Can I change my PIN without going to a bank?,CARDS,change_pin,banking77_train
+VA00464,"Can I change my pin at ATMs?  If so, what ones?",CARDS,change_pin,banking77_train
+VA00465,Can my PIN changed remotely without visiting a bank?,CARDS,change_pin,banking77_train
+VA00466,Do I have to change my PIN at a bank?,CARDS,change_pin,banking77_train
+VA00467,How can I change my Rowlock ?,CARDS,change_pin,banking77_train
+VA00468,How do I change my card PIN?,CARDS,change_pin,banking77_train
+VA00469,"I can't freeze my account as I need the card as I am traveling, how do I change my pin?",CARDS,change_pin,banking77_train
+VA00470,I have been travelling overseas and I need to change my PIN. Can you tell me how this is done?,CARDS,change_pin,banking77_train
+VA00471,I want to change my pin number from an ATM. Is this possible?,CARDS,change_pin,banking77_train
+VA00472,I want to choose a new PIN.,CARDS,change_pin,banking77_train
+VA00473,If I want to can I set up a new PIN?,CARDS,change_pin,banking77_train
+VA00474,Is it possible for me to change my PIN number?,CARDS,change_pin,banking77_train
+VA00475,Tell me what ATMs allow me to change my PIN.,CARDS,change_pin,banking77_train
+VA00476,Which countries can I change my PIN in?,CARDS,change_pin,banking77_train
+VA00477,Your ATM pin can be changed at any VISA or MasterCard ATM with PIN services. Certain countries don't support ATM pin changes.,CARDS,change_pin,banking77_train
+VA00478,How do I stop fraud to my account?,FRAUD,compromised_card,banking77_train
+VA00479,I believe that someone is using my card without my knowledge!,FRAUD,compromised_card,banking77_train
+VA00480,I don't recognize some transactions.  Is someone else using it?,FRAUD,compromised_card,banking77_train
+VA00481,I think my card has been compromised in some way.,FRAUD,compromised_card,banking77_train
+VA00482,I think that somebody is utilizing my card without my authorization!,FRAUD,compromised_card,banking77_train
+VA00483,I want to cancel my card. I think someone else is using it.,FRAUD,compromised_card,banking77_train
+VA00484,"It looks like someone besides me ordered something with my card, what should I do?",FRAUD,compromised_card,banking77_train
+VA00485,My card data has been exposed.,FRAUD,compromised_card,banking77_train
+VA00486,My card must have used my card as there are some transactions that I haven't done myself..,FRAUD,compromised_card,banking77_train
+VA00487,Someone besides me might be using my card.,FRAUD,compromised_card,banking77_train
+VA00488,Someone might be using my card.  What should I do?,FRAUD,compromised_card,banking77_train
+VA00489,card is being used by someone else,FRAUD,compromised_card,banking77_train
+VA00490,"my card details could be stolen, as i didnt make these transactions",FRAUD,compromised_card,banking77_train
+VA00491,How can I fix my card if the contactless function didn't work this morning?,CARDS,contactless_not_working,banking77_train
+VA00492,I'm confused ass to why my contactless is not working.,CARDS,contactless_not_working,banking77_train
+VA00493,I'm confused. My contactless is suddenly not working anywhere that I try to use it. How do I fix it?,CARDS,contactless_not_working,banking77_train
+VA00494,The contactless payments are not working.,CARDS,contactless_not_working,banking77_train
+VA00495,"What is the reason when I tried to pay contactless at the bus, it didnt work?",CARDS,contactless_not_working,banking77_train
+VA00496,"Although I am not located in the UK area, may i still receive a card?",ACCOUNT,country_support,banking77_train
+VA00497,Are your cards supported in the EU?,ACCOUNT,country_support,banking77_train
+VA00498,As far as courtries go which ones are supported?,ACCOUNT,country_support,banking77_train
+VA00499,Can I have a card even if I am not living in the UK?,ACCOUNT,country_support,banking77_train
+VA00500,Can I use my card in Austria?,ACCOUNT,country_support,banking77_train
+VA00501,Can I use this all over the world?,ACCOUNT,country_support,banking77_train
+VA00502,Can the card be mailed to Europe?,ACCOUNT,country_support,banking77_train
+VA00503,I don't live in the UK. Can I still get a card?,ACCOUNT,country_support,banking77_train
+VA00504,I live in Germany. Is that one of the countries you are in? What other countries are you in?,ACCOUNT,country_support,banking77_train
+VA00505,"I need to get a card, but I live in the US.",ACCOUNT,country_support,banking77_train
+VA00506,"I'm not in the UK, but can I still get a card?",ACCOUNT,country_support,banking77_train
+VA00507,Please tell me how to get a card if I reside in the US.,ACCOUNT,country_support,banking77_train
+VA00508,What countries are getting support?,ACCOUNT,country_support,banking77_train
+VA00509,What countries are you supporting?,ACCOUNT,country_support,banking77_train
+VA00510,What countries can I use the card in?,ACCOUNT,country_support,banking77_train
+VA00511,What countries do you operate in?,ACCOUNT,country_support,banking77_train
+VA00512,You provide support in what countries?,ACCOUNT,country_support,banking77_train
+VA00513,can I use it all over the world?,ACCOUNT,country_support,banking77_train
+VA00514,can i get a card if I live in the usa?,ACCOUNT,country_support,banking77_train
+VA00515,Card payment didn't go through.,CARDS,declined_card_payment,banking77_train
+VA00516,Explain the payment that was declined!,CARDS,declined_card_payment,banking77_train
+VA00517,For some reason my card payment hasn't worked. what can I do to look into that?,CARDS,declined_card_payment,banking77_train
+VA00518,I had a card payment that was declined.  Why?,CARDS,declined_card_payment,banking77_train
+VA00519,I had a decline on my card. Why?,CARDS,declined_card_payment,banking77_train
+VA00520,I just got my new card and tried using it and it was declined?,CARDS,declined_card_payment,banking77_train
+VA00521,I made a card payment but it didn't work. Why not?,CARDS,declined_card_payment,banking77_train
+VA00522,I was so embarrassed. Why didn't my payment clear?,CARDS,declined_card_payment,banking77_train
+VA00523,I'm not sure why the card payment didn't work.,CARDS,declined_card_payment,banking77_train
+VA00524,My card couldn't pay in a shop.,CARDS,declined_card_payment,banking77_train
+VA00525,My card didn't go through.  It doesn't make sense.  You told me that everything was ok.,CARDS,declined_card_payment,banking77_train
+VA00526,My card payment did not go through.,CARDS,declined_card_payment,banking77_train
+VA00527,My card payment has been declined,CARDS,declined_card_payment,banking77_train
+VA00528,My card would not work at a shop.,CARDS,declined_card_payment,banking77_train
+VA00529,"My payment has been declined!! What's going on, I thought everything was alright and working well?",CARDS,declined_card_payment,banking77_train
+VA00530,The card payment is declined.  Please inform me why.,CARDS,declined_card_payment,banking77_train
+VA00531,When I tried to pay in a store my card din't work,CARDS,declined_card_payment,banking77_train
+VA00532,Why does is payment not going through? Did my account get frozen or some other issue I don't know about. What can I do to fix this problem?,CARDS,declined_card_payment,banking77_train
+VA00533,Why is my payment declined? It looked like everything worked ok and my account was fine.,CARDS,declined_card_payment,banking77_train
+VA00534,Why would a card payment be declined?,CARDS,declined_card_payment,banking77_train
+VA00535,Why would my card payment not work?,CARDS,declined_card_payment,banking77_train
+VA00536,is there a reason that my payment didnt go through,CARDS,declined_card_payment,banking77_train
+VA00537,"my payment was rejected, do you know why?",CARDS,declined_card_payment,banking77_train
+VA00538,"Hi, In morning, i was trying to withdraw money from my card, but it got declined. So far it was working fine. Could you please check my card.",CASH,declined_cash_withdrawal,banking77_train
+VA00539,How come I can't get money at the ATM,CASH,declined_cash_withdrawal,banking77_train
+VA00540,I attempted to get cash in the ATM but I was denied,CASH,declined_cash_withdrawal,banking77_train
+VA00541,I can't get the ATM to give me any cash,CASH,declined_cash_withdrawal,banking77_train
+VA00542,I can't withdraw money,CASH,declined_cash_withdrawal,banking77_train
+VA00543,I cant get money out of the ATM with my card.  I just put my card in the ATM but it will not allow me to take any money out.  What do I need to do to fix this?,CASH,declined_cash_withdrawal,banking77_train
+VA00544,I just had my card get declined at the ATM! I need to get money out but I am unable to.  Why has this happened?,CASH,declined_cash_withdrawal,banking77_train
+VA00545,I might need a new card because it's not working at any of the ATMs. I don't think ive used all my money. Why is it doing this?,CASH,declined_cash_withdrawal,banking77_train
+VA00546,I tried to use my card to withdrawal money from the ATM in Notting Hill but it didn't work. This is the first time I've tried using it. Is my card working?,CASH,declined_cash_withdrawal,banking77_train
+VA00547,I tried to withdraw cash from the ATM machine and it did not work. Can you tell me why?,CASH,declined_cash_withdrawal,banking77_train
+VA00548,"I tried to withdraw cash, but got declined!",CASH,declined_cash_withdrawal,banking77_train
+VA00549,I was not able to use the ATM to get cash,CASH,declined_cash_withdrawal,banking77_train
+VA00550,I'm trying to take money from my account but its not letting me. Help!,CASH,declined_cash_withdrawal,banking77_train
+VA00551,Is my card broken? I can't get cash out of the ATM,CASH,declined_cash_withdrawal,banking77_train
+VA00552,Is the ATM broken? I can't get cash from it.,CASH,declined_cash_withdrawal,banking77_train
+VA00553,"My card has been declined by two separate ATM, and I'm worried something is wrong with my account. Would you please see if my account is okay?",CASH,declined_cash_withdrawal,banking77_train
+VA00554,The ATM machines keep declining my card and I don't know why. I thought I had money in my account. Why is this happening?,CASH,declined_cash_withdrawal,banking77_train
+VA00555,The atm wouldn't give out cash,CASH,declined_cash_withdrawal,banking77_train
+VA00556,This is the first time I've tried to get my money out of an ATM and it didn't work. Please give me my money,CASH,declined_cash_withdrawal,banking77_train
+VA00557,Where did my money go? I'm not able to withdraw it from my ATM.,CASH,declined_cash_withdrawal,banking77_train
+VA00558,Why couldn't I get cash from an ATM?,CASH,declined_cash_withdrawal,banking77_train
+VA00559,Why couldn't I make a withdrawal from the ATM?,CASH,declined_cash_withdrawal,banking77_train
+VA00560,Why was my cash withdrawal declined by the ATM?,CASH,declined_cash_withdrawal,banking77_train
+VA00561,Why would the ATM machine fail to give me the cash withdrawal I requested?,CASH,declined_cash_withdrawal,banking77_train
+VA00562,Why wouldn't the ATM give me my money?,CASH,declined_cash_withdrawal,banking77_train
+VA00563,why wouldnt the atm give me money,CASH,declined_cash_withdrawal,banking77_train
+VA00564,"Hello. My credit keeps being declined, last night and again today, as I try to buy something. What is the status of my card?",TRANSFERS,declined_transfer,banking77_train
+VA00565,"Hi, during online shopping payment is getting declined yesterday and today as well. Please check the issue.",TRANSFERS,declined_transfer,banking77_train
+VA00566,I didn't see any reason why my transfer was declined. What gives?,TRANSFERS,declined_transfer,banking77_train
+VA00567,"I get a ""decline"" message when doing a transfer",TRANSFERS,declined_transfer,banking77_train
+VA00568,"I had everything lined up to make a transfer, and then it rejected it.",TRANSFERS,declined_transfer,banking77_train
+VA00569,I have been trying to make a transfer and it won't go through. I have checked all the receipts and its all correct but still won't let me do it.,TRANSFERS,declined_transfer,banking77_train
+VA00570,I saw that my transfer was declined.,TRANSFERS,declined_transfer,banking77_train
+VA00571,I've made more than one attempt to make a purchase and the card keeps getting declined. Why do you keep denying my transfers?,TRANSFERS,declined_transfer,banking77_train
+VA00572,"It's declining my transfers. Normally this works, but my card is being declined now and I've tried more than once.",TRANSFERS,declined_transfer,banking77_train
+VA00573,My transfer was declined. What might the reason be?,TRANSFERS,declined_transfer,banking77_train
+VA00574,"My transfers keep on getting declined. My card was working fine up until now, however it has suddenly stopped working. Why is this?",TRANSFERS,declined_transfer,banking77_train
+VA00575,"Unable to complete transfer, states 'declined'",TRANSFERS,declined_transfer,banking77_train
+VA00576,What are the reasons for a declined transfer?,TRANSFERS,declined_transfer,banking77_train
+VA00577,"What do I do with my ""decline"" message on a transfer?",TRANSFERS,declined_transfer,banking77_train
+VA00578,What would be a reason my transfer got declined?,TRANSFERS,declined_transfer,banking77_train
+VA00579,Why are my transfers being declined? It normally works but now it's declining my card. I've tried it a few times but it's still not working.,TRANSFERS,declined_transfer,banking77_train
+VA00580,Why are my transfers getting declined?  I havent had a problem in the past.,TRANSFERS,declined_transfer,banking77_train
+VA00581,Why did you decline my transfer?,TRANSFERS,declined_transfer,banking77_train
+VA00582,Why do transfers get declined?,TRANSFERS,declined_transfer,banking77_train
+VA00583,Why would I get a decline message in a transfer?,TRANSFERS,declined_transfer,banking77_train
+VA00584,A false direct debit payment is showing in my app,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00585,"Hi, i found a large amount payment in my old statements which i am sure was not made by me. I am aware that the time has passed but is there a way to raise a dispute for this payment now?",FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00586,How long after I receive my statement can I dispute payments on it?,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00587,I didn't set up a direct debit payment on my account.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00588,I don't recognize this debit transaction in my billing statement?,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00589,I have an unfamiliar direct debit in my statement.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00590,"I have an unknown debit charge in my statement, why?",FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00591,I just found a payment from a while back in my account that I didn't make.  Can I still dispute it even though it was a couple of months ago?,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00592,I see a charge for a direct debit that was not me.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00593,I see a direct debit charge that I did not approve,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00594,I see a direct debit payment on my app that I did not do,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00595,I see a direct debit payment on my statement that wasn't me,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00596,I see a direct debit that isn't mine? How can I get my money back?,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00597,Please help me regarding a direct debit in the app that I don't recognize.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00598,Purchases I did not make are appearing in my bank statement?,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00599,There is a direct debit charge on my account that is not mine.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00600,There is a direct debit payment on my account that I didn't authorize.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00601,There is a payment showing that I know I didn't make. I didn't use my card that day and I'm sure of it. Can you please cancel that transaction and return my money? Thankyou,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00602,There is a transaction showing in my app that I did not make as I have not used that card all day.  Please reimburse this amount to my account.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00603,There was a direct debit transaction I have don't think should be there.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00604,There was a strange transaction made on my account a couple weeks ago by a seller I don't recognize. May you please check on this transaction for me.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00605,Unusual direct deposit,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00606,Weird Direct Debit payment,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00607,Why is there a direct debit fee in the App when I didn't do it?,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00608,Why is there a direct debit to my account? I didn't do that.,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00609,"hey, I think someone stole my card numbers. There is a purchase showing up on my app from a store pretty far away from me.. I really need that money back to pay my rent.",FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00610,what is the matter?,FRAUD,direct_debit_payment_not_recognised,banking77_train
+VA00611,Are there any places that I can't use the disposable cards at?,CARDS,disposable_card_limits,banking77_train
+VA00612,Are there any restrictions for the disposable cards that I need to be aware of?,CARDS,disposable_card_limits,banking77_train
+VA00613,Can I have more disposable cards?,CARDS,disposable_card_limits,banking77_train
+VA00614,Can you give me the restrictions of the disposable cards?,CARDS,disposable_card_limits,banking77_train
+VA00615,Could you tell me about the restrictions that are on the disposable cards?,CARDS,disposable_card_limits,banking77_train
+VA00616,Do the disposable cards have any restrictions?,CARDS,disposable_card_limits,banking77_train
+VA00617,How can many disposable cards can I have per day?,CARDS,disposable_card_limits,banking77_train
+VA00618,I am required to make several disposable cards every day.,CARDS,disposable_card_limits,banking77_train
+VA00619,I have to make more then a few disposable cards per day.,CARDS,disposable_card_limits,banking77_train
+VA00620,I need more than one disposable card,CARDS,disposable_card_limits,banking77_train
+VA00621,Is there a limit to a disposable virtual card?,CARDS,disposable_card_limits,banking77_train
+VA00622,Is there a limit to using a disposable virtual card?,CARDS,disposable_card_limits,banking77_train
+VA00623,What are the disposable card limits?,CARDS,disposable_card_limits,banking77_train
+VA00624,What are the limitations on the disposable cards?,CARDS,disposable_card_limits,banking77_train
+VA00625,What is the limit on disposable cards?,CARDS,disposable_card_limits,banking77_train
+VA00626,What is the most amount of disposable cards allowable?,CARDS,disposable_card_limits,banking77_train
+VA00627,"i am not a premium customer but i want a virtual card, how do i get it",CARDS,disposable_card_limits,banking77_train
+VA00628,let me know how many disposable cards I can have?,CARDS,disposable_card_limits,banking77_train
+VA00629,Am I able to modify my account details?,ACCOUNT,edit_personal_details,banking77_train
+VA00630,Can I change my address?,ACCOUNT,edit_personal_details,banking77_train
+VA00631,Can I change my details because I moved?,ACCOUNT,edit_personal_details,banking77_train
+VA00632,How can I change my account details?,ACCOUNT,edit_personal_details,banking77_train
+VA00633,How do I edit my personal details?,ACCOUNT,edit_personal_details,banking77_train
+VA00634,How do I modify my account details?,ACCOUNT,edit_personal_details,banking77_train
+VA00635,How would I be able to make changes to my personal details?,ACCOUNT,edit_personal_details,banking77_train
+VA00636,How would I change my details?,ACCOUNT,edit_personal_details,banking77_train
+VA00637,I moved and need to change my personal information.,ACCOUNT,edit_personal_details,banking77_train
+VA00638,I moved so I need to change my address. How do I do that?,ACCOUNT,edit_personal_details,banking77_train
+VA00639,I need to change my last name on my account because I just got married.,ACCOUNT,edit_personal_details,banking77_train
+VA00640,I need to update my phone number.,ACCOUNT,edit_personal_details,banking77_train
+VA00641,I would like to alter my personal details.,ACCOUNT,edit_personal_details,banking77_train
+VA00642,I would like to change my address.,ACCOUNT,edit_personal_details,banking77_train
+VA00643,I've just got married and want to change my name.,ACCOUNT,edit_personal_details,banking77_train
+VA00644,Where do I go to change my account details?,ACCOUNT,edit_personal_details,banking77_train
+VA00645,Why can't I edit my personal details?,ACCOUNT,edit_personal_details,banking77_train
+VA00646,"went somewhere else, need to change details",ACCOUNT,edit_personal_details,banking77_train
+VA00647,Are there discounts for frequent currency exchanges?,CHARGES,exchange_charge,banking77_train
+VA00648,Do I get any sort of discount on volume for a lot fo currency exchanges?,CHARGES,exchange_charge,banking77_train
+VA00649,How much more do you charge for currency exchange?,CHARGES,exchange_charge,banking77_train
+VA00650,How much will I be charged for exchanging foreign currency,CHARGES,exchange_charge,banking77_train
+VA00651,I exchange currencies a lot.  Can I get a discount?,CHARGES,exchange_charge,banking77_train
+VA00652,I exchange my currency quite a bit.  Do I get an exchange price break?,CHARGES,exchange_charge,banking77_train
+VA00653,"If I exchange currencies on a regular basis, is there a discount?",CHARGES,exchange_charge,banking77_train
+VA00654,"If I exchange currency frequently, can I get a discounted rate?",CHARGES,exchange_charge,banking77_train
+VA00655,"If I exchange foreign currency, are there any other charges?",CHARGES,exchange_charge,banking77_train
+VA00656,Is there any type of fee for currency exchange?,CHARGES,exchange_charge,banking77_train
+VA00657,"Since I need to exchange currencies frequently, would you be able to offer me a discount?",CHARGES,exchange_charge,banking77_train
+VA00658,What are the charges if I exchange foreign currency?,CHARGES,exchange_charge,banking77_train
+VA00659,What exactly is the exchange fee?,CHARGES,exchange_charge,banking77_train
+VA00660,What is the cost for currency exchanges?,CHARGES,exchange_charge,banking77_train
+VA00661,What's the cost for exchanges?,CHARGES,exchange_charge,banking77_train
+VA00662,Will there be any extra fees if I exchange currencies?,CHARGES,exchange_charge,banking77_train
+VA00663,how much do I have to pay for exchange of currency?,CHARGES,exchange_charge,banking77_train
+VA00664,where do i find out about exchange fees,CHARGES,exchange_charge,banking77_train
+VA00665,How do you come up with your exchange rate,CHARGES,exchange_rate,banking77_train
+VA00666,How do you do currency exchanges?,CHARGES,exchange_rate,banking77_train
+VA00667,How do you do exchanges?,CHARGES,exchange_rate,banking77_train
+VA00668,How's the exchange rate looking right now?,CHARGES,exchange_rate,banking77_train
+VA00669,I need to know what your exchange rates are.,CHARGES,exchange_rate,banking77_train
+VA00670,What are the current exchange rates?,CHARGES,exchange_rate,banking77_train
+VA00671,What are the exchange rates you assign?,CHARGES,exchange_rate,banking77_train
+VA00672,What are you exchange rates?,CHARGES,exchange_rate,banking77_train
+VA00673,What are your exchange rates calculated from?,CHARGES,exchange_rate,banking77_train
+VA00674,What factors determine your exchange rate?,CHARGES,exchange_rate,banking77_train
+VA00675,What factors effect the exchange rate?,CHARGES,exchange_rate,banking77_train
+VA00676,What is your opinion on the exchange rate?,CHARGES,exchange_rate,banking77_train
+VA00677,What value can I get for my currency?,CHARGES,exchange_rate,banking77_train
+VA00678,What will my exchange rate be?,CHARGES,exchange_rate,banking77_train
+VA00679,Where can I find the exchange rate for my transfer?,CHARGES,exchange_rate,banking77_train
+VA00680,Where do you get those exchange rates?,CHARGES,exchange_rate,banking77_train
+VA00681,Will my money be of equal value when I travel abroad?,CHARGES,exchange_rate,banking77_train
+VA00682,Can I exchange USD and GBP from the app?,CHARGES,exchange_via_app,banking77_train
+VA00683,Can I exchange currencies with the app?,CHARGES,exchange_via_app,banking77_train
+VA00684,Can I use this app to exchange currencies?,CHARGES,exchange_via_app,banking77_train
+VA00685,Can money be exchanged from one currency to another?,CHARGES,exchange_via_app,banking77_train
+VA00686,Can this app be used to exchange currencies?,CHARGES,exchange_via_app,banking77_train
+VA00687,Does your app allow currency exchanges between USD and GBP?,CHARGES,exchange_via_app,banking77_train
+VA00688,How can I change USD to GBP?,CHARGES,exchange_via_app,banking77_train
+VA00689,How to exchange my currency,CHARGES,exchange_via_app,banking77_train
+VA00690,"I can't figure out how to change GBP to AUD, what do I do?",CHARGES,exchange_via_app,banking77_train
+VA00691,I need to get some Euros for my holiday. Am I able to exchange some of my money?,CHARGES,exchange_via_app,banking77_train
+VA00692,"If I need to make an exchange from USD to GBP, how can I do so in the app?",CHARGES,exchange_via_app,banking77_train
+VA00693,Is exchanging currencies a feature of the app?,CHARGES,exchange_via_app,banking77_train
+VA00694,Is there a way to make my money usable in another country?,CHARGES,exchange_via_app,banking77_train
+VA00695,What steps do I need to take to exchange currencies?,CHARGES,exchange_via_app,banking77_train
+VA00696,Whats types of currency can I exchange?,CHARGES,exchange_via_app,banking77_train
+VA00697,Will this app allow me to exchange currencies?,CHARGES,exchange_via_app,banking77_train
+VA00698,how to exchange currencies,CHARGES,exchange_via_app,banking77_train
+VA00699,need to exchange currencies,CHARGES,exchange_via_app,banking77_train
+VA00700,Can you tell me why I was charged $1 for a transaction?,CHARGES,extra_charge_on_statement,banking77_train
+VA00701,How come there is an extra fee on my statement?,CHARGES,extra_charge_on_statement,banking77_train
+VA00702,I had a dollar charged to my account that's still pending and wanted to know what the charge is for?,CHARGES,extra_charge_on_statement,banking77_train
+VA00703,I had to pay a pound more than I anticipated!,CHARGES,extra_charge_on_statement,banking77_train
+VA00704,I have been charged a pound for something that appears on my statement,CHARGES,extra_charge_on_statement,banking77_train
+VA00705,I was wrongfully charged one pound.,CHARGES,extra_charge_on_statement,banking77_train
+VA00706,I've been charged an extra £1 and I don't know what it's for,CHARGES,extra_charge_on_statement,banking77_train
+VA00707,Is there a reason why there is an extra £1 charge on my account?,CHARGES,extra_charge_on_statement,banking77_train
+VA00708,My statement is showing I was Charged a dollar and I am not sure why.,CHARGES,extra_charge_on_statement,banking77_train
+VA00709,My statement shows and extra 1$ that was charged to it and I would like to know why.,CHARGES,extra_charge_on_statement,banking77_train
+VA00710,There is a charge for 1£ on my statement.  I do not think that I bought anything that costed 1£.  What is going on?,CHARGES,extra_charge_on_statement,banking77_train
+VA00711,"There is an extra $1 charge on my statement, why is that?",CHARGES,extra_charge_on_statement,banking77_train
+VA00712,"There seems to be an additional charge of £1 on my statement, what is the reason for this?",CHARGES,extra_charge_on_statement,banking77_train
+VA00713,What does the €1 fee mean?,CHARGES,extra_charge_on_statement,banking77_train
+VA00714,What is the extra €1 on my statement for?,CHARGES,extra_charge_on_statement,banking77_train
+VA00715,What is this extra €1 fee about?,CHARGES,extra_charge_on_statement,banking77_train
+VA00716,What is this €1 charge?,CHARGES,extra_charge_on_statement,banking77_train
+VA00717,Where did this extra €1 fee on my statement come from?,CHARGES,extra_charge_on_statement,banking77_train
+VA00718,Why do I see an extra fee on my statement?,CHARGES,extra_charge_on_statement,banking77_train
+VA00719,Why does my statement show a $1 charge on my account?,CHARGES,extra_charge_on_statement,banking77_train
+VA00720,Why is there a charge for $1 on my account?,CHARGES,extra_charge_on_statement,banking77_train
+VA00721,Why is there a fee added to my statement?,CHARGES,extra_charge_on_statement,banking77_train
+VA00722,Why was I charged $1 in a transaction?,CHARGES,extra_charge_on_statement,banking77_train
+VA00723,why does my statement contain an extra fee?,CHARGES,extra_charge_on_statement,banking77_train
+VA00724,why is there a service fee on my statement?,CHARGES,extra_charge_on_statement,banking77_train
+VA00725,A transfer could not be completed.,TRANSFERS,failed_transfer,banking77_train
+VA00726,"After I attempted a transfer, it failed.",TRANSFERS,failed_transfer,banking77_train
+VA00727,Can you please explain why my transfer failed?,TRANSFERS,failed_transfer,banking77_train
+VA00728,Can you tell me why my transfer is failing and help resolve?,TRANSFERS,failed_transfer,banking77_train
+VA00729,"Hi, can you tell me why my transfer keeps being rejected? I've been trying to send money to my friends this morning but failed every time and I have no idea why?",TRANSFERS,failed_transfer,banking77_train
+VA00730,"I can't transfer any money from my account to my friend's account, it keeps rejecting it. Can you tell me why? I have enough funds in my account to transfer.",TRANSFERS,failed_transfer,banking77_train
+VA00731,I couldnt transfer money from my account.,TRANSFERS,failed_transfer,banking77_train
+VA00732,"I got a transfer fail message, but no explanation of why-- what happened?",TRANSFERS,failed_transfer,banking77_train
+VA00733,I tried to do a transfer but it didn't go through.,TRANSFERS,failed_transfer,banking77_train
+VA00734,I tried to make a transfer and it didn't work.,TRANSFERS,failed_transfer,banking77_train
+VA00735,I tried to transfer money but it didn't go through,TRANSFERS,failed_transfer,banking77_train
+VA00736,I've already tried 5 times to complete a transfer that's just standard. What's the deal? Is your system down at this time?,TRANSFERS,failed_transfer,banking77_train
+VA00737,My transfer failed,TRANSFERS,failed_transfer,banking77_train
+VA00738,"The transfer keeps rejected, I tried to transfer some money to friends but it keeps getting rejected for some reason, Would you please check the issue?",TRANSFERS,failed_transfer,banking77_train
+VA00739,"This morning, I tried to send money to my friends several times but each time the transfer fails.  Why does it keep failing?  The transfer gets rejected but I do not know what is causing it to be rejected.",TRANSFERS,failed_transfer,banking77_train
+VA00740,Why can I not make a transfer?,TRANSFERS,failed_transfer,banking77_train
+VA00741,Why did my transfer fail?  What can I do?,TRANSFERS,failed_transfer,banking77_train
+VA00742,Why didn't my transfer complete?,TRANSFERS,failed_transfer,banking77_train
+VA00743,Why wont the other bank take my money?? Is it not good enough?? There's sufficient funds but I keep getting denied a standard transfer. Ive tried 5 times!,TRANSFERS,failed_transfer,banking77_train
+VA00744,"Your system is broken. My transfers keep failing, 5 times now.",TRANSFERS,failed_transfer,banking77_train
+VA00745,is the a reason why my transfer has failed?,TRANSFERS,failed_transfer,banking77_train
+VA00746,Can I have money in more than one currency in my account?,CHARGES,fiat_currency_support,banking77_train
+VA00747,Can I have money of different country of origin.,CHARGES,fiat_currency_support,banking77_train
+VA00748,Can you make exchanges using the EUR?,CHARGES,fiat_currency_support,banking77_train
+VA00749,Do you have a problem with EUR exchanges?,CHARGES,fiat_currency_support,banking77_train
+VA00750,Do you provide currency exchange to Euros?,CHARGES,fiat_currency_support,banking77_train
+VA00751,Does my account have the option to hold multiple currencies?,CHARGES,fiat_currency_support,banking77_train
+VA00752,How many currencies can I have?,CHARGES,fiat_currency_support,banking77_train
+VA00753,"I need to hold money, what currencies can I use?",CHARGES,fiat_currency_support,banking77_train
+VA00754,"I want to hold and exchange fiat currencies, what can I use to do so?",CHARGES,fiat_currency_support,banking77_train
+VA00755,Is the EUR accepted for exchanges?,CHARGES,fiat_currency_support,banking77_train
+VA00756,Please tell me which fiat currencies you support.,CHARGES,fiat_currency_support,banking77_train
+VA00757,Tell me the currencies that you support.,CHARGES,fiat_currency_support,banking77_train
+VA00758,What are my options for holding money in multiple currencies?,CHARGES,fiat_currency_support,banking77_train
+VA00759,What currencies are available for my use in holding and exchange?,CHARGES,fiat_currency_support,banking77_train
+VA00760,What fiat currencies are supported?,CHARGES,fiat_currency_support,banking77_train
+VA00761,What fiat currencies can I use for holding and exchanging?,CHARGES,fiat_currency_support,banking77_train
+VA00762,What kind of fiat currencies are supported for holding and exchange?,CHARGES,fiat_currency_support,banking77_train
+VA00763,Which flat currencies can I use from you?,CHARGES,fiat_currency_support,banking77_train
+VA00764,what currencies do you accept?,CHARGES,fiat_currency_support,banking77_train
+VA00765,Can I use a disposable virtual card for any purchase?,CARDS,get_disposable_virtual_card,banking77_train
+VA00766,Can you tell me what are disposable cards for?,CARDS,get_disposable_virtual_card,banking77_train
+VA00767,Do you offer disposable virtual cards too?,CARDS,get_disposable_virtual_card,banking77_train
+VA00768,How about disposable virtual cards?,CARDS,get_disposable_virtual_card,banking77_train
+VA00769,How can I create a disposable virtual card?,CARDS,get_disposable_virtual_card,banking77_train
+VA00770,How can I get disposable virtual cards?,CARDS,get_disposable_virtual_card,banking77_train
+VA00771,How do I use the disposable cards?,CARDS,get_disposable_virtual_card,banking77_train
+VA00772,"I need to deposit my virtual card, how do i do that.",CARDS,get_disposable_virtual_card,banking77_train
+VA00773,I need to get a disposable virtual card?,CARDS,get_disposable_virtual_card,banking77_train
+VA00774,I want a virtual card that is disposable,CARDS,get_disposable_virtual_card,banking77_train
+VA00775,Please can i get a disposable virtual card as well?,CARDS,get_disposable_virtual_card,banking77_train
+VA00776,What is the disposable card for?,CARDS,get_disposable_virtual_card,banking77_train
+VA00777,Where do I get a disposable virtual card?,CARDS,get_disposable_virtual_card,banking77_train
+VA00778,disposable virtual card can be ordered where?,CARDS,get_disposable_virtual_card,banking77_train
+VA00779,Can you deliver the PIN separately?,CARDS,get_physical_card,banking77_train
+VA00780,Can you tell me how to locate my PIN?,CARDS,get_physical_card,banking77_train
+VA00781,Do you deliver the PIN separately?,CARDS,get_physical_card,banking77_train
+VA00782,How do I set up my card PIN?,CARDS,get_physical_card,banking77_train
+VA00783,I am not able to see the card PIN anywhere?,CARDS,get_physical_card,banking77_train
+VA00784,I can't find the card PIN.,CARDS,get_physical_card,banking77_train
+VA00785,I cannot see the card PIN anywhere?,CARDS,get_physical_card,banking77_train
+VA00786,I haven't been sent my new pin!,CARDS,get_physical_card,banking77_train
+VA00787,"I'm looking in the App and can't find my PIN, where should I look?",CARDS,get_physical_card,banking77_train
+VA00788,Is the PIN sent in another message?,CARDS,get_physical_card,banking77_train
+VA00789,Show me where I can see the PIN?,CARDS,get_physical_card,banking77_train
+VA00790,The card PIN is not visible anywhere?,CARDS,get_physical_card,banking77_train
+VA00791,Where do I find my PIN for my new card?,CARDS,get_physical_card,banking77_train
+VA00792,Where do I find my card PIN?,CARDS,get_physical_card,banking77_train
+VA00793,Where should I look for my PIN number at?,CARDS,get_physical_card,banking77_train
+VA00794,how to get card pin?,CARDS,get_physical_card,banking77_train
+VA00795,Can I get more cards just incase?,CARDS,getting_spare_card,banking77_train
+VA00796,How do i request more physical cards?,CARDS,getting_spare_card,banking77_train
+VA00797,How many cards can I have?,CARDS,getting_spare_card,banking77_train
+VA00798,How many different cards can I have for my account?,CARDS,getting_spare_card,banking77_train
+VA00799,How much is it to send out additional cards?,CARDS,getting_spare_card,banking77_train
+VA00800,I would like an extra card.,CARDS,getting_spare_card,banking77_train
+VA00801,"I would like some more physical cards, what is my limit?",CARDS,getting_spare_card,banking77_train
+VA00802,I'd like to get another card,CARDS,getting_spare_card,banking77_train
+VA00803,I'd like to order an additional card,CARDS,getting_spare_card,banking77_train
+VA00804,Is it possible to get a second card for my daughter?,CARDS,getting_spare_card,banking77_train
+VA00805,Is it possible to purchase more physical cards with my account?,CARDS,getting_spare_card,banking77_train
+VA00806,My daughter need a card from this account. Is that possible?,CARDS,getting_spare_card,banking77_train
+VA00807,My daughter would like a card from my account?  Can I do this?,CARDS,getting_spare_card,banking77_train
+VA00808,What is the procedure for me to get more cards on my account?,CARDS,getting_spare_card,banking77_train
+VA00809,What's the limit on total number of cards I can have?,CARDS,getting_spare_card,banking77_train
+VA00810,Will it cost me to get a second card?,CARDS,getting_spare_card,banking77_train
+VA00811,Will there be a charge for sending out more cards?,CARDS,getting_spare_card,banking77_train
+VA00812,Would I have to pay anything if I need an additional card?,CARDS,getting_spare_card,banking77_train
+VA00813,Would it be possible for me to get a second card?,CARDS,getting_spare_card,banking77_train
+VA00814,How can I receive a virtual card?,CARDS,getting_virtual_card,banking77_train
+VA00815,How do I go about getting hold of a virtual card?,CARDS,getting_virtual_card,banking77_train
+VA00816,I haven't received my virtual card yet!!,CARDS,getting_virtual_card,banking77_train
+VA00817,I look but I see no virtual card. Why is that?,CARDS,getting_virtual_card,banking77_train
+VA00818,I need my virtual card,CARDS,getting_virtual_card,banking77_train
+VA00819,I want to get a virtual card!,CARDS,getting_virtual_card,banking77_train
+VA00820,I'd like more info on getting a virtual card.,CARDS,getting_virtual_card,banking77_train
+VA00821,"I'd rather not use my physical card, how can I get a virtual card?",CARDS,getting_virtual_card,banking77_train
+VA00822,I'm interested in getting a virtual card.  How do I get one?,CARDS,getting_virtual_card,banking77_train
+VA00823,Is there a way to order a virtual card on the website?,CARDS,getting_virtual_card,banking77_train
+VA00824,What is the best way to get my virtual card?,CARDS,getting_virtual_card,banking77_train
+VA00825,When will I get a virtual card? I haven't gotten one yet,CARDS,getting_virtual_card,banking77_train
+VA00826,Where can I sign up for a virtual card?,CARDS,getting_virtual_card,banking77_train
+VA00827,Where can virtual cards be ordered?,CARDS,getting_virtual_card,banking77_train
+VA00828,Why haven't I gotten a virtual card yet?,CARDS,getting_virtual_card,banking77_train
+VA00829,Are you able to guide me to my card's location?,FRAUD,lost_or_stolen_card,banking77_train
+VA00830,Can you help me retrieve my card?,FRAUD,lost_or_stolen_card,banking77_train
+VA00831,I believe that my card has been stolen!,FRAUD,lost_or_stolen_card,banking77_train
+VA00832,"I lost my card, what do I do now?",FRAUD,lost_or_stolen_card,banking77_train
+VA00833,I think my card is stolen!,FRAUD,lost_or_stolen_card,banking77_train
+VA00834,I think someone stole my card because I can't find it.,FRAUD,lost_or_stolen_card,banking77_train
+VA00835,Is there any way for you to find my card?,FRAUD,lost_or_stolen_card,banking77_train
+VA00836,My card has been lost / stolen,FRAUD,lost_or_stolen_card,banking77_train
+VA00837,My card is stolen.  Help!,FRAUD,lost_or_stolen_card,banking77_train
+VA00838,What are the steps I need to do if I have a stolen card?,FRAUD,lost_or_stolen_card,banking77_train
+VA00839,What can I do if I lost my card?,FRAUD,lost_or_stolen_card,banking77_train
+VA00840,What should I do if I think my card was stolen?,FRAUD,lost_or_stolen_card,banking77_train
+VA00841,Can you tell me what i steps i should take since my card was stolen?,FRAUD,lost_or_stolen_phone,banking77_train
+VA00842,Everything was stolen from me.  I can't use the app.  Please advise.,FRAUD,lost_or_stolen_phone,banking77_train
+VA00843,"Help, my phone was stolen, please advise!",FRAUD,lost_or_stolen_phone,banking77_train
+VA00844,I can't find my phone and I'm worried someone is going to use it,FRAUD,lost_or_stolen_phone,banking77_train
+VA00845,I can't use the app.  My phone is lost at the hotel.,FRAUD,lost_or_stolen_phone,banking77_train
+VA00846,I don't have my mobile device and am unable to make the payment because I forgot my details.,FRAUD,lost_or_stolen_phone,banking77_train
+VA00847,"I have lost my phone, what steps can I take to prevent someone using my account?",FRAUD,lost_or_stolen_phone,banking77_train
+VA00848,I have lost my phone.,FRAUD,lost_or_stolen_phone,banking77_train
+VA00849,I lost my phone. Can I use my card without the app?,FRAUD,lost_or_stolen_phone,banking77_train
+VA00850,I think I lost my phone.  Is there a way to prevent anyone from getting into my account on it?,FRAUD,lost_or_stolen_phone,banking77_train
+VA00851,Is it possible to access my phone from the hotel/,FRAUD,lost_or_stolen_phone,banking77_train
+VA00852,My phone has been stolen.  How can I make sure no one uses my account from it?,FRAUD,lost_or_stolen_phone,banking77_train
+VA00853,What do I do if my smart phone was stolen?,FRAUD,lost_or_stolen_phone,banking77_train
+VA00854,What do I do to lock my phone after losing it so my account isn't accessed,FRAUD,lost_or_stolen_phone,banking77_train
+VA00855,Yesterday my phone was stolen from me :( What do i need to do about it?,FRAUD,lost_or_stolen_phone,banking77_train
+VA00856,"left my phone at hotel, cant use app",FRAUD,lost_or_stolen_phone,banking77_train
+VA00857,"lost my phone, what is account security?",FRAUD,lost_or_stolen_phone,banking77_train
+VA00858,phone is gone,FRAUD,lost_or_stolen_phone,banking77_train
+VA00859,Are physical card available?,CARDS,order_physical_card,banking77_train
+VA00860,At which locations can I order a card?,CARDS,order_physical_card,banking77_train
+VA00861,Can I get an actual card,CARDS,order_physical_card,banking77_train
+VA00862,Can cards be delivered? Where?,CARDS,order_physical_card,banking77_train
+VA00863,How do I get my card?,CARDS,order_physical_card,banking77_train
+VA00864,How much does it cost for a physical card?,CARDS,order_physical_card,banking77_train
+VA00865,How would I go about getting a physical card to use in stores?,CARDS,order_physical_card,banking77_train
+VA00866,I need to get hold of a physical card?,CARDS,order_physical_card,banking77_train
+VA00867,I would like to have a physical card to carry around and use. How can I get one?,CARDS,order_physical_card,banking77_train
+VA00868,Is a physical charge extra,CARDS,order_physical_card,banking77_train
+VA00869,Is there a charge for a physical card?,CARDS,order_physical_card,banking77_train
+VA00870,Is there a fee to order a physical card?,CARDS,order_physical_card,banking77_train
+VA00871,What does the bank charge for lost or stolen card replacements?,CARDS,order_physical_card,banking77_train
+VA00872,Where are cards available to order?,CARDS,order_physical_card,banking77_train
+VA00873,Where do we mail the card?,CARDS,order_physical_card,banking77_train
+VA00874,Where do you export the cards to?,CARDS,order_physical_card,banking77_train
+VA00875,Where do your cards get delivered to?,CARDS,order_physical_card,banking77_train
+VA00876,how do i get a new card,CARDS,order_physical_card,banking77_train
+VA00877,Can I reset the passcode?,ACCOUNT,passcode_forgotten,banking77_train
+VA00878,Can someone help with my passcode?,ACCOUNT,passcode_forgotten,banking77_train
+VA00879,Help! I've forgot my app passcode!,ACCOUNT,passcode_forgotten,banking77_train
+VA00880,How do I get the passcode reset?,ACCOUNT,passcode_forgotten,banking77_train
+VA00881,I can't log in,ACCOUNT,passcode_forgotten,banking77_train
+VA00882,I can't remember what my password is,ACCOUNT,passcode_forgotten,banking77_train
+VA00883,I don't remember my passcode?,ACCOUNT,passcode_forgotten,banking77_train
+VA00884,I forgot the passcode on my app.,ACCOUNT,passcode_forgotten,banking77_train
+VA00885,I need a new login code,ACCOUNT,passcode_forgotten,banking77_train
+VA00886,I need to reset the passcode.,ACCOUNT,passcode_forgotten,banking77_train
+VA00887,I think my passcode was changed,ACCOUNT,passcode_forgotten,banking77_train
+VA00888,I would like to better understand why my pass-code is not working.,ACCOUNT,passcode_forgotten,banking77_train
+VA00889,Instruct me how to reset the passcode.,ACCOUNT,passcode_forgotten,banking77_train
+VA00890,Need a new passcode.,ACCOUNT,passcode_forgotten,banking77_train
+VA00891,Please help me.  I don't know my code to get into the app.,ACCOUNT,passcode_forgotten,banking77_train
+VA00892,What do I do if I forgot my passcode?,ACCOUNT,passcode_forgotten,banking77_train
+VA00893,After making a payment with my card it doesn't seem to have worked. It's just showing to be pending. When will this actually be going through?,CHARGES,pending_card_payment,banking77_train
+VA00894,How long does it actually take for a card payment to go through? There's one stuck since a couple days already that doesn't seem to move,CHARGES,pending_card_payment,banking77_train
+VA00895,How many days does a regular transaction take to complete?  I see a pending payment that hasn't changed in the last several days.,CHARGES,pending_card_payment,banking77_train
+VA00896,I bought some things in the morning but the payment shows as pending,CHARGES,pending_card_payment,banking77_train
+VA00897,I got some items this morning but the payment says pending,CHARGES,pending_card_payment,banking77_train
+VA00898,I have a payment that hasn't went through yet.,CHARGES,pending_card_payment,banking77_train
+VA00899,I have a payment which has not been approved.,CHARGES,pending_card_payment,banking77_train
+VA00900,I made a payment that's pending. Will it go through?,CHARGES,pending_card_payment,banking77_train
+VA00901,It looks like a payment I've made hasn't made it through yet.,CHARGES,pending_card_payment,banking77_train
+VA00902,My card payment has been on pending forever. What is the problem? It should have gone through at some time by now.,CHARGES,pending_card_payment,banking77_train
+VA00903,My card payment has had the status of pending forever. What is the issue? It should have gone through at some point.,CHARGES,pending_card_payment,banking77_train
+VA00904,"My card payment is just showing up as pending since forever, what's going on with that, it should be going through at some point?",CHARGES,pending_card_payment,banking77_train
+VA00905,"My card payment is just showing up as pending since forever, what's going on with that, when should it be going through?",CHARGES,pending_card_payment,banking77_train
+VA00906,My credit card payment has been in pending status for a super long time.  I don't get it.  Why is it like this?  When will it go through?,CHARGES,pending_card_payment,banking77_train
+VA00907,There is a payment that I made that hasn't gone through yet.,CHARGES,pending_card_payment,banking77_train
+VA00908,There is a payment that i made that i noticed has not gone thru yet. Can i ask why?,CHARGES,pending_card_payment,banking77_train
+VA00909,There is a single payment on my card which shows as pending.,CHARGES,pending_card_payment,banking77_train
+VA00910,Why are the things I bought earlier today still showing as pending?,CHARGES,pending_card_payment,banking77_train
+VA00911,Why does my payment appear as pending?,CHARGES,pending_card_payment,banking77_train
+VA00912,Why is my card payment still pending? It should have gone through already.,CHARGES,pending_card_payment,banking77_train
+VA00913,Why is my purchase showing as pending?,CHARGES,pending_card_payment,banking77_train
+VA00914,Why is the payment from my card still pending?,CHARGES,pending_card_payment,banking77_train
+VA00915,Why is the payment showing as pending from things I bought this morning?,CHARGES,pending_card_payment,banking77_train
+VA00916,pending transaction?,CHARGES,pending_card_payment,banking77_train
+VA00917,"Hae there, I have a transaction that is in progress despite the fact that the ATM was not working, what do I do to avoid being charged?",CASH,pending_cash_withdrawal,banking77_train
+VA00918,"Hello. I have a transaction in my account listed as pending. I tried to use an ATM at the city centre, but the machine declined my card, and I did not receive the money. Why is the transaction still pending if I did not receive the money.",CASH,pending_cash_withdrawal,banking77_train
+VA00919,"Hi, I tried to withdraw some money from an ATM and the machine was broken.  It says that the transaction is still in progress.  Can you double check to see what's happening? I don't want to be charged since I was not able to withdraw the money.",CASH,pending_cash_withdrawal,banking77_train
+VA00920,How long does it take for cash withdrawals to hit my account?,CASH,pending_cash_withdrawal,banking77_train
+VA00921,How long until I see a cash withdrawal?,CASH,pending_cash_withdrawal,banking77_train
+VA00922,How long will my ATM withdrawal be pending?,CASH,pending_cash_withdrawal,banking77_train
+VA00923,I got some cash in the ATM but its still pending,CASH,pending_cash_withdrawal,banking77_train
+VA00924,"I removed cash from an ATM earlier but it shows up as pending in the app. How can this still be pending, I already received the cash?",CASH,pending_cash_withdrawal,banking77_train
+VA00925,I took out money from the ATM and it's still showing as pending?,CASH,pending_cash_withdrawal,banking77_train
+VA00926,I tried to get cash out of the ATM but it is taking too long,CASH,pending_cash_withdrawal,banking77_train
+VA00927,I withdrew cash but it still shows as pending?,CASH,pending_cash_withdrawal,banking77_train
+VA00928,In my account I noticed my ATM withdrawal is still pending,CASH,pending_cash_withdrawal,banking77_train
+VA00929,My account says I have money but I withdrew it in cash.,CASH,pending_cash_withdrawal,banking77_train
+VA00930,"My withdrawal is pending, why?",CASH,pending_cash_withdrawal,banking77_train
+VA00931,What does it mean when a cash withdrawal is pending?,CASH,pending_cash_withdrawal,banking77_train
+VA00932,What is a pending cash withdrawal?,CASH,pending_cash_withdrawal,banking77_train
+VA00933,When will a cash withdrawal show up?,CASH,pending_cash_withdrawal,banking77_train
+VA00934,Why does it still charge me even though I was unable to withdraw money from the ATM?,CASH,pending_cash_withdrawal,banking77_train
+VA00935,how long until a cash withdrawal will show on my account,CASH,pending_cash_withdrawal,banking77_train
+VA00936,i withdrew cash and dont see it reflected on the balance,CASH,pending_cash_withdrawal,banking77_train
+VA00937,why isnt my cash withdrawal showing,CASH,pending_cash_withdrawal,banking77_train
+VA00938,Can you tell me what is wrong ? I top-up with you all the time but this time it just shows my top-up as pending. What is happening?,TOPUPS,pending_top_up,banking77_train
+VA00939,Has my top up gone through?,TOPUPS,pending_top_up,banking77_train
+VA00940,"Hi, I tried topping up for the first time today (I'm a new customer), and the transaction has shown as pending for the last half an hour. Can you fix it?",TOPUPS,pending_top_up,banking77_train
+VA00941,"How come my top-up didn't go through instantly, like it usually does?",TOPUPS,pending_top_up,banking77_train
+VA00942,"How long is a top up supposed to be pending, because an hour is too long! Can you fix this to go through?",TOPUPS,pending_top_up,banking77_train
+VA00943,How long should I wait for top up go go through ?,TOPUPS,pending_top_up,banking77_train
+VA00944,How long will my top-up stay pending?,TOPUPS,pending_top_up,banking77_train
+VA00945,I added money to the card but the transaction didn't go through,TOPUPS,pending_top_up,banking77_train
+VA00946,I can't find the money I just added to my account.,TOPUPS,pending_top_up,banking77_train
+VA00947,"I tried to top up, but the funds show up as pending. I thought it was instant?",TOPUPS,pending_top_up,banking77_train
+VA00948,It appears my top-up has not gone through.,TOPUPS,pending_top_up,banking77_train
+VA00949,It appears my top-up is still pending.,TOPUPS,pending_top_up,banking77_train
+VA00950,My money hasn't been deposited yet. When will it be?,TOPUPS,pending_top_up,banking77_train
+VA00951,My top up did not go through yet.,TOPUPS,pending_top_up,banking77_train
+VA00952,My top up hasn't gone through,TOPUPS,pending_top_up,banking77_train
+VA00953,My top up says it is still pending,TOPUPS,pending_top_up,banking77_train
+VA00954,My top-up hasn't gone through,TOPUPS,pending_top_up,banking77_train
+VA00955,My top-up hasn't happened yet.,TOPUPS,pending_top_up,banking77_train
+VA00956,What is taking so long with my top up?,TOPUPS,pending_top_up,banking77_train
+VA00957,What is the reason that my top-up is still pending?,TOPUPS,pending_top_up,banking77_train
+VA00958,What is wrong with my top-up?,TOPUPS,pending_top_up,banking77_train
+VA00959,When will my top-up be completed?,TOPUPS,pending_top_up,banking77_train
+VA00960,"new customer and filling gas for the first time today, not working,",TOPUPS,pending_top_up,banking77_train
+VA00961,Can you tell me when my money transfer will go through,TRANSFERS,pending_transfer,banking77_train
+VA00962,How long do I have to wait for the transfer to be finalized?,TRANSFERS,pending_transfer,banking77_train
+VA00963,"How long does EU transfer take? I bought something online a couple days ago , sent the money immediately online but the seller says it is still not there yet",TRANSFERS,pending_transfer,banking77_train
+VA00964,How long does it take for a money transfer to show up?,TRANSFERS,pending_transfer,banking77_train
+VA00965,How long is a transfer in the pending status?,TRANSFERS,pending_transfer,banking77_train
+VA00966,How long will a transfer be pending for?,TRANSFERS,pending_transfer,banking77_train
+VA00967,I am still waiting for a money transfer to appear.,TRANSFERS,pending_transfer,banking77_train
+VA00968,I am still waiting for a transfer to show up,TRANSFERS,pending_transfer,banking77_train
+VA00969,I have a pending transaction,TRANSFERS,pending_transfer,banking77_train
+VA00970,I have a transfer waiting.,TRANSFERS,pending_transfer,banking77_train
+VA00971,"My transfer went through, but it seems to be caught up in a pending status.  This was very important that it got done quickly, can you give me a status update on how long it will take?",TRANSFERS,pending_transfer,banking77_train
+VA00972,"Pending still shows on this transfer, why?",TRANSFERS,pending_transfer,banking77_train
+VA00973,"The transfer finally worked, but how long does it stay pending?",TRANSFERS,pending_transfer,banking77_train
+VA00974,The transfer was accepted but now it's stuck on pending. When will it go through?,TRANSFERS,pending_transfer,banking77_train
+VA00975,There has been a transfer pending in my account and I wanted to know how long it is going to take to go  through.,TRANSFERS,pending_transfer,banking77_train
+VA00976,What is the average pending time for a transaction?,TRANSFERS,pending_transfer,banking77_train
+VA00977,Why is a transfer I did recently still processing?,TRANSFERS,pending_transfer,banking77_train
+VA00978,"Why is my transfer appearing as ""pending""?",TRANSFERS,pending_transfer,banking77_train
+VA00979,Why is there a pending time on my transfer?,TRANSFERS,pending_transfer,banking77_train
+VA00980,i transfered and yet it is still pending,TRANSFERS,pending_transfer,banking77_train
+VA00981,the transfer went through but now it has been pending for quite a while. i need this to go through already,TRANSFERS,pending_transfer,banking77_train
+VA00982,when will my transfer clear,TRANSFERS,pending_transfer,banking77_train
+VA00983,Help me unblock my PIN.,CARDS,pin_blocked,banking77_train
+VA00984,How can I reset my darned PIN number?,CARDS,pin_blocked,banking77_train
+VA00985,How do I get unblocked?,CARDS,pin_blocked,banking77_train
+VA00986,How do I take a block off my card?,CARDS,pin_blocked,banking77_train
+VA00987,How do I unblock my card?,CARDS,pin_blocked,banking77_train
+VA00988,I forgot my PIN number.,CARDS,pin_blocked,banking77_train
+VA00989,"I locked myself out of my account, how do I unblock my PIN?",CARDS,pin_blocked,banking77_train
+VA00990,I mistook my pin and now I am locked.  Can you unlock me?,CARDS,pin_blocked,banking77_train
+VA00991,I tried the wrong PIN too many times.,CARDS,pin_blocked,banking77_train
+VA00992,Is there a way to reset my PIN?,CARDS,pin_blocked,banking77_train
+VA00993,"My PIN can't access my card, can you help?.",CARDS,pin_blocked,banking77_train
+VA00994,My PIN has been blocked.,CARDS,pin_blocked,banking77_train
+VA00995,My PIN was blocked.,CARDS,pin_blocked,banking77_train
+VA00996,Too many times I entered the incorrect PIN.  How can I get my account unblocked?,CARDS,pin_blocked,banking77_train
+VA00997,What is the procedure of unblocking my PIN?,CARDS,pin_blocked,banking77_train
+VA00998,Where can I go to get my PIN unblocked?,CARDS,pin_blocked,banking77_train
+VA00999,Where do I unblock my PIN?,CARDS,pin_blocked,banking77_train
+VA01000,Can I get paid for this in another currency?,TRANSFERS,receiving_money,banking77_train
+VA01001,Can I receive payment in another currency?,TRANSFERS,receiving_money,banking77_train
+VA01002,Can I use a transfer to receive my transfer?,TRANSFERS,receiving_money,banking77_train
+VA01003,Can i get payed through this system?,TRANSFERS,receiving_money,banking77_train
+VA01004,Do I need to add my salary?,TRANSFERS,receiving_money,banking77_train
+VA01005,Do I need to do anything special for my friend to send money to my account?,TRANSFERS,receiving_money,banking77_train
+VA01006,How can my friend give me money?,TRANSFERS,receiving_money,banking77_train
+VA01007,How to receive transfers from my employer when I get paid in GBP?,TRANSFERS,receiving_money,banking77_train
+VA01008,I would like to know how my friend would be able to send me money,TRANSFERS,receiving_money,banking77_train
+VA01009,My salary is in GBP - what should I do?,TRANSFERS,receiving_money,banking77_train
+VA01010,What are the steps for getting money from a friend?,TRANSFERS,receiving_money,banking77_train
+VA01011,What are the steps for my friend to send me money?,TRANSFERS,receiving_money,banking77_train
+VA01012,What if I need my salary in another currency?,TRANSFERS,receiving_money,banking77_train
+VA01013,Will my employer be able to pay me with this service,TRANSFERS,receiving_money,banking77_train
+VA01014,Am I able to return an item for a refund?,CHARGES,request_refund,banking77_train
+VA01015,Can I have a refund for one of your products?,CHARGES,request_refund,banking77_train
+VA01016,Can you help me process a refund?,CHARGES,request_refund,banking77_train
+VA01017,Canceling my order is what I need to do right now.,CHARGES,request_refund,banking77_train
+VA01018,Do you give refunds?,CHARGES,request_refund,banking77_train
+VA01019,Give me a refund,CHARGES,request_refund,banking77_train
+VA01020,"Give me back my money, I'm not paying the sellers. It has been a long time ago that I made an order and it just isn't coming.",CHARGES,request_refund,banking77_train
+VA01021,Hello I changed my mind and really need a refund on one of things I bought recently. Can you please cancel the transaction and get me my money back. Pls it's urgent,CHARGES,request_refund,banking77_train
+VA01022,How do I get my money back for something I bought?,CHARGES,request_refund,banking77_train
+VA01023,I am quite aggravated that I ordered online almost a month ago and I never got my package and I paid for it. I would really appreciate it if I could get a full refund back now.,CHARGES,request_refund,banking77_train
+VA01024,"I bought a product a week ago, but may need to return it.",CHARGES,request_refund,banking77_train
+VA01025,I bought something and want the money refunded can I get some help with that?,CHARGES,request_refund,banking77_train
+VA01026,I bought something online a week ago and i never got it in the mail.Can I just get my money back now I don't want to keep waiting on something that isn't going to show up.,CHARGES,request_refund,banking77_train
+VA01027,I bought something that I need a refund for.,CHARGES,request_refund,banking77_train
+VA01028,"I did not receive my purchase, how do I cancel it?",CHARGES,request_refund,banking77_train
+VA01029,I made a purchase and would like to get a refund for what I bought can you have the money put back in my account?,CHARGES,request_refund,banking77_train
+VA01030,I need this item refunded,CHARGES,request_refund,banking77_train
+VA01031,I want a refund,CHARGES,request_refund,banking77_train
+VA01032,I would like it if I could get an item refunded,CHARGES,request_refund,banking77_train
+VA01033,I would like to cancel a purchase.,CHARGES,request_refund,banking77_train
+VA01034,I would like to receive a refund for something I bought.,CHARGES,request_refund,banking77_train
+VA01035,"I've been waiting for something that i've ordered for months now and it still hasn't arrived. I genuinely don't know what this company is doing, but put plainly, i've had enough. Please issue a refund immediately, i would not like to waste anymore of my time on these people.",CHARGES,request_refund,banking77_train
+VA01036,Is it possible to get a refund?,CHARGES,request_refund,banking77_train
+VA01037,What's your refund policy if I bought an item from you?,CHARGES,request_refund,banking77_train
+VA01038,Would I be able to refund an item?,CHARGES,request_refund,banking77_train
+VA01039,"Hi, I am trying to buy something online, but i think there is some issue in my card. As payment is reverted. Please help me in this as i am facing the same issue from last two weeks.",CHARGES,reverted_card_payment?,banking77_train
+VA01040,I did a payment but it was reverted by the app,CHARGES,reverted_card_payment?,banking77_train
+VA01041,I notice that I have a card payment that's been cancelled.,CHARGES,reverted_card_payment?,banking77_train
+VA01042,"I noticed my card payment was cancelled, can you tell me why?",CHARGES,reverted_card_payment?,banking77_train
+VA01043,"I purchased something and already received it, why hasn't the money taken out?",CHARGES,reverted_card_payment?,banking77_train
+VA01044,I see a reverted payment on my account. Why has this happened?,CHARGES,reverted_card_payment?,banking77_train
+VA01045,"I seem to have a problem here, I bought something about a 2 weeks ago and just now received the payment back into my account and I've already received the item. Can you tell me what is going on here?",CHARGES,reverted_card_payment?,banking77_train
+VA01046,I think a card payment I made was cancelled.,CHARGES,reverted_card_payment?,banking77_train
+VA01047,I think my card payment has been refunded,CHARGES,reverted_card_payment?,banking77_train
+VA01048,I used my card to make a payment and wondered why the payment was reverted?,CHARGES,reverted_card_payment?,banking77_train
+VA01049,I was refunded the money for something I bought already.,CHARGES,reverted_card_payment?,banking77_train
+VA01050,Is it on purpose that my payment has been returned to my account?,CHARGES,reverted_card_payment?,banking77_train
+VA01051,Is it possible that my card payment was reverted?,CHARGES,reverted_card_payment?,banking77_train
+VA01052,My card payment was cancelled it seems.,CHARGES,reverted_card_payment?,banking77_train
+VA01053,"My card payment was reverted, why?",CHARGES,reverted_card_payment?,banking77_train
+VA01054,My money is back in my account after a seller contacted me stating they never received payment. I am positive it was deducted out of my account. Please get this sorted out right away.,CHARGES,reverted_card_payment?,banking77_train
+VA01055,My payment has been returned.,CHARGES,reverted_card_payment?,banking77_train
+VA01056,The app reverted the payment I made.,CHARGES,reverted_card_payment?,banking77_train
+VA01057,The payment I made with my card is not showing up.,CHARGES,reverted_card_payment?,banking77_train
+VA01058,What happens when a payment is reverted?,CHARGES,reverted_card_payment?,banking77_train
+VA01059,Why was a payment cancelled on my account?,CHARGES,reverted_card_payment?,banking77_train
+VA01060,Why was my card payment reversed?,CHARGES,reverted_card_payment?,banking77_train
+VA01061,Why would my card payment be cancelled?,CHARGES,reverted_card_payment?,banking77_train
+VA01062,why would a merchant refuse a payment,CHARGES,reverted_card_payment?,banking77_train
+VA01063,Am I able to add money into my account using my American Express?,CARDS,supported_cards_and_currencies,banking77_train
+VA01064,Can I electronically transfer funds into my account from my American Express?,CARDS,supported_cards_and_currencies,banking77_train
+VA01065,Can you tell me what currencies I can use to add money?,CARDS,supported_cards_and_currencies,banking77_train
+VA01066,Do you accept credit cards from the US,CARDS,supported_cards_and_currencies,banking77_train
+VA01067,Do you have a list of cards and currencies you support?,CARDS,supported_cards_and_currencies,banking77_train
+VA01068,How can I get funds into my account from my American Express?,CARDS,supported_cards_and_currencies,banking77_train
+VA01069,I have an American Express that I'd like to add money to my account with.,CARDS,supported_cards_and_currencies,banking77_train
+VA01070,I only have one other credit card from the US. Do you accept that?,CARDS,supported_cards_and_currencies,banking77_train
+VA01071,"I want to deposit funds, what payments are accepted?",CARDS,supported_cards_and_currencies,banking77_train
+VA01072,"If I want to add funds to the account using American Express, how do I do that?",CARDS,supported_cards_and_currencies,banking77_train
+VA01073,"If I want to topup by card, how do I do it?",CARDS,supported_cards_and_currencies,banking77_train
+VA01074,"Top up my card please, which y'all support?",CARDS,supported_cards_and_currencies,banking77_train
+VA01075,What are the various currencies and cards that you offer support for?,CARDS,supported_cards_and_currencies,banking77_train
+VA01076,What currencies can I use?,CARDS,supported_cards_and_currencies,banking77_train
+VA01077,Which currencies can I use to add money?,CARDS,supported_cards_and_currencies,banking77_train
+VA01078,Which currencies do you handle?,CARDS,supported_cards_and_currencies,banking77_train
+VA01079,what cards and currencies are accepted?,CARDS,supported_cards_and_currencies,banking77_train
+VA01080,why don't you accept american express for adding money to my account,CARDS,supported_cards_and_currencies,banking77_train
+VA01081,why wont my american express work to add money,CARDS,supported_cards_and_currencies,banking77_train
+VA01082,Can you delete the account?,ACCOUNT,terminate_account,banking77_train
+VA01083,Help me delete my account.  I am not satisfied with the service.,ACCOUNT,terminate_account,banking77_train
+VA01084,How do I deactivate my account?,ACCOUNT,terminate_account,banking77_train
+VA01085,How do I delete an account?,ACCOUNT,terminate_account,banking77_train
+VA01086,How do I shut down my account and get out of this company?,ACCOUNT,terminate_account,banking77_train
+VA01087,I am not happy with your service and request that my account be terminated!,ACCOUNT,terminate_account,banking77_train
+VA01088,I am not satisfied with your company and wish to delete all accounts immediately.,ACCOUNT,terminate_account,banking77_train
+VA01089,I need to terminate my account immediately.,ACCOUNT,terminate_account,banking77_train
+VA01090,I want to close my account now.,ACCOUNT,terminate_account,banking77_train
+VA01091,"I would like to delete my account now, please.",ACCOUNT,terminate_account,banking77_train
+VA01092,I would like to terminate my account.,ACCOUNT,terminate_account,banking77_train
+VA01093,Is it possible to delete the account?,ACCOUNT,terminate_account,banking77_train
+VA01094,Please delete my account now.,ACCOUNT,terminate_account,banking77_train
+VA01095,What are the steps to finishing up with this account?,ACCOUNT,terminate_account,banking77_train
+VA01096,"for god sake, just delete my account i am sick of this",ACCOUNT,terminate_account,banking77_train
+VA01097,if im not using my account should i close it or just let it sit,ACCOUNT,terminate_account,banking77_train
+VA01098,Can I transfer using SWIFT?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01099,Can you tell me the cost of a transfer?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01100,Do I pay a fee for SEPA transfers?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01101,Do you accept SWIFT transfers?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01102,Do you charge anything for topping up?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01103,Do you receive SWIFT transfers?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01104,How much do I need to pay for a transfer?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01105,How much does a transfer cost?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01106,How much does it cost to make transfers?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01107,How much would it cost me if I transfer?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01108,"I want to top up my account by a bank transfer, but will I be charged?",CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01109,What are the charges for recieving SEPA transfers?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01110,What is the handling fee for transfer?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01111,What should I expect to be charged on a SEPA transfer?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01112,Will I be charged for adding money by transfer?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01113,Would I be able to use SWIFT transfers?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01114,do you have a fee for receiving a SEPA transfer?,CHARGES,top_up_by_bank_transfer_charge,banking77_train
+VA01115,Are their fee's for top ups?,CHARGES,top_up_by_card_charge,banking77_train
+VA01116,Are there any fees if I want to add money using an international card?,CHARGES,top_up_by_card_charge,banking77_train
+VA01117,Are there fees for using an international card to top up?,CHARGES,top_up_by_card_charge,banking77_train
+VA01118,Can I get information on topping up?,CHARGES,top_up_by_card_charge,banking77_train
+VA01119,Do you charge a fee for adding money in USD?,CHARGES,top_up_by_card_charge,banking77_train
+VA01120,How much does it cost to us US cards?,CHARGES,top_up_by_card_charge,banking77_train
+VA01121,I need to know what charges I will incur for using a European card for top up.,CHARGES,top_up_by_card_charge,banking77_train
+VA01122,"If US cards have a top up charge, what is it?",CHARGES,top_up_by_card_charge,banking77_train
+VA01123,Is there a fee for topping off a US card?,CHARGES,top_up_by_card_charge,banking77_train
+VA01124,Is there a top charge for US cards?,CHARGES,top_up_by_card_charge,banking77_train
+VA01125,What are the top up fees for using an European bank card?,CHARGES,top_up_by_card_charge,banking77_train
+VA01126,What fees to you have for top ups?,CHARGES,top_up_by_card_charge,banking77_train
+VA01127,What is the Top up rate charge for using a card in the US?,CHARGES,top_up_by_card_charge,banking77_train
+VA01128,Which US cards have top up charges?,CHARGES,top_up_by_card_charge,banking77_train
+VA01129,Will you charge an extra fee for top ups?,CHARGES,top_up_by_card_charge,banking77_train
+VA01130,can I be charged for topping up by card,CHARGES,top_up_by_card_charge,banking77_train
+VA01131,how much do you charge to top up US cards?,CHARGES,top_up_by_card_charge,banking77_train
+VA01132,Can I add money to my account with cash?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01133,Can I top up using my cheque?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01134,Can I use check to deposit?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01135,How can I put more money into my account?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01136,How do I top up with cash?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01137,I can't find out how to top-up my account using cash.,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01138,I want to deposit my check to top up my account,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01139,I want to do a cash deposit to top up. How do I do this?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01140,I wish to be able to top up with cash.,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01141,What apps can I use to top up my account?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01142,What's the best way to use a cheque to top up?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01143,Where do I top up?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01144,Where's the button to top up with a cheque?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01145,Why can't I top up by cheque?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01146,Will I be able to top up by cheque?,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01147,how do i get top up with cash deposit,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01148,i have been trying to top up my account with a check but it won't work,TOPUPS,top_up_by_cash_or_cheque,banking77_train
+VA01149,Can you find out why my credit card didn't process payment? It was declined for top up so what's the deal?,TOPUPS,top_up_failed,banking77_train
+VA01150,"Hello, there was an error while attempting top-up with my card this morning. I was able to use the card two days ago with no issues. Could you please assist?",TOPUPS,top_up_failed,banking77_train
+VA01151,I could not get the top-up to go through,TOPUPS,top_up_failed,banking77_train
+VA01152,I got my card a few days ago but am unable to top up. I'm thinking about closing my account because of this. What is going on?,TOPUPS,top_up_failed,banking77_train
+VA01153,I really need to top-up my card today urgently but my card keeps getting declined!! Can you please resolve this problem or let me know if you have any alternatives,TOPUPS,top_up_failed,banking77_train
+VA01154,"I tried topping up my account but it failed, can you help me?",TOPUPS,top_up_failed,banking77_train
+VA01155,I urgently need to top-up my card but its getting declined. Please help me in this or advise with other options if any.,TOPUPS,top_up_failed,banking77_train
+VA01156,My credit card did not go through. Can you see if it has insufficient funds?,TOPUPS,top_up_failed,banking77_train
+VA01157,My credit card got declined for top up! What's going on? Can you check on why it didn't go through?,TOPUPS,top_up_failed,banking77_train
+VA01158,My top up doesn't work,TOPUPS,top_up_failed,banking77_train
+VA01159,My top up was denied,TOPUPS,top_up_failed,banking77_train
+VA01160,My top-up failed to go through.,TOPUPS,top_up_failed,banking77_train
+VA01161,My top-up never worked,TOPUPS,top_up_failed,banking77_train
+VA01162,Problems with my top up,TOPUPS,top_up_failed,banking77_train
+VA01163,"So my top-up failed, could you tell me why?",TOPUPS,top_up_failed,banking77_train
+VA01164,The app has rejected my top up.,TOPUPS,top_up_failed,banking77_train
+VA01165,Trouble with my top up,TOPUPS,top_up_failed,banking77_train
+VA01166,Why can't I topup my account?,TOPUPS,top_up_failed,banking77_train
+VA01167,Why did the top-up fail?,TOPUPS,top_up_failed,banking77_train
+VA01168,Why has my top-up been denied?,TOPUPS,top_up_failed,banking77_train
+VA01169,Why won't my top up work,TOPUPS,top_up_failed,banking77_train
+VA01170,Are there any top-up limits involved?,TOPUPS,top_up_limits,banking77_train
+VA01171,Can I use as many top-ups as I want?,TOPUPS,top_up_limits,banking77_train
+VA01172,Do top-up limits exist?,TOPUPS,top_up_limits,banking77_train
+VA01173,Do you have any top-up limits?,TOPUPS,top_up_limits,banking77_train
+VA01174,Do you limit my top-offs?,TOPUPS,top_up_limits,banking77_train
+VA01175,How often can I top up?,TOPUPS,top_up_limits,banking77_train
+VA01176,Is there a top-up limit that I have to stay under during a given period of time?,TOPUPS,top_up_limits,banking77_train
+VA01177,Is there a top-up limit?,TOPUPS,top_up_limits,banking77_train
+VA01178,Is topping up unlimited?,TOPUPS,top_up_limits,banking77_train
+VA01179,What is the highest amount of top ups I'm allowed?,TOPUPS,top_up_limits,banking77_train
+VA01180,What is the max top-up?,TOPUPS,top_up_limits,banking77_train
+VA01181,What is the maximum top up?,TOPUPS,top_up_limits,banking77_train
+VA01182,Would I be able to top up as much as I can?,TOPUPS,top_up_limits,banking77_train
+VA01183,need to know if there is a maximum i can top up,TOPUPS,top_up_limits,banking77_train
+VA01184,Can you tell me why my top-up was canceled?,TOPUPS,top_up_reverted,banking77_train
+VA01185,Has my top-up gone through?,TOPUPS,top_up_reverted,banking77_train
+VA01186,"Hello there, I tried using crypto top up today but it's not working for me, might it be due to the kind of bank I'm using or the country that I'm from?Money is also missing from my account",TOPUPS,top_up_reverted,banking77_train
+VA01187,"Hello,  I have recharged topup but account is not credited. Please help me in this, i guess there is some defect in system.",TOPUPS,top_up_reverted,banking77_train
+VA01188,"Hi, i just topped up my phone and the money was deducted but it seems to have deducted the same amount again! please help!",TOPUPS,top_up_reverted,banking77_train
+VA01189,How does my top-up got cancelled?,TOPUPS,top_up_reverted,banking77_train
+VA01190,"I need some help, I thought you guys accepted crypto top ups?? It won't seem to let me do it. I put money in my account and now it's gone and I didn't spend it. Where did it go??",TOPUPS,top_up_reverted,banking77_train
+VA01191,I need someone to find out where my money has gone to? It has disappeared. I completed a top up earlier and seen it had went through. Since it has now disappeared I need to know what's going on.,TOPUPS,top_up_reverted,banking77_train
+VA01192,I thought crypto top up with something you offer. This is not working. The money has been deducted from my account. Can you find out what's going on?,TOPUPS,top_up_reverted,banking77_train
+VA01193,I topped up and now my money is not there anymore! What happened to it?,TOPUPS,top_up_reverted,banking77_train
+VA01194,I was checking my statement and my top-up has been reverted,TOPUPS,top_up_reverted,banking77_train
+VA01195,Is there a reason my top-up has been cancelled?,TOPUPS,top_up_reverted,banking77_train
+VA01196,It looks like my top-up was cancelled,TOPUPS,top_up_reverted,banking77_train
+VA01197,My automatic top-up was unsuccessful,TOPUPS,top_up_reverted,banking77_train
+VA01198,My top up was rejected. Why?,TOPUPS,top_up_reverted,banking77_train
+VA01199,What I topped up was reverted by the app.,TOPUPS,top_up_reverted,banking77_train
+VA01200,"What did you do with my money??? I just topped up, I saw the money was there, but now it's gone!! What did you do with it?",TOPUPS,top_up_reverted,banking77_train
+VA01201,What happened to the money that I deposited?,TOPUPS,top_up_reverted,banking77_train
+VA01202,Why has my top-up been returned to my account?,TOPUPS,top_up_reverted,banking77_train
+VA01203,Why isn't top-up working? My top-up money disappeared after I saw that it was successfully transferred. Is it gone? Where did it go?,TOPUPS,top_up_reverted,banking77_train
+VA01204,Why was my top up reverted?,TOPUPS,top_up_reverted,banking77_train
+VA01205,Why would my top up be reverted?,TOPUPS,top_up_reverted,banking77_train
+VA01206,Can I let other people have access to my account in order to top up?,TOPUPS,topping_up_by_card,banking77_train
+VA01207,Can my friends top up my account?,TOPUPS,topping_up_by_card,banking77_train
+VA01208,Could you tell me why my top up isn't showing in my wallet?,TOPUPS,topping_up_by_card,banking77_train
+VA01209,How do I to up by card?,TOPUPS,topping_up_by_card,banking77_train
+VA01210,"I used my card to top up, but now I don't see the money in my account.",TOPUPS,topping_up_by_card,banking77_train
+VA01211,I used my card top-up but all of the money is missing.,TOPUPS,topping_up_by_card,banking77_train
+VA01212,I want to transfer money with my credit card.,TOPUPS,topping_up_by_card,banking77_train
+VA01213,Is it possible to transfer money to my credit card?,TOPUPS,topping_up_by_card,banking77_train
+VA01214,My wallet is empty even though I topped it up an hour ago.,TOPUPS,topping_up_by_card,banking77_train
+VA01215,Something is wrong with my top up and I can't see it. How do I find it?,TOPUPS,topping_up_by_card,banking77_train
+VA01216,What's the process for topping up my card?,TOPUPS,topping_up_by_card,banking77_train
+VA01217,Where did my top-up go? I can't find it in my wallet,TOPUPS,topping_up_by_card,banking77_train
+VA01218,Why is my 'top up' not showing up in my wallet?,TOPUPS,topping_up_by_card,banking77_train
+VA01219,With my credit card i would like to transfer money.,TOPUPS,topping_up_by_card,banking77_train
+VA01220,i need to top up by card.,TOPUPS,topping_up_by_card,banking77_train
+VA01221,Can you help me? I have a duplicate transaction on my account and I don't understand why.,CHARGES,transaction_charged_twice,banking77_train
+VA01222,Hello. I just noticed I was charged two times for a restaurant I visited this week. Can you reverse the additional charge?,CHARGES,transaction_charged_twice,banking77_train
+VA01223,How can I fix this?  There is a double charge on my account.,CHARGES,transaction_charged_twice,banking77_train
+VA01224,How do I get my money back for a duplicated charge?,CHARGES,transaction_charged_twice,banking77_train
+VA01225,I got charged in double and want a refund,CHARGES,transaction_charged_twice,banking77_train
+VA01226,I have a duplicate payment on my account,CHARGES,transaction_charged_twice,banking77_train
+VA01227,I have a transaction showing multiple times.,CHARGES,transaction_charged_twice,banking77_train
+VA01228,I have a transaction showing up more than once.,CHARGES,transaction_charged_twice,banking77_train
+VA01229,I have been charged twice this week for a couple of things on my card. Can you please check this out for me and return the double charged items back?,CHARGES,transaction_charged_twice,banking77_train
+VA01230,I have have multiple charges for one transaction.,CHARGES,transaction_charged_twice,banking77_train
+VA01231,I noticed that my card was charged more than once for one thing.,CHARGES,transaction_charged_twice,banking77_train
+VA01232,I received duplicate charges.,CHARGES,transaction_charged_twice,banking77_train
+VA01233,I see a duplicate payment.,CHARGES,transaction_charged_twice,banking77_train
+VA01234,I was charged multiple times for one transaction.,CHARGES,transaction_charged_twice,banking77_train
+VA01235,I was charged twice for a few things this week when I only bought one. What do I do?,CHARGES,transaction_charged_twice,banking77_train
+VA01236,"In reviewing my statement, I show I have two charges for the same purchase at the same time, which I have not made in duplicate? How do I get this solved?",CHARGES,transaction_charged_twice,banking77_train
+VA01237,"Looks like my card payment was made twice by mistake. I went to pay at the store earlier which rejected once, second time it worked. App is on pending for one of the payments. Can you please remove one of them as it's wrong and clearly was declined?",CHARGES,transaction_charged_twice,banking77_train
+VA01238,"My husband and I went out for our weekly ""dinner and a movie,"" and it was my turn to pick up the check. Now I see that my card was charged twice. Who should I contact about negating the second charge and getting my card credited?",CHARGES,transaction_charged_twice,banking77_train
+VA01239,The first payment I attempted for my card at the store earlier did not process so I had to make a second attempt. The second time it worked. It now appears I was charged twice. After looking at the app I see a pending charge. Please remove the pending amount because it is clearly not accurate and was declined.,CHARGES,transaction_charged_twice,banking77_train
+VA01240,To many charges on my card how do I go about fixing that?,CHARGES,transaction_charged_twice,banking77_train
+VA01241,Who should I talk to or go to resolve a duplicate charge on my statement?,CHARGES,transaction_charged_twice,banking77_train
+VA01242,Why does a payment show up twice?,CHARGES,transaction_charged_twice,banking77_train
+VA01243,Why does my statement show various transaction times?,CHARGES,transaction_charged_twice,banking77_train
+VA01244,Why does the same transaction appear multiple times?,CHARGES,transaction_charged_twice,banking77_train
+VA01245,Why is there are there two of the same transaction?,CHARGES,transaction_charged_twice,banking77_train
+VA01246,Why was I charged twice?,CHARGES,transaction_charged_twice,banking77_train
+VA01247,Are money transfers free?,CHARGES,transfer_fee_charged,banking77_train
+VA01248,Can you explain the transfer fee that I was charged?,CHARGES,transfer_fee_charged,banking77_train
+VA01249,Hey I thought transfers were free.  Why are you charging me?,CHARGES,transfer_fee_charged,banking77_train
+VA01250,How come I can see an extra charge for my transfer?,CHARGES,transfer_fee_charged,banking77_train
+VA01251,I had an unexpected fee,CHARGES,transfer_fee_charged,banking77_train
+VA01252,I have a service fee that I've never seen before. It showed up after I bought something from an international seller online.,CHARGES,transfer_fee_charged,banking77_train
+VA01253,I have used this account overseas recently. Has there been an increase in fees that I am unaware of?,CHARGES,transfer_fee_charged,banking77_train
+VA01254,"I just moved overseas and I noticed that you are charging me more fees.  I am a loyal customer, is this how you expect to keep customers?",CHARGES,transfer_fee_charged,banking77_train
+VA01255,"I just recently got a new beach condo in Bora Bora, and to furnish it I used this account a lot from overseas. It's upsetting, being a long-time customer of yours, that I saw extra fees on my account from my currency transfer. Is this what I should expect from you in the future?",CHARGES,transfer_fee_charged,banking77_train
+VA01256,"I made a transfer and the receiver did not get the right amount its lesser than what it should be,Now I have to transfer more money to make up for the missing amount . Can you please help me about this, what should be done",CHARGES,transfer_fee_charged,banking77_train
+VA01257,"I made a transfer and the receiver said an amount was received, but not exactly the same as the right amount. I now have to transfer more to get the remainder to the receiver. Can you alert me about this. What's been happening?",CHARGES,transfer_fee_charged,banking77_train
+VA01258,I made a transfer and was charged an extra fee!,CHARGES,transfer_fee_charged,banking77_train
+VA01259,I shouldn't be charged any fee for transferring .,CHARGES,transfer_fee_charged,banking77_train
+VA01260,"I transferred 7,000 to a receiver outside the EU and they received a lesser amount than what I sent, Unfortunately, now I must send an additional transfer to the receiver so that they can receive the full amount I initially sent.  I'm not sure why they received a lesser amount than what I initially sen, but can you please look into this and let me know what happened?",CHARGES,transfer_fee_charged,banking77_train
+VA01261,I use my card internationally to manage payments and I just noticed that you are adding additional fees.  Why?  I am a good customer and this has me thinking about leaving.,CHARGES,transfer_fee_charged,banking77_train
+VA01262,"I was transferring some money to a friend, which I thought would be free, but I see there is a charge.  What's up with that?",CHARGES,transfer_fee_charged,banking77_train
+VA01263,I was under the impression I can make transfers for free. I made an online purchase for something that was obroad and there's some additional strange fee. I've never seen this before and this isn't fair.,CHARGES,transfer_fee_charged,banking77_train
+VA01264,"I've use my accounts all the time to manage my payments for my place abroad that I just got. I now see that I suddenly have new fees.I'm a frequent customer, so why are you charging me new fees instead of rewarding me?",CHARGES,transfer_fee_charged,banking77_train
+VA01265,Is there a fee that comes with transfers?,CHARGES,transfer_fee_charged,banking77_train
+VA01266,Should I be seeing a fee applied for my money transfer?,CHARGES,transfer_fee_charged,banking77_train
+VA01267,What is this extra fee while I was doing a transfer?,CHARGES,transfer_fee_charged,banking77_train
+VA01268,Why am I seeing a fee for transferring money?,CHARGES,transfer_fee_charged,banking77_train
+VA01269,Why did you charge me a fee when I made a transfer?,CHARGES,transfer_fee_charged,banking77_train
+VA01270,Why do I get a fee every time I transfer?,CHARGES,transfer_fee_charged,banking77_train
+VA01271,Why is there a fee on my money transfer?,CHARGES,transfer_fee_charged,banking77_train
+VA01272,why was a extra fee added to my account for transfer ?,CHARGES,transfer_fee_charged,banking77_train
+VA01273,Can I transfer money to my account with the app?,TRANSFERS,transfer_into_account,banking77_train
+VA01274,Can you tell me how transferring money into my account works?,TRANSFERS,transfer_into_account,banking77_train
+VA01275,How can I move money from my account at a different bank to the account I have at this bank.,TRANSFERS,transfer_into_account,banking77_train
+VA01276,How can I transfer money into my account?,TRANSFERS,transfer_into_account,banking77_train
+VA01277,How do I transfer cash my into my account?,TRANSFERS,transfer_into_account,banking77_train
+VA01278,How does your app transfer the money,TRANSFERS,transfer_into_account,banking77_train
+VA01279,How would I use a bank transfer for topping my account?,TRANSFERS,transfer_into_account,banking77_train
+VA01280,I have zero dollars in my account. Can I submit additional funds via bank transfer?,TRANSFERS,transfer_into_account,banking77_train
+VA01281,I need to move money from one of my other accounts to this one.,TRANSFERS,transfer_into_account,banking77_train
+VA01282,I need to transfer funds from my other bank account into this bank account.,TRANSFERS,transfer_into_account,banking77_train
+VA01283,"I need to transfer money into my account, and I don't know how to do that.",TRANSFERS,transfer_into_account,banking77_train
+VA01284,"I want to transfer money into my account, what do I do?",TRANSFERS,transfer_into_account,banking77_train
+VA01285,I would like to know how to transfer money into my account.,TRANSFERS,transfer_into_account,banking77_train
+VA01286,I would like to transfer money from my checking account to my savings account.,TRANSFERS,transfer_into_account,banking77_train
+VA01287,My money is all gone. What ways are okay to add money to my account?,TRANSFERS,transfer_into_account,banking77_train
+VA01288,Whats the transfer process,TRANSFERS,transfer_into_account,banking77_train
+VA01289,Why can I not transfer money into my account?,TRANSFERS,transfer_into_account,banking77_train
+VA01290,"A transaction I did to my friend hasn't arrived yet, why?",TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01291,"Hello, a few days ago I transferred my rent check to my landlord, however, he is saying that it has not gone though. On my end everything looks fine and I double checked the account number. Is there anything else that could be holding up the check?",TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01292,How long will it be  before the person I sent money to is able to see it?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01293,How long will it take to receive my money from my transfer transaction?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01294,I am having an issue with an in country transfer I did a few days ago. It has yet to appear in my account. I have checked to be sure that all account information is correct multiple times. What is taking the transfer so long?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01295,I did a money transaction and dont have a receipt,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01296,I haven't received money from a transfer?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01297,I transferred some money but it hasn't arrived.,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01298,I tried doing an in country transfer earlier this week. I thought it would be there by now but I still don't see the money. Can you check the status on my transfer?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01299,I'm still waiting for my transaction.,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01300,My cash transaction isn't showing on my receipt,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01301,My recipient hasn't received the money,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01302,My transfer has not arrived.,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01303,My transfer isn't in,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01304,Recipient has not received the money,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01305,The money has not yet been placed in recipients account.,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01306,The recipient can not locate funds.,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01307,When will I get my money? It's been too long.,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01308,Why can't the recepient of my money transaction see it?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01309,Why doesn't the person I sent money to see that transfer yet?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01310,Why hasn't arrived yet a transaction I did to my friend?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01311,Why hasn't my friend's transaction arrive yet?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01312,Why hasn't the transaction I did arrive yet?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01313,Why hasn't the transaction I did to my friend arrived yet?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01314,Why isn't the transfer I made to a friend showing?,TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01315,"i've waited 2 days for a transfer to reach a retailers account, am i going to have to wait longer.",TRANSFERS,transfer_not_received_by_recipient,banking77_train
+VA01316,Does a US transfer take long,TRANSFERS,transfer_timing,banking77_train
+VA01317,How fast can I transfer something from China?,TRANSFERS,transfer_timing,banking77_train
+VA01318,How long am I to wait before the transfer gets to my account?,TRANSFERS,transfer_timing,banking77_train
+VA01319,How long do I have to wait for Europe transfers?,TRANSFERS,transfer_timing,banking77_train
+VA01320,"How long does it take to transfer from china? Is there a way to transfer it quickly, I need it urgently?",TRANSFERS,transfer_timing,banking77_train
+VA01321,How long should I have to wait before I see the transfer in my account?,TRANSFERS,transfer_timing,banking77_train
+VA01322,How long will a transfer from China take? I need to transfer something from there.,TRANSFERS,transfer_timing,banking77_train
+VA01323,How long will a transfer from Europe take?,TRANSFERS,transfer_timing,banking77_train
+VA01324,How long will it take to transfer from europe?,TRANSFERS,transfer_timing,banking77_train
+VA01325,How many days does it take for a transfer to go through?,TRANSFERS,transfer_timing,banking77_train
+VA01326,"I have been waiting for my transfer, shouldn't it be here already?",TRANSFERS,transfer_timing,banking77_train
+VA01327,I need quickly transfer something from China. About how long will it take?,TRANSFERS,transfer_timing,banking77_train
+VA01328,"I need to transfer something from China, How long will it take?",TRANSFERS,transfer_timing,banking77_train
+VA01329,"If I need to transfer something quick from China, how long does that take?",TRANSFERS,transfer_timing,banking77_train
+VA01330,What are the time frames for the money to be available in my account?,TRANSFERS,transfer_timing,banking77_train
+VA01331,What is taking so long on my transfer from the US?,TRANSFERS,transfer_timing,banking77_train
+VA01332,When can I use money sent to my account?,TRANSFERS,transfer_timing,banking77_train
+VA01333,When will I receive a transfer from europe?,TRANSFERS,transfer_timing,banking77_train
+VA01334,Why hasn't my transfer from Europe gone through?,TRANSFERS,transfer_timing,banking77_train
+VA01335,Everytime I try to prove my identity it won't let me.,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01336,"Hearing back from us regarding your important verification results may take 10 minutes to one hour time.  If verification results do fail, double-check to make sure all of your images are clear --  make sure your photos have no glare or blurring. Note: These photos need to be readable as well.  You also need to be 18 years of age or older.  You must be a resident of Switzerland or the European Economic Area to open a new account.",ACCOUNT,unable_to_verify_identity,banking77_train
+VA01337,I dont have identification,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01338,I have no way to prove my identity.,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01339,I need help proving that this is really me and to verify my identity.,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01340,I'm still waiting on my identity verification.,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01341,My identity can't be verified for some reason,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01342,My identity verification isn't working,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01343,The app doesn't think that I am myself,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01344,The app is not able to realize that it is me.,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01345,What do I have to do to prove my identity?,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01346,What proof do you need for my identification?,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01347,Why is my identity verification process not working?,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01348,Why isn't my id verifying?,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01349,Why isn't this accepting my identity?,ACCOUNT,unable_to_verify_identity,banking77_train
+VA01350,Can you tell me what I need to do for the identity check process?,ACCOUNT,verify_my_identity,banking77_train
+VA01351,Can you tell me what i need for the identity check?,ACCOUNT,verify_my_identity,banking77_train
+VA01352,Do I need any kind of proof for the identity check?,ACCOUNT,verify_my_identity,banking77_train
+VA01353,How do I go through the identity checks?,ACCOUNT,verify_my_identity,banking77_train
+VA01354,How do I prove I am who I am?,ACCOUNT,verify_my_identity,banking77_train
+VA01355,How do i change my identity?,ACCOUNT,verify_my_identity,banking77_train
+VA01356,I'm not sure how to complete the identity checks process.,ACCOUNT,verify_my_identity,banking77_train
+VA01357,What do I need for the identity verification?,ACCOUNT,verify_my_identity,banking77_train
+VA01358,What do I need in regards to identification?,ACCOUNT,verify_my_identity,banking77_train
+VA01359,What do you require for identification verification?,ACCOUNT,verify_my_identity,banking77_train
+VA01360,What documents do I need to get together to verify my identity?,ACCOUNT,verify_my_identity,banking77_train
+VA01361,What has to be done to verify my identity?,ACCOUNT,verify_my_identity,banking77_train
+VA01362,What type of ID do you accept?,ACCOUNT,verify_my_identity,banking77_train
+VA01363,Where do I go to fill out the identity form?,ACCOUNT,verify_my_identity,banking77_train
+VA01364,Where in the app do I go to verify my identity?,ACCOUNT,verify_my_identity,banking77_train
+VA01365,im worried about fraud how do you protect my account,ACCOUNT,verify_my_identity,banking77_train
+VA01366,Can I see the source of my available money?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01367,Can you tell me where my readily available cash has come from?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01368,How can I find out the source of my available cash?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01369,How can I know where did my funds come from?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01370,How do I find out where my funds came from?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01371,How do I know where my funds come from?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01372,How do I verify the source of my funds?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01373,I have to verify my source of funds.,ACCOUNT,verify_source_of_funds,banking77_train
+VA01374,I need to see where my money came from.,ACCOUNT,verify_source_of_funds,banking77_train
+VA01375,I would like to verify my source of funds.,ACCOUNT,verify_source_of_funds,banking77_train
+VA01376,Show me the source of my money.,ACCOUNT,verify_source_of_funds,banking77_train
+VA01377,What is my source of funds?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01378,Where can I check out the source of available funds in my account?,ACCOUNT,verify_source_of_funds,banking77_train
+VA01379,how do i track the moeney,ACCOUNT,verify_source_of_funds,banking77_train
+VA01380,i need to trace a deposit,ACCOUNT,verify_source_of_funds,banking77_train
+VA01381,what is source of my money,ACCOUNT,verify_source_of_funds,banking77_train
+VA01382,where is this money from,ACCOUNT,verify_source_of_funds,banking77_train
+VA01383,Can you tell me where to find my top-up verification code?,TOPUPS,verify_top_up,banking77_train
+VA01384,Explain to me how to verify the top-up card.,TOPUPS,verify_top_up,banking77_train
+VA01385,How can I verify the top-up card?,TOPUPS,verify_top_up,banking77_train
+VA01386,How do I find the top-up verification code?,TOPUPS,verify_top_up,banking77_train
+VA01387,How do i find my top-up card's verification code?,TOPUPS,verify_top_up,banking77_train
+VA01388,How do i secure a top-up card?,TOPUPS,verify_top_up,banking77_train
+VA01389,Is there a way to verify a card top-up?,TOPUPS,verify_top_up,banking77_train
+VA01390,Please tell me how to verify my top up card.,TOPUPS,verify_top_up,banking77_train
+VA01391,Please verify my top-up card,TOPUPS,verify_top_up,banking77_train
+VA01392,Tell me about verifying top-up,TOPUPS,verify_top_up,banking77_train
+VA01393,What is the verification process for my card?,TOPUPS,verify_top_up,banking77_train
+VA01394,What's a verification code?,TOPUPS,verify_top_up,banking77_train
+VA01395,Why do i have to verify my top-up card?,TOPUPS,verify_top_up,banking77_train
+VA01396,Why do we need to verify a top-up card?,TOPUPS,verify_top_up,banking77_train
+VA01397,Why do you ask for top-up verification?,TOPUPS,verify_top_up,banking77_train
+VA01398,Why should I verify the top-up?,TOPUPS,verify_top_up,banking77_train
+VA01399,where is the code for verifying the top up card?,TOPUPS,verify_top_up,banking77_train
+VA01400,why verify the top up? it doesnt make sense,TOPUPS,verify_top_up,banking77_train
+VA01401,Help me get the virtual card working.,CARDS,virtual_card_not_working,banking77_train
+VA01402,I can't get my virtual card to work.,CARDS,virtual_card_not_working,banking77_train
+VA01403,I cannot get my disposable virtual card to work,CARDS,virtual_card_not_working,banking77_train
+VA01404,I have a disposable card but it does not work?,CARDS,virtual_card_not_working,banking77_train
+VA01405,I tried to use my disposable virtual card to pay a subscription to the gym and it got rejected. Any ideas why?,CARDS,virtual_card_not_working,banking77_train
+VA01406,Why isn't my disposable virtual card working?,CARDS,virtual_card_not_working,banking77_train
+VA01407,Am I able to get both a Visa and MasterCard from you?,CARDS,visa_or_mastercard,banking77_train
+VA01408,Are visa and mastercard accepted,CARDS,visa_or_mastercard,banking77_train
+VA01409,Can I get both a Visa and a Mastercard from you?,CARDS,visa_or_mastercard,banking77_train
+VA01410,Can I get the Mastercard?,CARDS,visa_or_mastercard,banking77_train
+VA01411,Can I select my card scheme or do you choose it for me?,CARDS,visa_or_mastercard,banking77_train
+VA01412,Can I use visa or mastercard with your service,CARDS,visa_or_mastercard,banking77_train
+VA01413,Do I get Visa or Mastercard?,CARDS,visa_or_mastercard,banking77_train
+VA01414,How do I get selected for a visa card?,CARDS,visa_or_mastercard,banking77_train
+VA01415,I prefer mastercard.,CARDS,visa_or_mastercard,banking77_train
+VA01416,I would like a Visa card.,CARDS,visa_or_mastercard,banking77_train
+VA01417,I would like to get a Visa card,CARDS,visa_or_mastercard,banking77_train
+VA01418,Is it acceptable to use either Visa or Mastercard?,CARDS,visa_or_mastercard,banking77_train
+VA01419,Is it possible to get both a Visa and a Mastercard?,CARDS,visa_or_mastercard,banking77_train
+VA01420,Is there a way I can get a Visa card?,CARDS,visa_or_mastercard,banking77_train
+VA01421,My first choice would be Mastercard.,CARDS,visa_or_mastercard,banking77_train
+VA01422,What cards do you offer?,CARDS,visa_or_mastercard,banking77_train
+VA01423,Why did I get a different card then requested?,CARDS,visa_or_mastercard,banking77_train
+VA01424,Will I get Visa or MasterCard?,CARDS,visa_or_mastercard,banking77_train
+VA01425,Will the card be a Mastercard or a Visa?,CARDS,visa_or_mastercard,banking77_train
+VA01426,would a visa or mastercard be more suited to me?,CARDS,visa_or_mastercard,banking77_train
+VA01427,Am I able to use my account if the identity verification is not complete?,ACCOUNT,why_verify_identity,banking77_train
+VA01428,Can I still use my account without verifying my identity?,ACCOUNT,why_verify_identity,banking77_train
+VA01429,Do you need my birthdate?,ACCOUNT,why_verify_identity,banking77_train
+VA01430,Do you think you're asking for too much information about me?,ACCOUNT,why_verify_identity,banking77_train
+VA01431,I am not comfortable verifying my indentity.,ACCOUNT,why_verify_identity,banking77_train
+VA01432,I answered so many questions about my identity. Why do you need this info?,ACCOUNT,why_verify_identity,banking77_train
+VA01433,"I'm waiting for the ID verification to go through still, so is it too soon to use my account?",ACCOUNT,why_verify_identity,banking77_train
+VA01434,Should I complete my security verification before I can use my account?,ACCOUNT,why_verify_identity,banking77_train
+VA01435,What do you do with all the identity information you're collecting from me?,ACCOUNT,why_verify_identity,banking77_train
+VA01436,What is the purpose of requiring my identification?,ACCOUNT,why_verify_identity,banking77_train
+VA01437,What's the reason for needing to verify my identity?,ACCOUNT,why_verify_identity,banking77_train
+VA01438,Why check my identity?,ACCOUNT,why_verify_identity,banking77_train
+VA01439,Why do you need my name and ID,ACCOUNT,why_verify_identity,banking77_train
+VA01440,Why is identity verification required?,ACCOUNT,why_verify_identity,banking77_train
+VA01441,Why is it important to verify my identity?,ACCOUNT,why_verify_identity,banking77_train
+VA01442,Why is verifaction required for my Identity?,ACCOUNT,why_verify_identity,banking77_train
+VA01443,Why on earth do you need so much personal id info from me?,ACCOUNT,why_verify_identity,banking77_train
+VA01444,can I use my card before identity verification?,ACCOUNT,why_verify_identity,banking77_train
+VA01445,ATM only gave me $20 instead of $100,CASH,wrong_amount_of_cash_received,banking77_train
+VA01446,Got only $20 when I tried to withdraw $100.,CASH,wrong_amount_of_cash_received,banking77_train
+VA01447,"Help, your app is showing a larger WD than I actually did earlier at an ATM.",CASH,wrong_amount_of_cash_received,banking77_train
+VA01448,How can I request cash back? The ATM gave me the wrong amount that I've been charged though...,CASH,wrong_amount_of_cash_received,banking77_train
+VA01449,How can I request cash back? The ATM just gave me a different amount than what I've been charged though...,CASH,wrong_amount_of_cash_received,banking77_train
+VA01450,I did not receive my full withdrawal amount,CASH,wrong_amount_of_cash_received,banking77_train
+VA01451,I got less cash than what I specified for through the ATM.,CASH,wrong_amount_of_cash_received,banking77_train
+VA01452,I received incorrect amount of cash from an ATM today. It was more than I wanted. What do I do now?,CASH,wrong_amount_of_cash_received,banking77_train
+VA01453,I received the wrong amount of cash.,CASH,wrong_amount_of_cash_received,banking77_train
+VA01454,I requested a higher amount for my cash withdrawal,CASH,wrong_amount_of_cash_received,banking77_train
+VA01455,"I took out cash from the ATM, but something must have went wrong, My account shows the correct amount of cash I took out, but the ATM didn't give me that amount. How do I get my money back?",CASH,wrong_amount_of_cash_received,banking77_train
+VA01456,I tried pulling out money at the ATM and it gave me an incorrect amount back.,CASH,wrong_amount_of_cash_received,banking77_train
+VA01457,I tried taking out 30 pounds from the ATM just now and it only gave me 10. Why would it do that? I need the 30 pounds now!,CASH,wrong_amount_of_cash_received,banking77_train
+VA01458,"I tried to withdraw $100, all it gave me was $20.",CASH,wrong_amount_of_cash_received,banking77_train
+VA01459,I tried to withdraw 50 pounds but it only gave me 30. Where is the rest of my money?,CASH,wrong_amount_of_cash_received,banking77_train
+VA01460,I wanted to take out $100 but I only got $20.,CASH,wrong_amount_of_cash_received,banking77_train
+VA01461,I wanted to withdraw $100 from the ATM but I only got $20,CASH,wrong_amount_of_cash_received,banking77_train
+VA01462,I was not distributed all of cash that I requested,CASH,wrong_amount_of_cash_received,banking77_train
+VA01463,I withdrew $100 but only received $20,CASH,wrong_amount_of_cash_received,banking77_train
+VA01464,The ATM is showing it gave me the money I requested but I didn't get that amount.,CASH,wrong_amount_of_cash_received,banking77_train
+VA01465,The atm didn'y give me all the cash,CASH,wrong_amount_of_cash_received,banking77_train
+VA01466,The cash I wanted wasn't there.,CASH,wrong_amount_of_cash_received,banking77_train
+VA01467,Why did I not get the amount I specified at the ATM?,CASH,wrong_amount_of_cash_received,banking77_train
+VA01468,Why didn't I get the amount I requested at the ATM?,CASH,wrong_amount_of_cash_received,banking77_train
+VA01469,Why didn't I receive the right amount of cash at the ATM?,CASH,wrong_amount_of_cash_received,banking77_train
+VA01470,i asked for 100 only got 80,CASH,wrong_amount_of_cash_received,banking77_train
+VA01471,why did i only get 20.00,CASH,wrong_amount_of_cash_received,banking77_train
+VA01472,Can I withdraw money in my hometown currency while on holiday without any additional fees?,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01473,Can i get money in my home currency at my ATM ?I am on holiday and bit concerned because i do not have any cash with me .Is it possible to withdraw without any additional cost.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01474,"Hi, I have withdrawn cash from the ATM on holiday and i guess withdrawal amount has been overcharged. I did it as i was not aware of these charges.",CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01475,How did you arrive at the rate of exchange? I thought that I would get more cash.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01476,How do you figure out the exchange rate? Can you explain why I got less money than expected?,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01477,I did not have the right exchange rate applied to my situation of pulling out cash,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01478,I found the exchange rate for my cash withdrawal is wrong,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01479,I made an ATM withdrawal over the holiday and then later realized I was charged an exorbitant fee!  I never would've made this withdrawal if I'd known I'd be charged so much.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01480,I noticed my exchange rate was incorrect when I got cash.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01481,I think that there was an error in calculating the exchange rate.  I recently withdrew cash and received much less than expected.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01482,I withdrew cash and I think the exchange rate is wrong.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01483,Is it possible to use an ATM when I am not in the country and make a withdraw with out extra fees?,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01484,Is there extra fees for making a withdraw in a different country at a cash machine.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01485,My cash withdrawl has the wrong rate of exchange.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01486,My rate is not right when I used my card in a different country's money.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01487,The exchange rate applied was incorrect when I was traveling outside the country.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01488,The exchange rate for foreign ATM currency is wrong.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01489,The exchange rate was messed up from the ATM,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01490,When I got cash the exchange rate was wrong,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01491,When I made a cash transfer abroad the wrong exchange rate was applied,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01492,"When I received my cash, the exchange rate was wrong.",CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01493,When I received my cash; they had my exchange rate incorrect.,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01494,the exchange rate I got for cash was wrong,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VA01495,the exchange rate for my withdrawal is wrong,CHARGES,wrong_exchange_rate_for_cash_withdrawal,banking77_train
+VO00001,set a warning for when my bank account starts running low,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00002,a show on broadway,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00003,who has the best record in the nfl,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00004,how do i find the area of a circle,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00005,how many onions do i have on hand,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00006,what is the name of the 13th president,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00007,show me recent activity in my backyard,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00008,how long will it take me to pay off my card if i pay an extra $50 a month over the minimum,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00009,does our bank have free notary,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00010,what were the top stories this week,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00011,can i mix antifreeze with water,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00012,are any earning reports due,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00013,show me the channel guide,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00014,is the pnc bank open,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00015,where does the power steering fluid go,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00016,when was the last time the president visited floridau,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00017,how can i keep my windshield from fogging up in winter,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00018,how do i compute the median of a set of numbers,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00019,what is happening with brexit right nowu,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00020,are there any new companies to look out for,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00021,can you tell me how to compute price per ounce,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00022,how to unclog a drain,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00023,am kind of busy now,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00024,what new reality shows are there for 2019,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00025,what is the purpose or benefit of a cash advance,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00026,how can i root an android phone,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00027,is android better than iphone,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00028,are androids expensive,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00029,how long does it take to become an architect,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00030,who are some famous living architects,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00031,find out for me as to why people get autism,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00032,is autism a genetic disease,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00033,is flu contagious,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00034,is it true that nicotine is harder to kick than heroin,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00035,please inform me on bad habits and overcoming them,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00036,are bad habits closely related with addictions,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00037,does hypnosis work to break bad habits,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00038,king of acid,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00039,suo2,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00040,what university in the united states offers the best biomedical engineering program,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00041,what's the definition of nuclear engineering,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00042,when was electrical engineering created,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00043,what is naval engineering,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00044,is it possible to survive in a black hole,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00045,where do black holes come from,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00046,what are black holes,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00047,what was the final vote count in the brexit referendum,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00048,can you tell me the latest georgia news,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00049,is the brexit finalized yet,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00050,the birds fly with there wings,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00051,how the birds fly,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00052,where does cannabis originate from,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00053,how are my cannabis stocks doing,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00054,is marijuana addictive,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00055,should i hit or stay at 17 in blackjack,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00056,what game has the best odds at a casino,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00057,what's the best opening gambit for a game of chess,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00058,what side in chess has the general advantage,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00059,how do i get better at go,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00060,how high does my sat score need to be to get into harvard,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00061,what'll an education at boulder state college run,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00062,what's the average gpa to get into yale,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00063,what act score is considered good,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00064,what cryptocurrency gained the most in 2018,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00065,what's the best crypto to buy in 2019,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00066,how is crypto legal,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00067,are there any cybersecurity jobs available in pittsburgh,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00068,how many firewalls should i have and what type,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00069,how can i breach a network,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00070,how does cybersecurity work,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00071,how many countries in the world are democracies,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00072,is the united states a democracy,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00073,which nations are not democratic,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00074,how does a democracy work,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00075,please get me my wheelchair,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00076,what's the best dog food to feed my puppy,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00077,how do you know when your dog is ill,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00078,what dog breed sold the most in 2018,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00079,how much food should i feed my cat,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00080,what does it mean if i dream of falling off a building,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00081,is it bad to not remember your dreams,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00082,why do we dream,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00083,"do ducks eat meat, vegetables, or both",OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00084,what is the friendliest breed,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00085,what do geese eat,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00086,do ducks sleep,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00087,are over the ear headphones better than in ear headphones,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00088,what brand of earphones is the best reviewed of 2019,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00089,are white and brown eggs any different,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00090,where do eggs come from,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00091,how can i easily replace a string on my guitar,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00092,how do you learn how to play electric violin,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00093,can you give me the standard tuning notes,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00094,what is the cheapest electric guitar,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00095,you want to know about current time now,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00096,what does it mean to have equality,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00097,what site publishes the most fake news,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00098,can you tell me some fake news,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00099,is cnn really fake news,OUT_OF_SCOPE,oos,clinc150_oos_val
+VO00100,why is there fake news,OUT_OF_SCOPE,oos,clinc150_oos_val
