@@ -23,3 +23,12 @@ VAL_FRACTION = 0.15
 QUEUES = ["FRAUD", "CARDS", "CHARGES", "TRANSFERS", "TOPUPS", "ACCOUNT", "CASH"]
 HUMAN = "HUMAN"
 OOS = "OUT_OF_SCOPE"
+
+# Error sheet (requirement R5). Rule: the ERROR_SHEET_ROWS most confident validation misroutes,
+# ties in a fixed random order from SEED. Written by src/error_sheet.py.
+ERROR_SHEET = ROOT / "docs" / "ERROR_SHEET.csv"
+ERROR_SHEET_ROWS = 30
+
+# Fingerprint of the validation split (ids and texts), recorded when the split was frozen.
+# `python src/predictions.py fingerprint` must print this value; if it does not, the split changed.
+VAL_FINGERPRINT = "685edae969a218c38e8bab632e058bcb6444ef8100497356bb34dcfaf1fd8fa2"

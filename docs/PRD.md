@@ -4,7 +4,7 @@ One page. Each section follows a letter of TRIAGE, the framework to think from t
 
 | Owner | Reviewed by | Version and date | Pull request |
 |---|---|---|---|
-| <Product and Field Owner> | <two teammates> | v1, Mon 7 Dec | <#n> |
+| Siddhi Zawar | <two teammates> | v1, Mon 7 Dec | #2 |
 
 ## T: Task. The problem in the client's money
 
@@ -93,7 +93,7 @@ First claim to test: claim 1, "one message in five lands in the wrong queue". It
 
 | Risk | Likelihood | Impact | Mitigation | Owner |
 |---|---|---|---|---|
-| Fraud term cannot be met at 70% automation | Medium | High | Fraud-signal guardrail; per-model threshold sweep | <Baseline Owner> |
-| Field sample B collected late | Medium | Medium | Each member asks 10 people on Monday night | <Product and Field Owner> |
-| Frozen test used for tuning by accident | Low | High | Only `accept.py test` touches it, and every run is logged | <Data Owner> |
+| Fraud term cannot be met at 70% automation | Medium | High | Fraud-signal guardrail; per-model threshold sweep | Arsum Javaid |
+| Field sample B collected late | Medium | Medium | Each member asks 10 people on Monday night | Siddhi Zawar |
+| Frozen test used for tuning by accident | Low | High | Only `accept.py test` touches it, and every run is logged | Rishabh Kothari |
 | One person commits most of the work | Medium | High (individual marks) | Every change goes through a reviewed PR from its owner's account | All |

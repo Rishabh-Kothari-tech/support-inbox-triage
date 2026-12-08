@@ -1,5 +1,3 @@
-TEMPLATE: delete this line when you fill this file.
-
 # Who did what
 
 Marks are individual. Each member's marks rest on that member's own commits, reviews, answers and chapter in the main video. A member whose contribution is thin can score lower than the team. This file is the map that points to that evidence; the evidence itself is the git history.
@@ -27,17 +25,17 @@ Team of three: there is no Product and Field Owner. The PRD goes to the Data Own
 
 Copy one block per member. Each member fills and commits their own block.
 
-### <Name> (<GitHub handle>)
+### Rishabh Kothari (Rishabh-Kothari-tech)
 
 | Field | Entry |
 |---|---|
-| Role | |
-| Files I own | |
-| Pull requests I authored | <#n, #n> |
-| Pull requests I reviewed | <#n, #n> |
-| Decisions I own | <DEC-00n, DEC-00n> |
-| The one number I will defend, and its file | |
-| My chapter in the main video (start time) | |
+| Role | Data and Evaluation Owner (Role 1) |
+| Files I own | `src/data.py`, `src/audit.py`, `src/predictions.py`, `src/error_sheet.py`, `src/settings.py` (split and evaluation settings), `data/splits/`, `docs/DATA_AUDIT.md`; later `results/field/a_*`, `results/final/`, `results/test_runs.log` |
+| Pull requests I authored | #2 |
+| Pull requests I reviewed | <#n> |
+| Decisions I own | DEC-001, DEC-002, DEC-004 |
+| The one number I will defend, and its file | 0 validation rows whose text appears in training (`python client/accept.py leaks`), on a split of 8,508 train / 1,595 validation |
+| My chapter in the main video (start time) | <mm:ss> |
 
 ### <Name> (<GitHub handle>)
 
