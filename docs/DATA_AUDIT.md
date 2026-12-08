@@ -1,6 +1,6 @@
 # Data audit
 
-Owner: <Data and Evaluation Owner>. Due at the Stage 1 gate, Mon 7 Dec, 23:59 IST.
+Owner: Rishabh Kothari. Due at the Stage 1 gate, Mon 7 Dec, 23:59 IST.
 
 Every number below was printed by `python src/audit.py` or `python client/accept.py leaks`, run on the split built by `python src/data.py` (seed 42). Questions not yet answered are marked **open** with a date.
 
@@ -81,5 +81,5 @@ Leak check passed
 
 | Decision | Entry in `docs/DECISIONS.md` | Owner |
 |---|---|---|
-| Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | DEC-001 | <Data and Evaluation Owner> |
-| Keep the 22 train texts that also appear in the frozen test, and report them | DEC-002 | <Data and Evaluation Owner> |
+| Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | DEC-001 | Rishabh Kothari |
+| Keep the 22 train texts that also appear in the frozen test, and report them | DEC-002 | Rishabh Kothari |

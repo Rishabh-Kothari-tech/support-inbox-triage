@@ -59,10 +59,10 @@ python client/build_data.py       # downloads and checks the data; builds the fr
 
 | Member | GitHub | Role | Main video chapter |
 |---|---|---|---|
-| | | Data and Evaluation Owner | |
-| | | Baseline and Operating-Point Owner | |
-| | | Neural Model Owner | |
-| | | Product and Field Owner | |
+| Rishabh Kothari | Rishabh-Kothari-tech | Data and Evaluation Owner | |
+| Arsum Javaid | | Baseline and Operating-Point Owner | |
+| Chetan Verma | | Neural Model Owner | |
+| Siddhi Zawar | | Product and Field Owner | |
 
 Who did what, with pull request numbers: `docs/CONTRIBUTIONS.md`.
 

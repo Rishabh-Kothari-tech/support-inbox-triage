@@ -14,9 +14,10 @@ Rules:
 | ID | Date | Decision in one line | Owner | Reviewed by |
 |---|---|---|---|---|
 | DEC-000 | Example | Cap message length at 64 tokens | Example | Example |
-| DEC-001 | Mon 7 Dec | Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | <Data and Evaluation Owner> | <teammate> |
-| DEC-002 | Mon 7 Dec | Keep the 22 training texts that also appear in the frozen test, and report them | <Data and Evaluation Owner> | <teammate> |
-| DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | <Baseline and Operating-Point Owner> | <teammate> |
+| DEC-001 | Mon 7 Dec | Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | Rishabh Kothari | <teammate> |
+| DEC-002 | Mon 7 Dec | Keep the 22 training texts that also appear in the frozen test, and report them | Rishabh Kothari | <teammate> |
+| DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | Arsum Javaid | <teammate> |
+| DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | <teammate> |
 
 ## Entry format
 
@@ -33,7 +34,7 @@ Rules:
 
 ### DEC-001 Fixed split of Banking77 train
 
-- **Date and owner:** Mon 7 Dec, <Data and Evaluation Owner>. **Reviewed by:** <name>, in pull request <#n>.
+- **Date and owner:** Mon 7 Dec, Rishabh Kothari. **Reviewed by:** <name>, in pull request <#n>.
 - **P, Partition:** `python src/data.py` writes `data/splits/train.csv` (8,508 rows) and `data/splits/val.csv` (1,595 rows: 1,495 Banking77 and 100 out of scope). Settings are in `src/settings.py`: `SEED = 42`, `VAL_FRACTION = 0.15`.
 - **R, Reference first:** a plain random 85/15 row split would let the 31 repeated texts sit on both sides. `accept.py leaks` would then report validation rows that also appear in training.
 - **O, One change:** group rows by normalised text (the rule in `client/accept.py`) before splitting, and stratify by intent so each intent keeps about 15% of its texts in validation.
@@ -44,7 +45,7 @@ Rules:
 
 ### DEC-002 Training texts that also appear in the frozen test
 
-- **Date and owner:** Mon 7 Dec, <Data and Evaluation Owner>. **Reviewed by:** <name>.
+- **Date and owner:** Mon 7 Dec, Rishabh Kothari. **Reviewed by:** <name>.
 - **P, Partition:** the leak check on the DEC-001 split.
 - **R, Reference first:** 22 training texts also appear in `data/frozen_test.csv`, for example "Where can I use my card?".
 - **O, One change considered:** dropping the 22 rows from training.
@@ -55,7 +56,7 @@ Rules:
 
 ### DEC-003 The bank's keyword router as the first reference
 
-- **Date and owner:** Mon 7 Dec, <Baseline and Operating-Point Owner>. **Reviewed by:** <name>.
+- **Date and owner:** Mon 7 Dec, Arsum Javaid. **Reviewed by:** <name>.
 - **P, Partition:** `data/splits/val.csv` from DEC-001.
 - **R, Reference first:** `python src/keyword_router.py --input data/splits/val.csv --out results/val/keyword.csv`, scored into `results/val/keyword.json`:
   - Fraud missed: 45 of 119 (limit at most 1 of 119), FAIL.
@@ -68,3 +69,18 @@ Rules:
 - **Alternatives eliminated:** not applicable for a reference.
 - **E, Explain and record:** the client's first claim, "about one message in five lands in the wrong queue", is close to what we measure: 23.3% of auto-routed validation messages are misrouted. Of the 119 fraud messages, the router sends 46 to FRAUD, 28 to HUMAN, 20 to CARDS, 16 to CASH, 7 to CHARGES and 2 to TRANSFERS. The 45 fraud misses alone cost Rs 90,000 at Rs 2,000 each. Fraud is the term any learned system must fix first.
 - **What would change this decision:** nothing. Every later system is compared against this reference.
+
+### DEC-004 How the 30 rows of the error sheet are chosen
+
+- **Date and owner:** Tue 8 Dec, Rishabh Kothari. **Reviewed by:** <name>, in pull request <#n>.
+- **P, Partition:** validation only, `data/splits/val.csv`. The fingerprint `685edae9...` is recorded in `src/settings.py`, and `python src/predictions.py fingerprint` checks it.
+- **R, Reference first:** keyword router predictions, `results/val/keyword.csv`: 265 misroutes, of which 45 are fraud messages sent to a wrong queue and 2 are out-of-scope messages auto-routed. The router gives every match a confidence of 1.0, so all 265 tie.
+- **O, One change:** `python src/error_sheet.py --pred <predictions>` takes the 30 most confident misroutes. Ties keep a fixed random order (seed 42), so the rule is the same for every system and reproducible.
+- **V, Verified:** running it twice gives a byte-identical sheet. On the keyword router, the 30 rows span 6 gold labels (CHARGES 14, FRAUD 6, TOPUPS 5, ACCOUNT 2, CARDS 2, OUT_OF_SCOPE 1).
+- **Alternatives eliminated:**
+  - (a) Ties broken by id. The ids follow intent order, so all 30 keyword rows came from 4 queues (CARDS 13, TOPUPS 7, CHARGES 4, CASH 2) and none were fraud.
+  - (b) A plain random 30. This ignores the confident mistakes, which are the costly ones, because the threshold cannot catch them.
+  - (c) Only fraud misroutes. That fills the sheet with one tag and hides the ordinary misroutes that the misroute term depends on.
+- **E, Explain and record:** the sheet is started from the keyword router today, because it is the only scored system so far. When `results/val/baseline.csv` exists, the same command refreshes it from the baseline (refused once any cause tag is filled), and Roles 2 and 3 tag the rows with `docs/ERROR_TAGS.md`.
+- **What would change this decision:** if the 30 most confident baseline misroutes hold no fraud rows while fraud misses remain, we add a second sheet section for fraud misses and record it as a new entry.
+
