@@ -32,3 +32,10 @@ ERROR_SHEET_ROWS = 30
 # Fingerprint of the validation split (ids and texts), recorded when the split was frozen.
 # `python src/predictions.py fingerprint` must print this value; if it does not, the split changed.
 VAL_FINGERPRINT = "685edae969a218c38e8bab632e058bcb6444ef8100497356bb34dcfaf1fd8fa2"
+
+# Baseline: TF-IDF plus logistic regression (requirements R2 and R4).
+# Owner: Baseline and Operating-Point Owner. Threshold and fraud guard are chosen
+# on validation only, from the trade-off chart; the decision is logged in docs/DECISIONS.md.
+BASELINE_MODEL = ROOT / "models" / "baseline_v1.joblib"
+BASELINE_THRESHOLD = 0.70    # below this top-queue probability, a person reads the message
+BASELINE_FRAUD_GUARD = 0.20  # if the top queue is not FRAUD but P(FRAUD) is at least this, a person reads it
