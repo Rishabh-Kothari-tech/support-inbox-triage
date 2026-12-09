@@ -4,6 +4,18 @@
 
 Build 3, Cohort 2, IIT Gandhinagar PG Diploma in AI-ML and Agentic AI Engineering. The client and every business figure are invented for teaching. Freshworks and Freshdesk are named to make the scenario concrete; Freshworks did not supply this project or its data.
 
+## Comparison on validation (Stage 3)
+
+Validation split, 1,595 messages (119 fraud, 100 out of scope); limits scaled to this size. Each system at its own operating point. Numbers from `results/val/*.json`, written by `client/accept.py score`.
+
+| System | Threshold | Fraud missed (limit 1 of 119) | Out of scope auto-routed (limit 10 of 100) | Misroutes among auto-routed (limit 3%) | Auto-routed (at least 70%) | Cost per 1,000 (below Rs 12,000) | All five terms |
+|---|---|---|---|---|---|---|---|
+| Keyword router (the client's) | none | 45 | 2 | 23.3% | 71.3% | Rs 66,518 | Fail |
+| TF-IDF plus logistic regression | 0.70 | 0 | 3 | 0.8% | 72.5% | Rs 3,521 | Pass |
+| PyTorch model | 0.90 | 0 | 6 | 1.3% | 77.4% | Rs 3,110 | Pass |
+
+On field sample A (360 messages by other writers, `results/field/a_*.json`) both models fall short: the baseline misses 1 of 90 fraud messages and costs Rs 15,289 per 1,000; the neural model misses 9 of 90 and costs Rs 58,689. The neural model wins on validation but does not hold up on new wording, so we currently recommend the baseline (DEC-005, DEC-007).
+
 ## Verdict on the frozen test
 
 Frozen-test runs at tag `<v1-freeze>`, commit `<hash>`, written by `client/accept.py test`. Copy the numbers from `results/final/*.json`; never type them from memory.
