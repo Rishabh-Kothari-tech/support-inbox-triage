@@ -40,7 +40,7 @@ python client/build_data.py       # downloads and checks the data; builds the fr
 | <operating point for the neural model> | | |
 | <the one change from the error sheet> | | |
 
-**Stopping rule for the neural model:** Keep the weights from the epoch with the lowest validation loss; stop when validation loss has not improved for 3 epochs in a row (patience 3). Training stopped at epoch 13; best epoch 10. Check the real numbers in your terminal output.
+**Stopping rule for the neural model:** Keep the weights from the epoch with the lowest validation loss; stop when validation loss has not improved for 3 epochs in a row (patience 3). Training stopped at epoch 13; best epoch 10.
 
 ## Field samples
 
