@@ -38,17 +38,17 @@ Copy one block per member. Each member fills and commits their own block.
 | Metrics I produced with the client's scorer | `results/field/a_baseline.json`: fraud sent to a wrong queue 1 of 90, misroutes 3 of 78 (3.8%), auto-routed 21.7%, Rs 15,289 per 1,000 |
 | My chapter in the main video (start time) | Chapter 2, data, split, leak check, fair test and field A; start time <mm:ss> once `video/main.mp4` is joined |
 
-### <Name> (<GitHub handle>)
+### Arsum Javaid (arsumjavaid-cs)
 
 | Field | Entry |
 |---|---|
-| Role | |
-| Files I own | |
-| Pull requests I authored | |
-| Pull requests I reviewed | |
-| Decisions I own | |
-| The one number I will defend, and its file | |
-| My chapter in the main video (start time) | |
+| Role | Baseline and Operating-Point Owner (Role 2) |
+| Files I own | `src/keyword_router.py`, `src/baseline.py`, `src/operating_point.py`, `src/chart.py`, `src/settings.py` (baseline settings), `models/baseline_v1.joblib`, `results/val/keyword.*`, `results/val/baseline*`, `results/baseline_tradeoff.png`, `results/field/a_baseline.*` |
+| Pull requests I authored | #4, #8, #9 |
+| Pull requests I reviewed | none yet |
+| Decisions I own | DEC-003, DEC-005 |
+| The one number I will defend, and its file | Cost Rs 3,521 per 1,000 messages on validation at threshold 0.70, with 0 of 119 fraud messages misrouted, against Rs 66,518 for the bank's keyword router (`results/val/baseline.json`, `results/val/keyword.json`) |
+| My chapter in the main video (start time) | <mm:ss> |
 
 ### <Name> (<GitHub handle>)
 
