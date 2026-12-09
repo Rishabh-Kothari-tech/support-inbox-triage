@@ -18,7 +18,7 @@ Rules:
 | DEC-002 | Mon 7 Dec | Keep the 22 training texts that also appear in the frozen test, and report them | Rishabh Kothari | <teammate> |
 | DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | Arsum Javaid | <teammate> |
 | DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | <teammate> |
-| DEC-005 | Wed 9 Dec | Baseline operating point: threshold 0.70, fraud guard 0.20; all five terms pass on validation | Arsum Javaid | <teammate> |
+| DEC-005 | Wed 9 Dec | Baseline operating point: threshold 0.70, fraud guard 0.20; all five terms pass on validation | Arsum Javaid | Rishabh Kothari |
 
 ## Entry format
 
