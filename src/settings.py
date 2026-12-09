@@ -39,3 +39,18 @@ VAL_FINGERPRINT = "685edae969a218c38e8bab632e058bcb6444ef8100497356bb34dcfaf1fd8
 BASELINE_MODEL = ROOT / "models" / "baseline_v1.joblib"
 BASELINE_THRESHOLD = 0.70    # below this top-queue probability, a person reads the message
 BASELINE_FRAUD_GUARD = 0.20  # if the top queue is not FRAUD but P(FRAUD) is at least this, a person reads it
+
+# Neural model: mean of word embeddings -> linear layer (requirements R3 and R4).
+# Owner: Neural Model Owner. Threshold and fraud guard are chosen on validation only,
+# with `python src/chart.py neural`; the decision is logged in docs/DECISIONS.md.
+NEURAL_MODEL = ROOT / "models" / "neural_v1.pt"
+NEURAL_VOCAB = ROOT / "models" / "neural_v1_vocab.json"
+NEURAL_EMBED_DIM = 100     # length of each word vector
+NEURAL_MAX_LEN = 40        # words kept per message (longer messages are cut)
+NEURAL_BATCH = 64          # messages per training step
+NEURAL_LR = 0.005          # Adam learning rate
+NEURAL_MAX_EPOCHS = 60     # upper limit; the stopping rule usually ends earlier
+NEURAL_PATIENCE = 3        # stop after 3 epochs without a lower validation loss
+NEURAL_USE_OOS_TRAIN = True  # add the 100 out-of-scope training messages as an extra class
+NEURAL_THRESHOLD = 0.90    # placeholder: choose it from the trade-off chart
+NEURAL_FRAUD_GUARD = 0.20  # same rule as the baseline
