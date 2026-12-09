@@ -1,106 +1,124 @@
-"""Regenerate the threshold trade-off chart with one command (R4, D5).
+# Threshold trade-off chart (requirement R4, demo step D5)
+# Run from the repo root:
+#     python src/chart.py            -> for the baseline
+#     python src/chart.py neural     -> for Chetan's neural model
+#
+# For every threshold from 0.30 to 0.99 we apply the decision rule and count
+# the bank's five terms on validation. Then we draw them.
+# (The numbers we REPORT always come from client/accept.py. This chart is
+#  only for CHOOSING the threshold.)
 
-  python src/chart.py --gold data/splits/val.csv --probs results/val/baseline_probs.csv --name baseline
-
-For each threshold from 0.30 to 0.99 it applies the same decision rule as
-baseline.py (with the fraud guard from src/settings.py), counts the
-client's terms the same way client/accept.py does, and draws them.
-Writes results/<name>_tradeoff.png and results/val/<name>_sweep.csv.
-The numbers we REPORT always come from client/accept.py; this sweep is for
-choosing the operating point.
-"""
-import argparse
-from pathlib import Path
-
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
+import sys
 import numpy as np
 import pandas as pd
+import matplotlib
+matplotlib.use('Agg')      # draw to a file, no screen needed
+import matplotlib.pyplot as plt
 
-from baseline import decide
 import settings
-from settings import QUEUES
+from settings import VAL_SPLIT, QUEUES, HUMAN, OOS
+from operating_point import decide
 
 
-def sweep(gold, probs, fraud_guard, thresholds):
-    rows = []
-    for t in thresholds:
-        pred = [decide(p, t, fraud_guard)[0] for p in probs]
-        n = len(gold)
-        auto = [(g, q) for g, q in zip(gold, pred) if q != "HUMAN"]
-        mis = sum(1 for g, q in auto if g != q)
-        fraud_missed = sum(1 for g, q in zip(gold, pred) if g == "FRAUD" and q not in ("HUMAN", "FRAUD"))
-        oos_auto = sum(1 for g, q in zip(gold, pred) if g == "OUT_OF_SCOPE" and q != "HUMAN")
-        humans = n - len(auto)
-        cost = (40 * mis + 12 * humans + 2000 * fraud_missed) / n * 1000
-        rows.append({
-            "threshold": round(t, 2),
-            "auto_share": len(auto) / n,
-            "misroute_rate": mis / len(auto) if auto else 0.0,
-            "fraud_missed": fraud_missed,
-            "fraud_total": gold.count("FRAUD"),
-            "oos_auto": oos_auto,
-            "oos_total": gold.count("OUT_OF_SCOPE"),
-            "cost_per_1000": cost,
-        })
-    return pd.DataFrame(rows)
+# ---------------------------------------------------------------
+# 1. Which model? Read its settings, e.g. BASELINE_THRESHOLD
+# ---------------------------------------------------------------
+name = sys.argv[1] if len(sys.argv) > 1 else 'baseline'
+chosen_threshold = getattr(settings, name.upper() + '_THRESHOLD')
+fraud_guard = getattr(settings, name.upper() + '_FRAUD_GUARD')
+print(f'Model: {name}, chosen threshold: {chosen_threshold}, fraud guard: {fraud_guard}')
 
 
-def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--gold", required=True)
-    parser.add_argument("--probs", required=True)
-    parser.add_argument("--name", default="baseline")
-    args = parser.parse_args()
+# ---------------------------------------------------------------
+# 2. Load the true queues and the model's 7 queue probabilities
+# ---------------------------------------------------------------
+gold = pd.read_csv(VAL_SPLIT)[['id', 'queue']]
+probs = pd.read_csv(f'results/val/{name}_probs.csv')
+data = gold.merge(probs, on='id')          # one row per validation message
 
-    # Each model has its own operating point in src/settings.py, e.g. BASELINE_THRESHOLD.
-    prefix = args.name.upper()
-    cfg = {"threshold": getattr(settings, f"{prefix}_THRESHOLD"),
-           "fraud_guard": getattr(settings, f"{prefix}_FRAUD_GUARD")}
-    gold_df = pd.read_csv(args.gold)
-    prob_df = pd.read_csv(args.probs)
-    merged = gold_df[["id", "queue"]].merge(prob_df, on="id", validate="one_to_one")
-    gold = merged["queue"].tolist()
-    probs = merged[QUEUES].to_numpy()
-
-    df = sweep(gold, probs, cfg["fraud_guard"], np.arange(0.30, 1.00, 0.01))
-    Path("results/val").mkdir(parents=True, exist_ok=True)
-    df.to_csv(f"results/val/{args.name}_sweep.csv", index=False)
-
-    fig, axes = plt.subplots(2, 2, figsize=(11, 7), sharex=True)
-    panels = [
-        ("auto_share", "Auto-routed share", 0.70, "min 70%"),
-        ("misroute_rate", "Misroutes among auto-routed", 0.03, "max 3%"),
-        ("fraud_missed", "Fraud auto-routed to a wrong queue", None, None),
-        ("cost_per_1000", "Cost per 1,000 messages (Rs)", 12000, "Rs 12,000"),
-    ]
-    for ax, (col, title, limit, label) in zip(axes.flat, panels):
-        ax.plot(df["threshold"], df[col], color="#2563eb")
-        if limit is not None:
-            ax.axhline(limit, color="#dc2626", linestyle="--", linewidth=1, label=label)
-            ax.legend(loc="best", fontsize=8)
-        ax.axvline(cfg["threshold"], color="#6b7280", linestyle=":", linewidth=1)
-        ax.set_title(title, fontsize=10)
-        ax.grid(alpha=0.3)
-    for ax in axes[1]:
-        ax.set_xlabel("Confidence threshold")
-    fig.suptitle(f"{args.name}: threshold trade-off on validation "
-                 f"(fraud guard {cfg['fraud_guard']}, dotted line = chosen threshold {cfg['threshold']})",
-                 fontsize=11)
-    fig.tight_layout()
-    out = Path(f"results/{args.name}_tradeoff.png")
-    fig.savefig(out, dpi=120)
-    print(f"Wrote {out} and results/val/{args.name}_sweep.csv")
-
-    ok = df[(df.auto_share >= 0.70) & (df.misroute_rate <= 0.03)
-            & (df.fraud_missed <= np.floor(df.fraud_total * 4 / 240))
-            & (df.oos_auto <= np.floor(df.oos_total * 0.10)) & (df.cost_per_1000 < 12000)]
-    if len(ok):
-        print(f"Thresholds passing every term on validation: {ok.threshold.min():.2f} to {ok.threshold.max():.2f}")
-    else:
-        print("No threshold passes every term on validation; read the sweep CSV to see which term binds.")
+true_queue = data['queue'].values
+prob_matrix = data[QUEUES].values
+n = len(data)
+n_fraud = (true_queue == 'FRAUD').sum()
+n_oos = (true_queue == OOS).sum()
 
 
-if __name__ == "__main__":
-    main()
+# ---------------------------------------------------------------
+# 3. Try every threshold and count the bank's terms
+# ---------------------------------------------------------------
+rows = []
+for threshold in np.arange(0.30, 1.00, 0.01):
+    predicted = [decide(p, threshold, fraud_guard)[0] for p in prob_matrix]
+    predicted = np.array(predicted)
+
+    auto = predicted != HUMAN                              # auto-routed messages
+    misroutes = (auto & (predicted != true_queue)).sum()
+    fraud_missed = ((true_queue == 'FRAUD') & auto & (predicted != 'FRAUD')).sum()
+    oos_auto = ((true_queue == OOS) & auto).sum()
+    humans = (~auto).sum()
+    cost = (40 * misroutes + 12 * humans + 2000 * fraud_missed) / n * 1000
+
+    rows.append({
+        'threshold': round(threshold, 2),
+        'auto_share': auto.sum() / n,
+        'misroute_rate': misroutes / auto.sum() if auto.sum() > 0 else 0,
+        'fraud_missed': fraud_missed,
+        'oos_auto': oos_auto,
+        'cost_per_1000': round(cost),
+    })
+
+sweep = pd.DataFrame(rows)
+sweep.to_csv(f'results/val/{name}_sweep.csv', index=False)
+
+
+# ---------------------------------------------------------------
+# 4. Which thresholds pass ALL five terms? (limits scaled to validation size)
+# ---------------------------------------------------------------
+sweep['passes_all'] = ((sweep['auto_share'] >= 0.70) &
+                       (sweep['misroute_rate'] <= 0.03) &
+                       (sweep['fraud_missed'] <= int(n_fraud * 4 / 240)) &
+                       (sweep['oos_auto'] <= int(n_oos * 0.10)) &
+                       (sweep['cost_per_1000'] < 12000))
+
+print(f'\nValidation: {n} messages, {n_fraud} fraud, {n_oos} out of scope')
+print('Every 0.05 step (use these numbers in the decision log):\n')
+print(sweep[sweep['threshold'].round(2).isin(np.round(np.arange(0.30, 1.00, 0.05), 2))].to_string(index=False))
+
+passing = sweep[sweep['passes_all']]
+if len(passing) > 0:
+    print(f'\nThresholds passing every term: {passing.threshold.min()} to {passing.threshold.max()}')
+else:
+    print('\nNo threshold passes every term. Look at the table to see which term fails.')
+
+
+# ---------------------------------------------------------------
+# 5. Draw the chart: 4 panels, red dashed line = the bank's limit
+# ---------------------------------------------------------------
+fig, ax = plt.subplots(2, 2, figsize=(11, 7))
+
+ax[0, 0].plot(sweep['threshold'], sweep['auto_share'])
+ax[0, 0].axhline(0.70, color='red', linestyle='--', label='at least 70%')
+ax[0, 0].set_title('Share auto-routed')
+
+ax[0, 1].plot(sweep['threshold'], sweep['misroute_rate'])
+ax[0, 1].axhline(0.03, color='red', linestyle='--', label='at most 3%')
+ax[0, 1].set_title('Misroutes among auto-routed')
+
+ax[1, 0].plot(sweep['threshold'], sweep['fraud_missed'])
+ax[1, 0].set_title('Fraud messages auto-routed to a wrong queue')
+
+ax[1, 1].plot(sweep['threshold'], sweep['cost_per_1000'])
+ax[1, 1].axhline(12000, color='red', linestyle='--', label='below Rs 12,000')
+ax[1, 1].set_title('Cost per 1,000 messages (Rs)')
+
+for a in ax.flat:
+    a.axvline(chosen_threshold, color='gray', linestyle=':')   # our chosen threshold
+    a.set_xlabel('Threshold')
+    a.grid(alpha=0.3)
+    if a.get_legend_handles_labels()[0]:
+        a.legend()
+
+plt.suptitle(f'{name}: threshold trade-off on validation (dotted line = chosen {chosen_threshold})')
+plt.tight_layout()
+plt.savefig(f'results/{name}_tradeoff.png', dpi=120)
+print(f'\nSaved results/{name}_tradeoff.png')
