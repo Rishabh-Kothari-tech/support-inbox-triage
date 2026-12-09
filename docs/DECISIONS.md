@@ -104,7 +104,7 @@ Rules:
 
 ### DEC-006 Neural model: add an out-of-scope class, stop at the lowest validation loss, threshold 0.90
 
-- **Date and owner:** Wed 9 Dec, Chetan Verma (model and stopping rule), with Arsum Javaid (operating point). **Reviewed by:** <name>, in pull request <#n>.
+- **Date and owner:** Wed 9 Dec, Chetan Verma (model and stopping rule), with Arsum Javaid (operating point). **Reviewed by:** <name>, in pull request <#13>.
 - **P, Partition:** validation only, `data/splits/val.csv` from DEC-001 (1,595 messages: 119 fraud, 100 out of scope). Limits scaled to this size: fraud missed at most 1 of 119, out of scope auto-routed at most 10 of 100.
 - **R, Reference first:** the baseline at its own operating point (DEC-005), `results/val/baseline.json`: fraud missed 0 of 119, out of scope 3 of 100, misroutes 0.8%, auto-routed 72.5%, cost Rs 3,521 per 1,000.
 - **O, One change:** a PyTorch model, `src/neural.py`: word ids from a training-only vocabulary, `nn.EmbeddingBag(mode="mean")` with 100-dimensional vectors, one linear layer, cross-entropy loss, Adam (learning rate 0.005, batch 64, seed 42). The 100 out-of-scope training messages (`data/oos_train.csv`) are added as an extra class `out_of_scope`; its probability belongs to no queue, so an off-topic message gets low queue probabilities and goes to a person. Same decision rule as the baseline (`src/operating_point.py`), with its own threshold.
