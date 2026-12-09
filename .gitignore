@@ -8,10 +8,23 @@ __pycache__/
 
 # Environments and secrets: never commit a key
 .venv/
+venv/
 .env
+.env.*
+*.pem
+*.key
+secrets.*
 
 # Operating system files
 .DS_Store
 
 # Evidence bundle from tools/snapshot.py: regenerate it, do not commit it
 snapshot.md
+
+# Raw chapter recordings: only the compressed video/main.mp4 and video/topup.mp4 are committed
+video/raw/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
