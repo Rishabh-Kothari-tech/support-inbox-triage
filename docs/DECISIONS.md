@@ -18,6 +18,7 @@ Rules:
 | DEC-002 | Mon 7 Dec | Keep the 22 training texts that also appear in the frozen test, and report them | Rishabh Kothari | <teammate> |
 | DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | Arsum Javaid | <teammate> |
 | DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | <teammate> |
+| DEC-005 | Wed 9 Dec | Baseline operating point: threshold 0.70, fraud guard 0.20; all five terms pass on validation | Arsum Javaid | <teammate> |
 
 ## Entry format
 
@@ -84,3 +85,18 @@ Rules:
 - **E, Explain and record:** the sheet is started from the keyword router today, because it is the only scored system so far. When `results/val/baseline.csv` exists, the same command refreshes it from the baseline (refused once any cause tag is filled), and Roles 2 and 3 tag the rows with `docs/ERROR_TAGS.md`.
 - **What would change this decision:** if the 30 most confident baseline misroutes hold no fraud rows while fraud misses remain, we add a second sheet section for fraud misses and record it as a new entry.
 
+### DEC-005 Operating point for the baseline: threshold 0.70, fraud guard 0.20
+
+- **Date and owner:** Wed 9 Dec, Arsum Javaid. **Reviewed by:** <name>, in pull request <#n>.
+- **P, Partition:** validation only, `data/splits/val.csv` from DEC-001 (1,595 messages: 119 fraud, 100 out of scope). Limits scaled to this size: fraud missed at most 1 of 119, out of scope auto-routed at most 10 of 100.
+- **R, Reference first:** keyword router (DEC-003), `results/val/keyword.json`: fraud missed 45 of 119, misroutes 23.3%, cost Rs 66,518 per 1,000. Fails three of five terms.
+- **O, One change:** TF-IDF (words and word pairs) plus logistic regression over the 77 intents, summed into the 7 queues with the client's map (`src/baseline.py`). Decision rule in `src/operating_point.py`: if the top queue's probability is below the threshold, a person reads the message; if the top queue is not FRAUD but P(FRAUD) is at least 0.20, a person reads it. Every threshold from 0.30 to 0.99 was swept with `python src/chart.py` (`results/val/baseline_sweep.csv`, `results/baseline_tradeoff.png`).
+- **Result at the chosen point (0.70),** `results/val/baseline.json`: fraud missed 0 of 119, out of scope auto-routed 3 of 100, misroutes 9 of 1,157 (0.8%), auto-routed 72.5%, cost Rs 3,521 per 1,000. Passes all five terms on validation. Thresholds from 0.52 to 0.72 pass all five.
+- **Alternatives eliminated** (numbers from `results/val/baseline_sweep.csv`):
+  - (a) **0.40:** fraud missed 4 of 119 (limit 1) and out of scope auto-routed 12 of 100 (limit 10). Fails two safety terms, cost Rs 7,418.
+  - (b) **0.54, the cheapest passing point:** cost Rs 2,520, auto-routed 82.8%, misroutes 1.4%, fraud missed 0. Rejected because it sits on the fraud edge: at 0.52 one fraud message leaks, at 0.51 two. On field sample A it leaks 4 of 90 fraud messages, against 1 of 90 at 0.70.
+  - (c) **0.80:** auto-routed 62.5%, below the 70% term. Fails.
+- **V, Verified where we did not tune:** field sample A (360 CLINC150 messages, other writers), `results/field/a_baseline.json`, at 0.70: auto-routed 21.7%, misroutes 3 of 78 (3.8%), fraud missed 1 of 90, cost Rs 15,289 per 1,000. The model is far less confident on other people's wording, so most messages go to a person. This is evidence against the client's third claim ("our customers write the same way as the messages in your data"). We looked at field A for the other candidates only after choosing; we did not move the threshold to fit it.
+- **E, Explain and record:** 0.70 costs about Rs 1,000 more per 1,000 messages than 0.54 (about Rs 40,000 a week at 40,000 messages), but keeps a margin on the fraud term, where one leaked message costs Rs 2,040 and leaves a card live. It also matches the break-even from the cost model: auto-routing costs about 40 x (1 - p) in expected misroutes against Rs 12 for a person, so auto-routing pays only when p is above 0.70. Against the keyword router it saves about Rs 63,000 per 1,000 messages on validation.
+- **Known risk:** auto-routed is 72.5%, only 2.5 points above the 70% term. The fraud guard of 0.20 has not been compared with other values yet.
+- **What would change this decision:** a fraud guard sweep that shows a lower threshold with zero fraud leaks and more margin on the 70% term; or the error sheet (R5) showing a fix that raises confidence on correct messages.

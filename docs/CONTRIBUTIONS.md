@@ -37,17 +37,17 @@ Copy one block per member. Each member fills and commits their own block.
 | The one number I will defend, and its file | 0 validation rows whose text appears in training (`python client/accept.py leaks`), on a split of 8,508 train / 1,595 validation |
 | My chapter in the main video (start time) | <mm:ss> |
 
-### <Name> (<GitHub handle>)
+### Arsum Javaid (arsumjavaid-cs)
 
 | Field | Entry |
 |---|---|
-| Role | |
-| Files I own | |
-| Pull requests I authored | |
-| Pull requests I reviewed | |
-| Decisions I own | |
-| The one number I will defend, and its file | |
-| My chapter in the main video (start time) | |
+| Role | Baseline and Operating-Point Owner (Role 2) |
+| Files I own | `src/keyword_router.py`, `src/baseline.py`, `src/operating_point.py`, `src/chart.py`, `src/settings.py` (baseline settings), `models/baseline_v1.joblib`, `results/val/keyword.*`, `results/val/baseline*`, `results/baseline_tradeoff.png`, `results/field/a_baseline.*` |
+| Pull requests I authored | #4, #8, #9 |
+| Pull requests I reviewed | none yet |
+| Decisions I own | DEC-003, DEC-005 |
+| The one number I will defend, and its file | Cost Rs 3,521 per 1,000 messages on validation at threshold 0.70, with 0 of 119 fraud messages misrouted, against Rs 66,518 for the bank's keyword router (`results/val/baseline.json`, `results/val/keyword.json`) |
+| My chapter in the main video (start time) | <mm:ss> |
 
 ### <Name> (<GitHub handle>)
 
