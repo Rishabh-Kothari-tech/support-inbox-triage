@@ -16,9 +16,9 @@ Rules:
 | DEC-000 | Example | Cap message length at 64 tokens | Example | Example |
 | DEC-001 | Mon 7 Dec | Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | Rishabh Kothari | Arsum Javaid (PR #2) |
 | DEC-002 | Mon 7 Dec | Keep the 22 training texts that also appear in the frozen test, and report them | Rishabh Kothari | Arsum Javaid (PR #2) |
-| DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | Arsum Javaid | <teammate> |
+| DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | Arsum Javaid | Chetan Verma (PR #4) |
 | DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | Arsum Javaid (PR #3) |
-| DEC-005 | Wed 9 Dec | Baseline operating point: threshold 0.70, fraud guard 0.20; all five terms pass on validation | Arsum Javaid | <teammate> |
+| DEC-005 | Wed 9 Dec | Baseline operating point: threshold 0.70, fraud guard 0.20; all five terms pass on validation | Arsum Javaid | Rishabh Kothari (PR #10) |
 | DEC-006 | Wed 9 Dec | A fair test: tune on validation only, check on field A and B, run the frozen test once per system at the freeze | Rishabh Kothari | pending: a teammate reviews it in the pull request that adds this entry |
 | DEC-007 | Wed 9 Dec | Neural model: out-of-scope class, stop at lowest validation loss, threshold 0.90; all five terms pass on validation | Chetan Verma | Arsum Javaid |
 
@@ -59,7 +59,7 @@ Rules:
 
 ### DEC-003 The bank's keyword router as the first reference
 
-- **Date and owner:** Mon 7 Dec, Arsum Javaid. **Reviewed by:** <name>.
+- **Date and owner:** Mon 7 Dec, Arsum Javaid. **Reviewed by:** Chetan Verma, in pull request #4.
 - **P, Partition:** `data/splits/val.csv` from DEC-001.
 - **R, Reference first:** `python src/keyword_router.py --input data/splits/val.csv --out results/val/keyword.csv`, scored into `results/val/keyword.json`:
   - Fraud missed: 45 of 119 (limit at most 1 of 119), FAIL.
@@ -89,7 +89,7 @@ Rules:
 
 ### DEC-005 Operating point for the baseline: threshold 0.70, fraud guard 0.20
 
-- **Date and owner:** Wed 9 Dec, Arsum Javaid. **Reviewed by:** <name>, in pull request <#n>.
+- **Date and owner:** Wed 9 Dec, Arsum Javaid. **Reviewed by:** Rishabh Kothari, in pull request #10.
 - **P, Partition:** validation only, `data/splits/val.csv` from DEC-001 (1,595 messages: 119 fraud, 100 out of scope). Limits scaled to this size: fraud missed at most 1 of 119, out of scope auto-routed at most 10 of 100.
 - **R, Reference first:** keyword router (DEC-003), `results/val/keyword.json`: fraud missed 45 of 119, misroutes 23.3%, cost Rs 66,518 per 1,000. Fails three of five terms.
 - **O, One change:** TF-IDF (words and word pairs) plus logistic regression over the 77 intents, summed into the 7 queues with the client's map (`src/baseline.py`). Decision rule in `src/operating_point.py`: if the top queue's probability is below the threshold, a person reads the message; if the top queue is not FRAUD but P(FRAUD) is at least 0.20, a person reads it. Every threshold from 0.30 to 0.99 was swept with `python src/chart.py` (`results/val/baseline_sweep.csv`, `results/baseline_tradeoff.png`).
@@ -122,7 +122,7 @@ Rules:
 - **What would change this decision:** a change in the split (the fingerprint check fails), a field B leak found by `accept.py leaks`, or the client asking for a different test protocol.
 ### DEC-007 Neural model: add an out-of-scope class, stop at the lowest validation loss, threshold 0.90
 
-- **Date and owner:** Wed 9 Dec, Chetan Verma (model and stopping rule), with Arsum Javaid (operating point). **Reviewed by:** <name>, in pull request <#n>.
+- **Date and owner:** Wed 9 Dec, Chetan Verma (model and stopping rule), with Arsum Javaid (operating point). **Reviewed by:** Arsum Javaid, in pull request #13.
 - **P, Partition:** validation only, `data/splits/val.csv` from DEC-001 (1,595 messages: 119 fraud, 100 out of scope). Limits scaled to this size: fraud missed at most 1 of 119, out of scope auto-routed at most 10 of 100.
 - **R, Reference first:** the baseline at its own operating point (DEC-005), `results/val/baseline.json`: fraud missed 0 of 119, out of scope 3 of 100, misroutes 0.8%, auto-routed 72.5%, cost Rs 3,521 per 1,000.
 - **O, One change:** a PyTorch model, `src/neural.py`: word ids from a training-only vocabulary, `nn.EmbeddingBag(mode="mean")` with 100-dimensional vectors, one linear layer, cross-entropy loss, Adam (learning rate 0.005, batch 64, seed 42). The 100 out-of-scope training messages (`data/oos_train.csv`) are added as an extra class `out_of_scope`; its probability belongs to no queue, so an off-topic message gets low queue probabilities and goes to a person. Same decision rule as the baseline (`src/operating_point.py`), with its own threshold.
