@@ -46,20 +46,45 @@ python client/build_data.py       # downloads and checks the data; builds the fr
 
 | Sample | What it is | Result | Evidence |
 |---|---|---|---|
-| A | 360 banking and card messages written for another dataset | | `results/field/` |
+| A | 360 banking and card messages written for another dataset | Baseline: auto-routed 78 of 360 (21.7%), misroutes 3 of 78 (3.8%), fraud sent to a wrong queue 1 of 90, Rs 15,289 per 1,000. Neural: not scored yet | `results/field/a_baseline.json` |
 | B | <n> messages written by people outside the team; labeller agreement <x>% (kappa <y>) | | `results/field/` |
 
 <Two sentences: what the field samples say about the client's third claim.>
 
+### How field sample A is evaluated (Data and Evaluation Owner)
+
+- Field A is never trained or tuned on. Each saved model predicts it at the operating point chosen on validation, and the client's scorer produces the numbers:
+
+  ```
+  python src/evaluate_field_a.py
+  python client/accept.py score --gold data/field_a.csv --pred results/field/a_baseline.csv --out results/field/a_baseline.json
+  ```
+
+- `src/evaluate_field_a.py` loads `models/baseline_v1.joblib` and the threshold and fraud guard from `src/settings.py`, writes `results/field/a_<system>.csv` and checks it against the scorer's contract. It reproduces the committed baseline predictions exactly (0 of 360 queues differ). The neural model is added there once its saved model lands.
+- Same baseline, validation against field A (`results/val/baseline.json`, `results/field/a_baseline.json`):
+
+| Term | Validation (1,595) | Field A (360) |
+|---|---|---|
+| Fraud sent to a wrong queue | 0 of 119 | 1 of 90 |
+| Out of scope auto-routed | 3 of 100 | not applicable (none in field A) |
+| Misroutes among auto-routed | 9 of 1,157 (0.8%) | 3 of 78 (3.8%) |
+| Auto-routed | 72.5% | 21.7% |
+| Cost per 1,000 | Rs 3,521 | Rs 15,289 |
+
+- Why these three files make a fair test: `docs/DECISIONS.md` DEC-006. The split, the leak check and the data audit: DEC-001, DEC-002 and `docs/DATA_AUDIT.md`.
+
 ## Known limitations
 
 - <Each limitation in one line, with the evidence or the reason you could not test it.>
+- 22 training texts also appear in the frozen test; they can lift the frozen-test result by at most 22 of 3,380 messages (0.7%). Evidence: `python client/accept.py leaks`, DEC-002.
+- Banking77 has no Indian payment vocabulary: 0 training rows mention UPI, KYC, rupees, NEFT or IMPS (`docs/DATA_AUDIT.md`, section 7). Field sample B is the only test of that gap.
+- Field sample A covers five of the seven queues and has no out-of-scope messages, so it cannot test the TOPUPS, CASH or out-of-scope terms.
 
 ## Team and roles
 
 | Member | GitHub | Role | Main video chapter |
 |---|---|---|---|
-| Rishabh Kothari | Rishabh-Kothari-tech | Data and Evaluation Owner | |
+| Rishabh Kothari | Rishabh-Kothari-tech | Data and Evaluation Owner | Chapter 2 |
 | Arsum Javaid | | Baseline and Operating-Point Owner | |
 | Chetan Verma | | Neural Model Owner | |
 | Siddhi Zawar | | Product and Field Owner | |
@@ -69,6 +94,17 @@ Who did what, with pull request numbers: `docs/CONTRIBUTIONS.md`.
 ## Videos
 
 Main video, `video/main.mp4`, <length>. Chapters: <mm:ss member, part>; <...>.
+
+| Start | Chapter | Member | Part |
+|---|---|---|---|
+| 00:00 | 1 | <member> | The client's problem in its money: the five terms and the cost of a fraud message in a wrong queue |
+| <mm:ss> | 2 | Rishabh Kothari | Data, the leak-free split, the leak check, what counts as a fair test, field sample A |
+| <mm:ss> | 3 | Arsum Javaid | Keyword router and baseline, and how the operating point was chosen |
+| <mm:ss> | 4 | Chetan Verma | The neural model, its loss curve and stopping rule, and its own operating point |
+| <mm:ss> | 5 | Siddhi Zawar | Field sample B, labeller agreement, and what the field samples say about the third claim |
+| <mm:ss> | 6 | <member> | Where we stand against the terms on validation, and the change planned for Thursday |
+
+The start times come from `video/join_and_compress.ps1`, which joins the clips in `video/raw/`, compresses them below 50 MiB and prints this table.
 
 Top-up video, `video/topup.mp4`, <length>. Changes shown, each with its commits: <change: commit hashes>; <...>.
 

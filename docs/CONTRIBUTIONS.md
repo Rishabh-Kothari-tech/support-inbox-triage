@@ -30,12 +30,13 @@ Copy one block per member. Each member fills and commits their own block.
 | Field | Entry |
 |---|---|
 | Role | Data and Evaluation Owner (Role 1) |
-| Files I own | `src/data.py`, `src/audit.py`, `src/predictions.py`, `src/error_sheet.py`, `src/settings.py` (split and evaluation settings), `data/splits/`, `docs/DATA_AUDIT.md`; later `results/field/a_*`, `results/final/`, `results/test_runs.log` |
-| Pull requests I authored | #2 |
-| Pull requests I reviewed | <#n> |
-| Decisions I own | DEC-001, DEC-002, DEC-004 |
-| The one number I will defend, and its file | 0 validation rows whose text appears in training (`python client/accept.py leaks`), on a split of 8,508 train / 1,595 validation |
-| My chapter in the main video (start time) | <mm:ss> |
+| Files I own | `src/data.py`, `src/audit.py`, `src/predictions.py`, `src/error_sheet.py`, `src/evaluate_field_a.py`, `src/settings.py` (split and evaluation settings), `data/splits/`, `data/audit_sample_50.csv`, `docs/DATA_AUDIT.md`, `docs/ERROR_SHEET.csv` (rule and first fill), `results/field/a_*.json`, `video/join_and_compress.ps1`; on Thu 10 Dec `results/final/` and `results/test_runs.log` |
+| Pull requests I authored | #2 (split, leak check, data audit, DEC-001 to DEC-003), #3 (prediction helpers, validation fingerprint, error sheet, DEC-004) |
+| Pull requests I reviewed | none recorded yet |
+| Decisions I own | DEC-001 (the split), DEC-002 (frozen-test overlap), DEC-004 (error sheet rule), DEC-006 (what counts as a fair test) |
+| The one number I will defend, and its file | 0 validation rows whose text appears in training (`python client/accept.py leaks`), on a split of 8,508 train / 1,595 validation; and the baseline's drop from 72.5% auto-routed on validation to 21.7% on field A (`results/val/baseline.json`, `results/field/a_baseline.json`) |
+| Metrics I produced with the client's scorer | `results/field/a_baseline.json`: fraud sent to a wrong queue 1 of 90, misroutes 3 of 78 (3.8%), auto-routed 21.7%, Rs 15,289 per 1,000 |
+| My chapter in the main video (start time) | Chapter 2, data, split, leak check, fair test and field A; start time <mm:ss> once `video/main.mp4` is joined |
 
 ### <Name> (<GitHub handle>)
 

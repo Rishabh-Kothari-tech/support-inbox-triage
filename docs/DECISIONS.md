@@ -14,10 +14,11 @@ Rules:
 | ID | Date | Decision in one line | Owner | Reviewed by |
 |---|---|---|---|---|
 | DEC-000 | Example | Cap message length at 64 tokens | Example | Example |
-| DEC-001 | Mon 7 Dec | Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | Rishabh Kothari | <teammate> |
-| DEC-002 | Mon 7 Dec | Keep the 22 training texts that also appear in the frozen test, and report them | Rishabh Kothari | <teammate> |
+| DEC-001 | Mon 7 Dec | Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | Rishabh Kothari | Arsum Javaid (PR #2) |
+| DEC-002 | Mon 7 Dec | Keep the 22 training texts that also appear in the frozen test, and report them | Rishabh Kothari | Arsum Javaid (PR #2) |
 | DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | Arsum Javaid | <teammate> |
-| DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | <teammate> |
+| DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | Arsum Javaid (PR #3) |
+| DEC-006 | Wed 9 Dec | A fair test: tune on validation only, check on field A and B, run the frozen test once per system at the freeze | Rishabh Kothari | pending: a teammate reviews it in the pull request that adds this entry |
 
 ## Entry format
 
@@ -34,7 +35,7 @@ Rules:
 
 ### DEC-001 Fixed split of Banking77 train
 
-- **Date and owner:** Mon 7 Dec, Rishabh Kothari. **Reviewed by:** <name>, in pull request <#n>.
+- **Date and owner:** Mon 7 Dec, Rishabh Kothari. **Reviewed by:** Arsum Javaid, in pull request #2.
 - **P, Partition:** `python src/data.py` writes `data/splits/train.csv` (8,508 rows) and `data/splits/val.csv` (1,595 rows: 1,495 Banking77 and 100 out of scope). Settings are in `src/settings.py`: `SEED = 42`, `VAL_FRACTION = 0.15`.
 - **R, Reference first:** a plain random 85/15 row split would let the 31 repeated texts sit on both sides. `accept.py leaks` would then report validation rows that also appear in training.
 - **O, One change:** group rows by normalised text (the rule in `client/accept.py`) before splitting, and stratify by intent so each intent keeps about 15% of its texts in validation.
@@ -45,7 +46,7 @@ Rules:
 
 ### DEC-002 Training texts that also appear in the frozen test
 
-- **Date and owner:** Mon 7 Dec, Rishabh Kothari. **Reviewed by:** <name>.
+- **Date and owner:** Mon 7 Dec, Rishabh Kothari. **Reviewed by:** Arsum Javaid, in pull request #2.
 - **P, Partition:** the leak check on the DEC-001 split.
 - **R, Reference first:** 22 training texts also appear in `data/frozen_test.csv`, for example "Where can I use my card?".
 - **O, One change considered:** dropping the 22 rows from training.
@@ -72,7 +73,7 @@ Rules:
 
 ### DEC-004 How the 30 rows of the error sheet are chosen
 
-- **Date and owner:** Tue 8 Dec, Rishabh Kothari. **Reviewed by:** <name>, in pull request <#n>.
+- **Date and owner:** Tue 8 Dec, Rishabh Kothari. **Reviewed by:** Arsum Javaid, in pull request #3.
 - **P, Partition:** validation only, `data/splits/val.csv`. The fingerprint `685edae9...` is recorded in `src/settings.py`, and `python src/predictions.py fingerprint` checks it.
 - **R, Reference first:** keyword router predictions, `results/val/keyword.csv`: 265 misroutes, of which 45 are fraud messages sent to a wrong queue and 2 are out-of-scope messages auto-routed. The router gives every match a confidence of 1.0, so all 265 tie.
 - **O, One change:** `python src/error_sheet.py --pred <predictions>` takes the 30 most confident misroutes. Ties keep a fixed random order (seed 42), so the rule is the same for every system and reproducible.
@@ -84,3 +85,20 @@ Rules:
 - **E, Explain and record:** the sheet is started from the keyword router today, because it is the only scored system so far. When `results/val/baseline.csv` exists, the same command refreshes it from the baseline (refused once any cause tag is filled), and Roles 2 and 3 tag the rows with `docs/ERROR_TAGS.md`.
 - **What would change this decision:** if the 30 most confident baseline misroutes hold no fraud rows while fraud misses remain, we add a second sheet section for fraud misses and record it as a new entry.
 
+### DEC-006 What counts as a fair test
+
+- **Date and owner:** Wed 9 Dec, Rishabh Kothari. **Reviewed by:** pending: a teammate reviews it in the pull request that adds this entry.
+- **P, Partition:** three files, each with one job, all scored by `client/accept.py`:
+  - `data/splits/val.csv` (1,595 rows, fingerprint `685edae9...`, unchanged since Mon 7 Dec: `python src/predictions.py fingerprint` prints PASS) is the only file used to choose a model, a threshold or a fraud rule.
+  - `data/field_a.csv` (360 rows) and `data/field_b.csv` (40 rows, when it lands) are read once per saved model, never tuned on. They test wording the training data never saw.
+  - `data/frozen_test.csv` (3,380 rows, SHA-256 matches the client's copy) is run once per system at `v1-freeze` on Thu 10 Dec, after the error-sheet change is merged. `results/test_runs.log` does not exist yet, so there are 0 runs on record.
+- **R, Reference first:** the baseline's validation result alone, `results/val/baseline.json`: auto-routed 1,157 of 1,595 (72.5%), misroutes 9 of 1,157 (0.8%), fraud sent to a wrong queue 0 of 119, out of scope auto-routed 3 of 100, Rs 3,521 per 1,000. All five terms pass.
+- **O, One change:** add field sample A, scored at the same operating point with no retraining (`python src/evaluate_field_a.py`, then `accept.py score`), into `results/field/a_baseline.json`: auto-routed 78 of 360 (21.7%), misroutes 3 of 78 (3.8%), fraud sent to a wrong queue 1 of 90 (at the limit of 1), Rs 15,289 per 1,000. Three of the four applicable terms fail.
+- **V, Verified where we did not tune:** the predictions in `results/field/a_baseline.csv` were reproduced from `models/baseline_v1.joblib` by `src/evaluate_field_a.py`: 0 of 360 queues differ, and no confidence differs by more than 0.001. The leak check still reports 0 field A rows in training. Field A shares 0 texts with validation and 0 with training.
+- **Alternatives eliminated:**
+  - (a) Report validation only. The baseline passes all five terms there, yet routes only 21.7% of field A automatically. Validation alone would have told the bank the opposite of what new wording shows.
+  - (b) Tune the threshold on field A as well. Field A would then stop being an outside check, and `data/README.md` rule 1 forbids it. Its 360 rows also cover only five queues and no out-of-scope, so a threshold tuned there would ignore the out-of-scope term entirely.
+  - (c) Run the frozen test now to see where we stand. Every look at the frozen test before the freeze is a chance to tune on it, and the log would show it. It stays at 0 runs until Thu 10 Dec.
+  - (d) A random row split of Banking77 train with no grouping. The 31 repeated texts could sit on both sides and inflate validation (DEC-001).
+- **E, Explain and record:** a fair test reports validation and both field samples side by side, every number from a file `accept.py` wrote, and keeps the frozen test for one run per system. The 50-point gap in auto-routing between validation (72.5%) and field A (21.7%) is the main finding for the client's third claim: the baseline is accurate where it is confident, but much less often confident on new wording. That is evidence for the neural model and the error-sheet change to be judged on field A, not only on validation.
+- **What would change this decision:** a change in the split (the fingerprint check fails), a field B leak found by `accept.py leaks`, or the client asking for a different test protocol.

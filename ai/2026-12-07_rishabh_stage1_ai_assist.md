@@ -12,5 +12,5 @@
   - roles and owners in place of the `<...>` placeholders;
   - field sample B;
   - reviewing each file before merging it.
-- **What I kept and rejected:** <fill in after review>
-- **What I verified, and how:** <for example: re-ran `python src/data.py` and `accept.py leaks` and got the same counts>
+- **What I kept and rejected:** kept the files above; they were merged in pull request #2, reviewed by Arsum Javaid. Rejected a plain random row split, because repeated texts could then sit in both train and validation (DEC-001), and rejected dropping the 22 frozen-test overlaps from training (DEC-002).
+- **What I verified, and how:** `python client/accept.py leaks --train data/splits/train.csv --val data/splits/val.csv` reports 8,508 training and 1,595 validation rows, 0 validation rows in training, 0 field A rows in training, 29 repeats inside training and 22 overlaps with the frozen test, the same counts as in `docs/DATA_AUDIT.md`. The SHA-256 of `data/frozen_test.csv` and `data/field_a.csv` match the values in `client/build_data.py`.

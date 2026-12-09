@@ -42,6 +42,16 @@ Every number below was printed by `python src/audit.py` or `python client/accept
 - Shortest: "Cancel Transaction", "passcode retrieval", "Lost password", "pending transaction?", "Transfer declined.". These are too short for confident routing, and a system should be allowed to send them to HUMAN.
 - Longest: four of the five are near-copies of a bank reply about verification timing ("You will hear back from us about your verification results in 10 minutes...", unable_to_verify_identity). They read like agent text, not customer text. The fifth is a student abroad asking about a transfer fee.
 - An empty message has no words, so it goes to HUMAN by rule (guardrail, requirement R7).
+- The same statistics on every file we score (words per message, split on spaces):
+
+| File | Rows | Shortest | Median | 95th percentile | Longest |
+|---|---|---|---|---|---|
+| `data/splits/train.csv` | 8,508 | 2 | 10 | 30 | 78 |
+| `data/splits/val.csv` | 1,595 | 1 | 9 | 27 | 79 |
+| `data/field_a.csv` | 360 | 3 | 10 | 16 | 23 |
+| `data/frozen_test.csv` | 3,380 | 2 | 9 | 23 | 69 |
+
+- Field sample A has the same median length as training but a much shorter tail (longest 23 words against 78), so its difficulty comes from different wording, not from length.
 
 ## 4. Repeats and conflicts
 
@@ -62,12 +72,23 @@ Leak check passed
 ```
 
 - How the split was built (`src/data.py`): group Banking77 train by normalised text, then for each intent shuffle its groups with `random.Random(42)` and put 15% of them into validation. Then add the 100 messages of `data/oos_val.csv`. Result: train 8,508, validation 1,595 (1,495 Banking77 plus 100 out of scope). Any training text found in a field sample is dropped (0 today; this re-runs when `data/field_b.csv` exists).
+- Validation queue mix (1,595 rows): CHARGES 384, CARDS 357, TRANSFERS 212, TOPUPS 176, ACCOUNT 151, FRAUD 119, CASH 96, OUT_OF_SCOPE 100. All 77 intents appear in validation, the smallest with 5 rows. Every train and validation row carries the queue from `client/intent_to_queue.csv` (0 mismatches), ids are unique within and across the two files, and the 100 rows of `data/oos_val.csv` are all in validation as `VO00001` to `VO00100`.
+- Every pair of files, after the same normalisation (texts in common):
+
+| | train | val | field A | frozen test | oos_train |
+|---|---|---|---|---|---|
+| val | 0 | | | | |
+| field A | 0 | 0 | | | |
+| frozen test | 22 | 4 | 1 | | |
+| oos_val | 0 | 100 (by design) | 0 | 0 | 0 |
+
+- 4 validation texts and 1 field A text also appear in the frozen test. They are Banking77 or CLINC150 messages that the public datasets repeat; we leave them, because validation and field A are only read, never trained on, and changing them would mean choosing data by looking at the test.
 - 22 training texts also appear in the frozen test, for example "Where can I use my card?" and "What businesses accept this card?". Decision (DEC-002): keep them in training, because they are in the public Banking77 train file the bank pointed us to. Report the overlap in the README's known limitations, since it can inflate the frozen-test score by at most 22 of 3,380 messages (0.7%).
 
 ## 6. A 50-message read for label quality
 
 - Sample: `data/audit_sample_50.csv`, 50 training rows drawn with `random.Random(7)` by `src/audit.py`. It has empty columns `member_1`, `member_2` and `note`.
-- **Open (Mon 7 Dec):** two members mark each row agree, disagree or unsure against `client/queues.md`, without seeing each other's marks. Then write the share of disagreements and where they cluster here.
+- **Open, overdue since Mon 7 Dec (owners: Rishabh Kothari and Chetan Verma):** the `member_1` and `member_2` columns are still empty on Wed 9 Dec. Each of us marks every row agree, disagree or unsure against `client/queues.md`, without seeing the other's marks. Then we write here the share of disagreements, the rows where both disagree with the gold label, and the queues where they cluster. No number is reported until both columns are filled by hand.
 - Background: Ying and Thomas (2022) report label errors in BANKING77. If some share of labels is wrong, no model can honestly beat 100% minus that share on the official labels. That makes a single vendor accuracy figure (the client's 93% claim) hard to read without knowing how it was measured.
 
 ## 7. What the data lacks for an Indian bank
@@ -77,9 +98,16 @@ Leak check passed
 - Also missing: Hinglish and other code-mixed text, regional spellings, and requests about UPI disputes or KYC re-verification.
 - Field sample B tests this gap. Writers are asked to use Indian context (UPI, rupees, KYC, Hinglish). A worrying result would be a share of field B messages auto-routed to the wrong queue clearly above our validation misroute rate, or any FRAUD message in field B auto-routed to a non-fraud queue.
 
-## 8. Decisions taken from this audit
+## 8. Field sample A: what it adds to a fair test
+
+- 360 CLINC150 messages from 12 banking and card intents, 30 each, mapped to five of the seven queues by `client/field_a_map.csv`: CARDS 180, FRAUD 90, ACCOUNT 30, CHARGES 30, TRANSFERS 30. TOPUPS, CASH and out-of-scope do not appear, so the out-of-scope term is not applicable on this file.
+- The messages were written by different people for a different dataset, so field A measures how the system copes with wording it never saw. It is never used for training or for choosing a threshold; `python src/evaluate_field_a.py` only reads it.
+- Baseline at its validation operating point (`results/field/a_baseline.json`, written by `accept.py score`): auto-routed 78 of 360 (21.7%, validation 72.5%), misroutes 3 of 78 (3.8%, validation 0.8%), fraud sent to a wrong queue 1 of 90, cost Rs 15,289 per 1,000 (validation Rs 3,521). The full comparison and what it means is DEC-006 in `docs/DECISIONS.md`.
+
+## 9. Decisions taken from this audit
 
 | Decision | Entry in `docs/DECISIONS.md` | Owner |
 |---|---|---|
 | Split: group repeats, stratify by intent, 15% validation, seed 42, plus 100 OOS in validation | DEC-001 | Rishabh Kothari |
 | Keep the 22 train texts that also appear in the frozen test, and report them | DEC-002 | Rishabh Kothari |
+| A fair test is three files read with one scorer: validation to tune, field A and B to check, the frozen test once | DEC-006 | Rishabh Kothari |
