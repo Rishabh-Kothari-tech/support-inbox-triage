@@ -20,6 +20,7 @@ Rules:
 | DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | Arsum Javaid (PR #3) |
 | DEC-005 | Wed 9 Dec | Baseline operating point: threshold 0.70, fraud guard 0.20; all five terms pass on validation | Arsum Javaid | <teammate> |
 | DEC-006 | Wed 9 Dec | A fair test: tune on validation only, check on field A and B, run the frozen test once per system at the freeze | Rishabh Kothari | pending: a teammate reviews it in the pull request that adds this entry |
+| DEC-007 | Wed 9 Dec | Neural model: out-of-scope class, stop at lowest validation loss, threshold 0.90; all five terms pass on validation | Chetan Verma | Arsum Javaid |
 
 ## Entry format
 
@@ -119,3 +120,19 @@ Rules:
   - (d) A random row split of Banking77 train with no grouping. The 31 repeated texts could sit on both sides and inflate validation (DEC-001).
 - **E, Explain and record:** a fair test reports validation and both field samples side by side, every number from a file `accept.py` wrote, and keeps the frozen test for one run per system. The 50-point gap in auto-routing between validation (72.5%) and field A (21.7%) is the main finding for the client's third claim: the baseline is accurate where it is confident, but much less often confident on new wording. That is evidence for the neural model and the error-sheet change to be judged on field A, not only on validation.
 - **What would change this decision:** a change in the split (the fingerprint check fails), a field B leak found by `accept.py leaks`, or the client asking for a different test protocol.
+### DEC-007 Neural model: add an out-of-scope class, stop at the lowest validation loss, threshold 0.90
+
+- **Date and owner:** Wed 9 Dec, Chetan Verma (model and stopping rule), with Arsum Javaid (operating point). **Reviewed by:** <name>, in pull request <#n>.
+- **P, Partition:** validation only, `data/splits/val.csv` from DEC-001 (1,595 messages: 119 fraud, 100 out of scope). Limits scaled to this size: fraud missed at most 1 of 119, out of scope auto-routed at most 10 of 100.
+- **R, Reference first:** the baseline at its own operating point (DEC-005), `results/val/baseline.json`: fraud missed 0 of 119, out of scope 3 of 100, misroutes 0.8%, auto-routed 72.5%, cost Rs 3,521 per 1,000.
+- **O, One change:** a PyTorch model, `src/neural.py`: word ids from a training-only vocabulary, `nn.EmbeddingBag(mode="mean")` with 100-dimensional vectors, one linear layer, cross-entropy loss, Adam (learning rate 0.005, batch 64, seed 42). The 100 out-of-scope training messages (`data/oos_train.csv`) are added as an extra class `out_of_scope`; its probability belongs to no queue, so an off-topic message gets low queue probabilities and goes to a person. Same decision rule as the baseline (`src/operating_point.py`), with its own threshold.
+- **Stopping rule (written before training):** keep the weights from the epoch with the lowest validation loss; stop when validation loss has not improved for 3 epochs in a row. Training stopped at epoch 13; the best epoch was 10 (validation loss 0.5848, intent accuracy 84.9%). Loss log `results/neural_loss.csv`, curve `results/neural_loss.png`.
+- **Result at the chosen point (0.90),** `results/val/neural.json`: fraud missed 0 of 119, out of scope auto-routed 6 of 100, misroutes 16 of 1,235 (1.3%), auto-routed 77.4%, cost Rs 3,110 per 1,000. Passes all five terms on validation. Thresholds from 0.84 to 0.95 pass all five (`results/val/neural_sweep.csv`, `results/neural_tradeoff.png`).
+- **Alternatives eliminated:**
+  - (a) **No out-of-scope class** (set `NEURAL_USE_OOS_TRAIN = False` to reproduce): no threshold passes. Even at 0.95, 14 of 100 off-topic messages are still auto-routed (limit 10), because the model is confidently wrong on text it was never shown.
+  - (b) **Threshold 0.84, the lowest passing point:** fraud missed 1 of 119, exactly on the limit, and cost Rs 4,063. One more leak fails the term.
+  - (c) **Threshold 0.80:** fraud missed 3 of 119 (limit 1), out of scope 10 of 100. Fails the fraud term; cost Rs 6,460.
+  - (d) **Threshold 0.95:** passes, but auto-routes only 71.2%, 1.2 points above the 70% term, and costs more (Rs 3,679).
+- **V, Verified where we did not tune:** field sample A (360 messages by other writers), `results/field/a_neural.json`, at 0.90: auto-routed 43.3%, misroutes 17 of 156, fraud missed **9 of 90**, cost **Rs 58,689** per 1,000. The baseline on the same sample (`results/field/a_baseline.json`) misses 1 of 90 fraud messages and costs Rs 15,289. The neural model is better on validation but much worse on other people's wording: it fits the Banking77 phrasing closely and stays confident when the wording changes.
+- **E, Explain and record:** the neural model meets every term on validation at 0.90 and is Rs 411 cheaper per 1,000 than the baseline there. The field sample shows that this advantage does not survive new wording, and fraud leaks are the costliest mistake. Our current recommendation for the bank is the baseline; the neural model is the comparison system, until a change closes the field-sample gap.
+- **What would change this decision:** a change from the error sheet (R5) that cuts fraud leaks on field sample A, for example more varied training wording or a stronger fraud guard, measured on validation and checked on field samples A and B.
