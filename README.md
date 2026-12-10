@@ -18,13 +18,15 @@ On field sample A (360 messages by other writers, `results/field/a_*.json`) both
 
 ## Verdict on the frozen test
 
-Frozen-test runs at tag `<v1-freeze>`, commit `<hash>`, written by `client/accept.py test`. Copy the numbers from `results/final/*.json`; never type them from memory.
+Frozen-test runs at tag `v1-freeze`: predictions made at commit `4df648a` (clean tree), results committed in `6232288`, written by `client/accept.py test`, one run per system (`results/test_runs.log`). Numbers copied from `results/final/*.json`.
 
 | System | Fraud missed (of 240), limit 4 | Out-of-scope auto-routed (of 300), limit 30 | Misroutes among auto-routed, limit 3% | Auto-routed, at least 70% | Cost per 1,000, below Rs 12,000 | Verdict |
 |---|---|---|---|---|---|---|
-| Keyword router (the client's) | | | | | | |
-| TF-IDF plus logistic regression | | | | | | |
-| PyTorch model | | | | | | |
+| Keyword router (the client's) | 84 | 9 | 547 of 2,418 (22.6%) | 2,418 of 3,380 (71.5%) | Rs 59,593 | FAIL |
+| TF-IDF plus logistic regression | 0 | 8 | 13 of 2,420 (0.5%) | 2,420 of 3,380 (71.6%) | Rs 3,562 | PASS |
+| PyTorch model | 1 | 18 | 24 of 2,631 (0.9%) | 2,631 of 3,380 (77.8%) | Rs 3,535 | PASS |
+
+We recommend the bank ships the TF-IDF plus logistic regression baseline: it misses no fraud messages on the frozen test (the PyTorch model misses 1), and on field sample A it misses 1 of 90 fraud messages against the PyTorch model's 9.
 
 <One sentence: which system you recommend the bank ships, and the single number that decides it.>
 
