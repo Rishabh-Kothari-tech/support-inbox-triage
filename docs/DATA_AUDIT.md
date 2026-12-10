@@ -87,9 +87,18 @@ Leak check passed
 
 ## 6. A 50-message read for label quality
 
-- Sample: `data/audit_sample_50.csv`, 50 training rows drawn with `random.Random(7)` by `src/audit.py`. It has empty columns `member_1`, `member_2` and `note`.
-- **Open, overdue since Mon 7 Dec (owners: Rishabh Kothari and Chetan Verma):** the `member_1` and `member_2` columns are still empty on Wed 9 Dec. Each of us marks every row agree, disagree or unsure against `client/queues.md`, without seeing the other's marks. Then we write here the share of disagreements, the rows where both disagree with the gold label, and the queues where they cluster. No number is reported until both columns are filled by hand.
-- Background: Ying and Thomas (2022) report label errors in BANKING77. If some share of labels is wrong, no model can honestly beat 100% minus that share on the official labels. That makes a single vendor accuracy figure (the client's 93% claim) hard to read without knowing how it was measured.
+- Sample: `data/audit_sample_50.csv`, 50 training rows drawn with `random.Random(7)` by `src/audit.py`, with columns `member_1`, `member_2` and `note`.
+- Each reviewer marked every row agree or disagree with its gold queue against `client/queues.md`, without seeing the other's marks: Rishabh Kothari (`member_1`, PR #17) and Chetan Verma (`member_2`, PR #21).
+- **Result** (counted from the two columns of `data/audit_sample_50.csv`): Rishabh agrees with all 50 gold labels. Chetan agrees with 46 and disagrees with 4 (8%). The two reviewers give the same mark on 46 of 50 rows (92%). No row is disputed by both reviewers, so we found no label that is clearly wrong.
+- The 4 rows Chetan disputes, with their gold intent and queue:
+  - TR02472 "Can you tell me what this cash withdrawal is?": `cash_withdrawal_not_recognised`, FRAUD. It reads as a plain question, but the intent is an unrecognised withdrawal, which the client's map sends to FRAUD.
+  - TR05992 "The card payment didn't work": `reverted_card_payment?`, CHARGES. It could equally be a CARDS problem.
+  - TR00951 "cash and check deposit has not gone thru": `balance_not_updated_after_cheque_or_cash_deposit`, TOPUPS. A cash deposit can read as CASH.
+  - TR07105, a long message about unexpected fees while studying abroad: `transfer_fee_charged`, CHARGES. The message never says it was a transfer.
+- **Where they cluster:** 2 in CHARGES, 1 in FRAUD, 1 in TOPUPS. Each is a message that fits two queues, the same pattern as the two_queues and map_disagreement tags on the error sheet (DEC-008), not a typo in the labels.
+- **What it means:** on this sample the Banking77 labels look reliable (0 of 50 disputed by both reviewers), but a few messages are honestly ambiguous between queues. A model is likely to lose a small share of misroutes on such messages whatever it does; a map change for them is the client's call.
+- Background: Ying and Thomas (2022) report label errors in BANKING77. With only 50 rows we cannot measure the error rate precisely; one disputed row is 2% of the sample.
+- If some share of labels is wrong, no model can honestly beat 100% minus that share on the official labels. That makes a single vendor accuracy figure (the client's 93% claim) hard to read without knowing how it was measured.
 
 ## 7. What the data lacks for an Indian bank
 

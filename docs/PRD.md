@@ -4,7 +4,7 @@ One page. Each section follows a letter of TRIAGE, the framework to think from t
 
 | Owner | Reviewed by | Version and date | Pull request |
 |---|---|---|---|
-| Siddhi Zawar | <two teammates> | v1, Mon 7 Dec | #2 |
+| Siddhi Zawar | Arsum Javaid | v1, Mon 7 Dec | #2 |
 
 ## T: Task. The problem in the client's money
 

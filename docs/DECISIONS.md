@@ -19,9 +19,9 @@ Rules:
 | DEC-003 | Mon 7 Dec | Keyword router is reference 1: it fails three of five terms on validation | Arsum Javaid | Chetan Verma (PR #4) |
 | DEC-004 | Tue 8 Dec | Error sheet rule: the 30 most confident validation misroutes, ties in a seeded random order | Rishabh Kothari | Arsum Javaid (PR #3) |
 | DEC-005 | Wed 9 Dec | Baseline operating point: threshold 0.70, fraud guard 0.20; all five terms pass on validation | Arsum Javaid | Rishabh Kothari (PR #10) |
-| DEC-006 | Wed 9 Dec | A fair test: tune on validation only, check on field A and B, run the frozen test once per system at the freeze | Rishabh Kothari | pending: a teammate reviews it in the pull request that adds this entry |
-| DEC-007 | Wed 9 Dec | Neural model: out-of-scope class, stop at lowest validation loss, threshold 0.90; all five terms pass on validation | Chetan Verma | Arsum Javaid |
-| DEC-008 | Thu 10 Dec | Error-sheet change (R5): add an out-of-scope class to the baseline; tried, prediction only partly met, baseline_v1 kept | Arsum Javaid | Chetan Verma |
+| DEC-006 | Wed 9 Dec | A fair test: tune on validation only, check on field A and B, run the frozen test once per system at the freeze | Rishabh Kothari | Arsum Javaid (PR #11) |
+| DEC-007 | Wed 9 Dec | Neural model: out-of-scope class, stop at lowest validation loss, threshold 0.90; all five terms pass on validation | Chetan Verma | Arsum Javaid (PR #13) |
+| DEC-008 | Thu 10 Dec | Error-sheet change (R5): add an out-of-scope class to the baseline; tried, prediction only partly met, baseline_v1 kept | Arsum Javaid | Chetan Verma (PR #22) |
 
 ## Entry format
 
@@ -106,7 +106,7 @@ Rules:
 
 ### DEC-006 What counts as a fair test
 
-- **Date and owner:** Wed 9 Dec, Rishabh Kothari. **Reviewed by:** pending: a teammate reviews it in the pull request that adds this entry.
+- **Date and owner:** Wed 9 Dec, Rishabh Kothari. **Reviewed by:** Arsum Javaid, in pull request #11.
 - **P, Partition:** three files, each with one job, all scored by `client/accept.py`:
   - `data/splits/val.csv` (1,595 rows, fingerprint `685edae9...`, unchanged since Mon 7 Dec: `python src/predictions.py fingerprint` prints PASS) is the only file used to choose a model, a threshold or a fraud rule.
   - `data/field_a.csv` (360 rows) and `data/field_b.csv` (40 rows, when it lands) are read once per saved model, never tuned on. They test wording the training data never saw.
@@ -140,7 +140,7 @@ Rules:
 
 ### DEC-008 The one change from the error sheet: an out-of-scope class for the baseline (tried, not adopted)
  
-- **Date and owner:** Thu 10 Dec, Arsum Javaid. **Reviewed by:** Chetan Verma, in the pull request that adds this entry.
+- **Date and owner:** Thu 10 Dec, Arsum Javaid. **Reviewed by:** Chetan Verma, in pull request #22.
 - **What the error sheet showed:** `docs/ERROR_SHEET.csv` holds the 30 most confident misroutes of the baseline's top-queue predictions on validation (`results/val/baseline_top.csv`, 165 misroutes in all). Arsum Javaid and Chetan Verma tagged every row independently, then agreed a final tag. Counts: two_queues 15, oos_as_banking 5, fraud_signal_missed 4, map_disagreement 3, negation 2, two_requests 1.
 - **Priced in the client's money:** fraud_signal_missed 4 x Rs 2,040 = Rs 8,160; two_queues 15 x Rs 40 = Rs 600; oos_as_banking 5 x Rs 40 = Rs 200; map_disagreement Rs 120; negation Rs 80; two_requests Rs 40. Fraud is 4 rows of 30 but about 88% of the cost.
 - **What is actionable at the operating point (DEC-005):** at threshold 0.70 and fraud guard 0.20, all 4 fraud rows already go to a person (confidence below 0.70, or stopped by the fraud guard), so validation shows 0 fraud missed. Lowering the guard to 0.15, 0.10 or 0.05 changes nothing on validation. Of the 165 misroutes, only 9 are auto-routed at 0.70, and 3 of those 9 are out-of-scope messages (rows 1, 4 and 6: "how can i root an android phone", "where do eggs come from", "how many countries in the world are democracies"). two_queues and map_disagreement are mostly label and map ambiguity, which a model change cannot fix. So the costliest tag we can act on is oos_as_banking.
