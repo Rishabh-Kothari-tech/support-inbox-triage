@@ -1,0 +1,41 @@
+id,text,label_1,label_2,queue
+B01,I was charged twice for the same transaction. Please help me get one payment reversed.,CHARGES,CHARGES,CHARGES
+B02,ATM se cash withdraw nahi hua but account se 2000 cut gaye. Refund kab tak milega?,CASH,CASH,CASH
+B03,Mera UPI ID suddenly work nahi kar raha. Payments receive bhi nahi ho rahe.,TRANSFERS,TRANSFERS,TRANSFERS
+B04,Why am I getting charged for SMS alerts every month? Can I disable this service?,CHARGES,CHARGES,CHARGES
+B05,I deposited cash at the ATM yesterday but the amount is still not credited.,TOPUPS,CASH,TOPUPS
+B06,Mere account mein ek unknown auto-debit hua hai. I never authorised this mandate.,FRAUD,ACCOUNT,FRAUD
+B07,My account is showing a debit freeze. I am unable to transfer even small amounts.,ACCOUNT,ACCOUNT,ACCOUNT
+B08,I received an SMS about a transaction I don't recognise. Is my account safe?,FRAUD,FRAUD,FRAUD
+B09,Mere account se ek unknown transaction hua hai. Maine ye payment nahi kiya.,FRAUD,FRAUD,FRAUD
+B10,UPI payment reverse hone ka message aaya tha but paisa abhi tak credit nahi hua.,TRANSFERS,TRANSFERS,TRANSFERS
+B11,Why was my credit card charged an annual fee? I was told it was lifetime free.,CHARGES,CHARGES,CHARGES
+B12,I accidentally entered my wrong email ID while updating my profile. How can I correct it?,ACCOUNT,ACCOUNT,ACCOUNT
+B13,ATM mein card insert karne ke baad machine ne card retain kar liya. What should I do now?,CASH,CASH,CASH
+B14,I want to increase my daily UPI transaction limit. How can I do that?,TRANSFERS,TRANSFERS,TRANSFERS
+B15,Debit card block ho gaya hai after entering wrong PIN multiple times. How can I unblock it?,CARDS,FRAUD,CARDS
+B16,Mera mobile number account se link nahi ho raha hai. Branch visit zaroori hai kya?,ACCOUNT,ACCOUNT,ACCOUNT
+B17,I applied for a personal loan but haven't received any update for the past two weeks.,OUT_OF_SCOPE,OUT_OF_SCOPE,OUT_OF_SCOPE
+B18,My cheque was returned even though I had sufficient balance. Can you explain why?,TRANSFERS,TRANSFERS,TRANSFERS
+B19,I haven't received my new debit card yet. It's been more than 10 days.,CARDS,CARDS,CARDS
+B20,I want to close my savings account. Please tell me the process.,ACCOUNT,ACCOUNT,ACCOUNT
+B21,I made an online payment but the merchant says payment failed. Bank statement mein debit show ho raha hai.,CHARGES,CHARGES,CHARGES
+B22,I received a call claiming to be from the bank asking for my OTP. Is this genuine?,FRAUD,FRAUD,FRAUD
+B23,My debit card was delivered to the wrong address. Please help me check the delivery status.,CARDS,CARDS,CARDS
+B24,Mujhe bank statement chahiye last 6 months ka. Can you send it to my registered email?,ACCOUNT,ACCOUNT,ACCOUNT
+B25,Mere registered mobile number par OTP nahi aa raha hai. Please help.,ACCOUNT,ACCOUNT,ACCOUNT
+B26,My salary was credited yesterday but today the balance is showing less than expected.,TRANSFERS,TRANSFERS,TRANSFERS
+B27,Someone is repeatedly trying to access my net banking account. Please secure my account immediately.,FRAUD,FRAUD,FRAUD
+B28,"I paid my credit card dues before the due date, but late payment charges have been added.",CHARGES,CHARGES,CHARGES
+B29,My debit card suddenly stopped working. Can you please check why?,CARDS,CARDS,CARDS
+B30,"Hi, mera UPI payment successful dikha raha hai but receiver ko paise nahi mile.",TRANSFERS,TRANSFERS,TRANSFERS
+B31,Maine account mein address update karwaya tha but abhi bhi old address show ho raha hai.,ACCOUNT,ACCOUNT,ACCOUNT
+B32,Kya mera debit card international transactions ke liye enabled hai? I am unable to make a payment.,CARDS,CARDS,CARDS
+B33,"Hi, I am unable to login to my mobile banking app. It keeps showing invalid credentials.",ACCOUNT,ACCOUNT,ACCOUNT
+B34,Mera account freeze kyun kar diya hai? Please tell me the reason.,ACCOUNT,ACCOUNT,ACCOUNT
+B35,Credit card bill pay kar diya tha but outstanding amount abhi bhi show ho raha hai.,CHARGES,CHARGES,CHARGES
+B36,Mere account mein minimum balance maintain karne ke charges kyun lage hain?,CHARGES,CHARGES,CHARGES
+B37,I transferred money to the wrong UPI ID by mistake. Is there any way to reverse it?,TRANSFERS,TRANSFERS,TRANSFERS
+B38,Bank app open hi nahi ho raha hai since morning. Is there some technical issue?,ACCOUNT,ACCOUNT,ACCOUNT
+B39,"I tried transferring 5000 through Google Pay, amount debit ho gaya but transaction pending hai.",TRANSFERS,TRANSFERS,TRANSFERS
+B40,I completed my KYC last week but app is still showing KYC pending.,ACCOUNT,ACCOUNT,ACCOUNT
