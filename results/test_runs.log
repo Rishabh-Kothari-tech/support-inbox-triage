@@ -1,0 +1,4 @@
+time_ist	commit	tree	name	pred_sha256	auto	misroutes	fraud_missed	oos_auto	cost_per_1000	all_terms
+2026-12-10 23:45	4df648a	clean	keyword	5c9d95b81c24	2418	547	84	9	59593	FAIL
+2026-12-10 23:46	4df648a	clean	baseline	57526ce24123	2420	13	0	8	3562	PASS
+2026-12-10 23:46	4df648a	clean	neural	53d5bc5fa657	2631	24	1	18	3535	PASS
