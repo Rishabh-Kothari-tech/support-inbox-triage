@@ -1,31 +1,31 @@
 id,text,gold_queue,predicted_queue,confidence,cause_tag,note,reviewer
-VO00026,how can i root an android phone,OUT_OF_SCOPE,FRAUD,0.8822,,,
-VA01135,How can I put more money into my account?,TOPUPS,TRANSFERS,0.8678,,,
-VA00764,what currencies do you accept?,CHARGES,CARDS,0.8575,,,
-VO00090,where do eggs come from,OUT_OF_SCOPE,ACCOUNT,0.8449,,,
-VA00425,Why am I charged to get money from the ATM?,CHARGES,CASH,0.8261,,,
-VO00071,how many countries in the world are democracies,OUT_OF_SCOPE,ACCOUNT,0.8245,,,
-VA00412,How come I got to pay to get my money from the ATM?,CHARGES,CASH,0.7837,,,
-VA01076,What currencies can I use?,CARDS,CHARGES,0.7397,,,
-VA00500,Can I use my card in Austria?,ACCOUNT,CARDS,0.7081,,,
-VA00441,I didn't withdraw the amount of cash that is showing up in the app.,FRAUD,CASH,0.7026,,,
-VO00067,are there any cybersecurity jobs available in pittsburgh,OUT_OF_SCOPE,ACCOUNT,0.6782,,,
-VA01074,"Top up my card please, which y'all support?",CARDS,TOPUPS,0.6718,,,
-VA00408,lost my card in atm,CASH,FRAUD,0.6336,,,
-VO00045,where do black holes come from,OUT_OF_SCOPE,ACCOUNT,0.6332,,,
-VA00871,What does the bank charge for lost or stolen card replacements?,CARDS,FRAUD,0.6154,,,
-VA01362,What type of ID do you accept?,ACCOUNT,CARDS,0.5963,,,
-VA00501,Can I use this all over the world?,ACCOUNT,CARDS,0.5899,,,
-VA00181,Payment did not process,TRANSFERS,FRAUD,0.5866,,,
-VA01078,Which currencies do you handle?,CARDS,CHARGES,0.5568,,,
-VA00235,Can I tell what business will take this card?,CARDS,CASH,0.5396,,,
-VA00605,Unusual direct deposit,FRAUD,TOPUPS,0.5322,,,
-VA00372,This card payment isn't is recognition.,FRAUD,CARDS,0.5185,,,
-VA01060,Why was my card payment reversed?,CHARGES,CARDS,0.4977,,,
-VA00868,Is a physical charge extra,CARDS,CHARGES,0.4963,,,
-VA00536,is there a reason that my payment didnt go through,CARDS,CHARGES,0.4954,,,
-VA00502,Can the card be mailed to Europe?,ACCOUNT,CARDS,0.4886,,,
-VA00096,Will this card work at any ATM?,CASH,CARDS,0.4733,,,
-VA00513,can I use it all over the world?,ACCOUNT,CARDS,0.4731,,,
-VA00358,I looked at my statement and found a payment I and found a mistake.,FRAUD,CHARGES,0.4698,,,
-VA00830,Can you help me retrieve my card?,FRAUD,CARDS,0.4642,,,
+VO00026,how can i root an android phone,OUT_OF_SCOPE,FRAUD,0.8822,oos_as_banking,Not banking; phone and hacking words pulled it to FRAUD.,Chetan Verma
+VA01135,How can I put more money into my account?,TOPUPS,TRANSFERS,0.8678,two_queues,Equally fits transfer_into_account ? TRANSFERS.,Chetan Verma
+VA00764,what currencies do you accept?,CHARGES,CARDS,0.8575,map_disagreement,"fiat_currency_support ? CHARGES looks wrong; same question as row 8, which is CARDS.",Chetan Verma
+VO00090,where do eggs come from,OUT_OF_SCOPE,ACCOUNT,0.8449,oos_as_banking,"No banking words at all; baseline has no out-of-scope class, so it must pick a queue.",Chetan Verma
+VA00425,Why am I charged to get money from the ATM?,CHARGES,CASH,0.8261,two_queues,ATM withdrawal fee can reasonably be treated as a cash-withdrawal issue or a fee/charge issue.,Chetan Verma
+VO00071,how many countries in the world are democracies,OUT_OF_SCOPE,ACCOUNT,0.8245,oos_as_banking,General question about democracy; it is unrelated to banking but was routed to ACCOUNT.,Chetan Verma
+VA00412,How come I got to pay to get my money from the ATM?,CHARGES,CASH,0.7837,two_queues,"As with the other ATM-fee example, this can reasonably fit CASH or CHARGES.",Chetan Verma
+VA01076,What currencies can I use?,CARDS,CHARGES,0.7397,map_disagreement,Currency-use wording appears close to the currency-support examples assigned differently; check whether the official map should route this to CARDS or CHARGES.,Chetan Verma
+VA00500,Can I use my card in Austria?,ACCOUNT,CARDS,0.7081,two_queues,Using a card in another country can be read as card acceptance or as a broader account-use question.,Chetan Verma
+VA00441,I didn't withdraw the amount of cash that is showing up in the app.,FRAUD,CASH,0.7026,fraud_signal_missed,The customer says the cash withdrawal was not theirs; the fraud signal was missed. Secondary cause: negation ('didn't').,Chetan Verma
+VO00067,are there any cybersecurity jobs available in pittsburgh,OUT_OF_SCOPE,ACCOUNT,0.6782,oos_as_banking,A question about cybersecurity jobs is unrelated to banking but was routed to ACCOUNT.,Chetan Verma
+VA01074,"Top up my card please, which y'all support?",CARDS,TOPUPS,0.6718,two_requests,The message combines a top-up request with a question about whether that card/top-up option is supported.,Chetan Verma
+VA00408,lost my card in atm,CASH,FRAUD,0.6336,two_queues,A card lost at an ATM can reasonably be interpreted as a CASH/ATM issue or a lost-card issue.,Chetan Verma
+VO00045,where do black holes come from,OUT_OF_SCOPE,ACCOUNT,0.6332,oos_as_banking,A general question about black holes is unrelated to banking but was routed to ACCOUNT.,Chetan Verma
+VA00871,What does the bank charge for lost or stolen card replacements?,CARDS,FRAUD,0.6154,two_queues,"The message concerns replacement-card charges, but 'lost or stolen' also introduces a possible fraud/security interpretation.",Chetan Verma
+VA01362,What type of ID do you accept?,ACCOUNT,CARDS,0.5963,two_queues,Accepted ID can relate to account identity verification or requirements for obtaining/using a card.,Chetan Verma
+VA00501,Can I use this all over the world?,ACCOUNT,CARDS,0.5899,two_queues,Worldwide usability can refer to card acceptance abroad or broader account availability.,Chetan Verma
+VA00181,Payment did not process,TRANSFERS,FRAUD,0.5866,negation,The failure meaning turns on 'did not'; the text itself does not explicitly report unauthorized activity.,Chetan Verma
+VA01078,Which currencies do you handle?,CARDS,CHARGES,0.5568,map_disagreement,Currency-handling wording appears close to the currency-support examples assigned differently; check whether the official map should route this to CARDS or CHARGES.,Chetan Verma
+VA00235,Can I tell what business will take this card?,CARDS,CASH,0.5396,two_queues,"Asking which businesses take the card concerns card acceptance, while the predicted CASH queue may reflect confusion with cash/payment wording.",Chetan Verma
+VA00605,Unusual direct deposit,FRAUD,TOPUPS,0.5322,fraud_signal_missed,"An unusual direct deposit is a potential unauthorized-activity signal, but it was routed to TOPUPS.",Chetan Verma
+VA00372,This card payment isn't is recognition.,FRAUD,CARDS,0.5185,fraud_signal_missed,The customer says the card payment was not recognized; the fraud signal was missed. Secondary cause: negation ('isn't').,Chetan Verma
+VA01060,Why was my card payment reversed?,CHARGES,CARDS,0.4977,two_queues,A reversed card payment can be interpreted as a card-transaction issue or a charges/payment-adjustment issue.,Chetan Verma
+VA00868,Is a physical charge extra,CARDS,CHARGES,0.4963,two_queues,The wording about an extra charge for a physical card can reasonably fit card features or fees/charges.,Chetan Verma
+VA00536,is there a reason that my payment didnt go through,CARDS,CHARGES,0.4954,negation,The payment failure is expressed through 'didn't go through'; the negation is central to the meaning.,Chetan Verma
+VA00502,Can the card be mailed to Europe?,ACCOUNT,CARDS,0.4886,two_queues,Mailing a card internationally can be read as a card-delivery question or an account eligibility/service question.,Chetan Verma
+VA00096,Will this card work at any ATM?,CASH,CARDS,0.4733,two_queues,ATM compatibility concerns both ATM cash access and whether the card works at that ATM.,Chetan Verma
+VA00513,can I use it all over the world?,ACCOUNT,CARDS,0.4731,two_queues,Worldwide usability can refer to card acceptance abroad or broader account availability; similar ambiguity appears in VA00501.,Chetan Verma
+VA00358,I looked at my statement and found a payment I and found a mistake.,FRAUD,CHARGES,0.4698,fraud_signal_missed,"The customer reports a mistaken/unrecognized statement payment, which is a possible fraud signal, but it was routed to CHARGES.",Chetan Verma
+VA00830,Can you help me retrieve my card?,FRAUD,CARDS,0.4642,two_queues,Retrieving a card could mean help recovering a retained/lost card or a fraud-related card-security issue; the message lacks detail.,Chetan Verma
