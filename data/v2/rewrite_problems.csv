@@ -1,0 +1,34 @@
+batch,source_id,problem
+batch_011.json,TR01336,same text as a validation/test/field message
+batch_021.json,TR02483,id was not requested
+batch_025.json,TR02905,id missing from reply
+batch_025.json,TR02805,id was not requested
+batch_035.json,TR03994,id missing from reply
+batch_035.json,TR03995,id missing from reply
+batch_035.json,TR03999,id missing from reply
+batch_035.json,TR04010,id missing from reply
+batch_035.json,TR04013,id missing from reply
+batch_035.json,TR04019,id missing from reply
+batch_035.json,TR04028,id missing from reply
+batch_035.json,TR04034,id missing from reply
+batch_035.json,TR04035,id missing from reply
+batch_035.json,TR04036,id missing from reply
+batch_035.json,TR04050,id missing from reply
+batch_035.json,TR04061,id missing from reply
+batch_035.json,TR04062,id missing from reply
+batch_035.json,TR04063,id missing from reply
+batch_035.json,TR04073,id missing from reply
+batch_035.json,TR04076,id missing from reply
+batch_035.json,TR04077,id missing from reply
+batch_035.json,TR04079,id missing from reply
+batch_035.json,TR04081,id missing from reply
+batch_035.json,TR04082,id missing from reply
+batch_035.json,TR04087,id missing from reply
+batch_035.json,TR04088,id missing from reply
+batch_035.json,TR04102,id missing from reply
+batch_035.json,TR04104,id missing from reply
+batch_035.json,TR04105,id missing from reply
+batch_035.json,TR04107,id missing from reply
+batch_035.json,,id was not requested
+batch_060.json,TR06676,id missing from reply
+batch_071.json,TR07918,copy of the source text
