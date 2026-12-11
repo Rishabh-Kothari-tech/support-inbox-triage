@@ -3,3 +3,6 @@ numpy>=1.26
 pandas>=2.1
 scikit-learn>=1.4
 matplotlib>=3.8
+
+# Tests (the live demo has its own pinned list: demo/requirements.txt)
+pytest>=8
