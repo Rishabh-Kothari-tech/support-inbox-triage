@@ -1,0 +1,4 @@
+# Streamlit settings for the live demo
+[browser]
+# Do not send usage statistics to Streamlit
+gatherUsageStats = false
