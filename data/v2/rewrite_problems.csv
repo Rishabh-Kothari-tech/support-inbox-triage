@@ -1,0 +1,7 @@
+batch,source_id,problem
+batch_011.json,TR01336,same text as a validation/test/field message
+batch_021.json,TR02483,id was not requested
+batch_025.json,TR02905,id missing from reply
+batch_025.json,TR02805,id was not requested
+batch_060.json,TR06676,id missing from reply
+batch_071.json,TR07918,copy of the source text
